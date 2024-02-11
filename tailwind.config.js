@@ -6,7 +6,12 @@ export default {
     "./resources/**/*.vue",
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        'coolvetica': ['Coolvetica', 'sans-serif'],
+        'raleway': ['Raleway', 'sans-serif'],
+      }
+    },
   },
   plugins: [],
 }
