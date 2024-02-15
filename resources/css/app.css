@@ -1,3 +1,60 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.favicon {
+    height: 2rem; /* 2 REM pour une hauteur de 32 pixels */
+    width: auto; /* Laisser la largeur être ajustée automatiquement */
+}
+
+
+/* Wave card */
+
+#wave {
+  position: relative;
+  height: 70px;
+  width: 600px;
+  background: #e0efe3;
+}
+
+#wave:before {
+        content: "";
+        display: block;
+        position: absolute;
+        border-radius: 100% 50%;
+        width: 340px;
+    height: 80px;
+    background-color: white;
+    right: -5px;
+    top: 40px;
+}
+
+#wave:after {
+        content: "";
+        display: block;
+        position: absolute;
+        border-radius: 100% 50%;
+        width: 300px;
+    height: 70px;
+    background-color: #e0efe3;
+    left: 0;
+    top: 27px;
+}
+
+
+
+
+@media only screen and (min-width: 640px) and (max-width: 669px) {
+    .logo {
+      height: 2.125rem;
+    }
+
+  }
+
+  @media (max-width: 730px) {
+    /* Ajoutez vos styles spécifiques ici */
+    .dropdown {
+      /* Exemple de style pour la barre de navigation */
+      left: -50px;
+    }
+  }

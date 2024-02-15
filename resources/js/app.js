@@ -1,1 +1,27 @@
-import './bootstrap';
+import "./bootstrap";
+
+import { createApp } from "vue";
+
+import Navbar from "@/Navbar.vue";
+import ImageHeader from "@/ImageHeader.vue";
+import ContentSection from "@/ContentSection.vue";
+import Footer from "@/Footer.vue";
+import CardBornes from "@/CardBornes.vue"
+import CardBornes2 from "@/CardBornes2.vue"
+import TableAdmin from "@/TableAdmin.vue"
+import FormArticle from '@/FormArticle.vue'
+import ErrorAlert from '@/ErrorAlert.vue'
+
+const app = createApp({});
+
+app.component("navbar", Navbar);
+app.component("image-header", ImageHeader);
+app.component("content-section", ContentSection);
+app.component("footer-component", Footer);
+app.component("card-bornes", CardBornes);
+app.component("card-bornes2", CardBornes2);
+app.component("table-admin", TableAdmin);
+app.component("form-article", FormArticle);
+app.component("error-alert", ErrorAlert);
+
+app.mount("#app");
