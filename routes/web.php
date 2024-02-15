@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\ArticleController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -15,4 +16,18 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
+})->name('accueil');
+
+Route::get('/locations', function () {
+    return view('location');
+})->name('location');
+
+Route::get('/tarifs', function () {
+    return view('tarif');
+})->name('tarif');
+
+
+
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::resource('article', ArticleController::class)->except('show');
 });

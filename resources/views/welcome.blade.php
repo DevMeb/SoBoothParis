@@ -5,6 +5,6 @@
 @section('content')
     <div>
         {{-- Contenu de la page d'accueil --}}
-        <h1>Bienvenue sur notre site!</h1>
+        <h1>ACCUEIL</h1>
     </div>
 @endsection
