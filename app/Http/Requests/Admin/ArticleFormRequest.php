@@ -22,7 +22,7 @@ class ArticleFormRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'title' => ['required', 'min:8'],
+            'title' => ['required'],
             'content' => ['required'],
         ];
     }
@@ -31,6 +31,7 @@ class ArticleFormRequest extends FormRequest
     {
         return [
             'title.required' => 'Le titre est obligatoire.',
+            'title.min' => 'Le titre doit faire au moins 8 caractères.',
             'content.required' => 'Le contenu est obligatoire.'
         ];
     }

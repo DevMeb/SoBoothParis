@@ -6,12 +6,22 @@ const props = defineProps([
     'th',
     'edit',
     'articles',
-    'createRoute'
+    'createRoute',
+    'editRoute',
+    'destroyRoute',
 ])
+
+import { ref } from 'vue'
+
+const showConfirmationDialog = ref(false)
+
 </script>
 
 <template>
+
+    <confirmation-dialog :open="showConfirmationDialog"></confirmation-dialog>
     <div class="px-4 sm:px-6 lg:px-8">
+      <slot name="alert"></slot>
       <div class="sm:flex sm:items-center">
         <div class="sm:flex-auto">
           <h1 class="text-base font-semibold leading-6 text-gray-900">{{ title }}</h1>
@@ -35,13 +45,15 @@ const props = defineProps([
                 </tr>
               </thead>
               <tbody class="divide-y divide-gray-200">
-                <tr v-if="articles.length" v-for="article in articles" :key="article.title">
+                <tr v-if="articles.data.length" v-for="article in articles.data" :key="article.title">
                   <td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-0">{{ article.title }}</td>
                   <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">{{ article.content }}</td>
                   <td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-0">
-                    <a href="#" class="text-indigo-600 hover:text-indigo-900"
-                      >{{ edit }}<span class="sr-only">, {{ article.title }}</span></a
-                    >
+                    <a :href="editRoute.replace('__id__', article.id)" class="text-indigo-600 hover:text-indigo-900">{{ edit }}
+                      <span class="sr-only"></span>
+                    </a> 
+                    |
+                    <slot name="destroy" :article-id="article.id"></slot>
                   </td>
                 </tr>
                 <p v-else class="mt-2 text-sm text-gray-700">Aucune données crée !</p>

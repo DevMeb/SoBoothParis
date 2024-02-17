@@ -15,13 +15,7 @@ class ArticleController extends Controller
     public function index()
     {
         return view('admin.article.index', [
-            /*
-            'articles' => [
-                    ['title' => 'Article 1', 'content' => 'Content 1'],
-                    ['title' => 'Article 2', 'content' => 'Content 2']
-                ]
-                */
-            'articles' => Article::orderBy('created_at', 'desc')->paginate(25)
+            'articles' => Article::orderBy('created_at', 'desc')->paginate(2)
         ]);
     }
 
@@ -39,7 +33,8 @@ class ArticleController extends Controller
      */
     public function store(ArticleFormRequest $request)
     {
-        dd('ici');
+        $article = Article::create($request->validated());
+        return to_route('admin.article.index')->with('success', "L'article a bien été crée");
     }
 
     /**

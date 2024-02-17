@@ -26,8 +26,6 @@ Route::get('/tarifs', function () {
     return view('tarif');
 })->name('tarif');
 
-
-
 Route::prefix('admin')->name('admin.')->group(function () {
     Route::resource('article', ArticleController::class)->except('show');
 });
