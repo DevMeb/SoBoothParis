@@ -18,7 +18,10 @@
         @csrf
         @method($article->exists ? 'put' : 'post')
 
-        <form-article></form-article>
+        <form-article
+            :title='@json($article->title)'
+            :content='@json($article->content)'
+        ></form-article>
 
     </form>
 </div>

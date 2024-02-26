@@ -10,7 +10,12 @@ export default {
       fontFamily: {
         'coolvetica': ['Coolvetica', 'sans-serif'],
         'raleway': ['Raleway', 'sans-serif'],
-      }
+      },
+      colors: {
+        'color-start': '#070b0e',
+        'color-end': '#003b54',
+        'color-button': '#00AC9F'
+      },
     },
   },
   plugins: [

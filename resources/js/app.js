@@ -14,6 +14,7 @@ import ErrorAlert from '@/ErrorAlert.vue'
 import SidebarAdmin from '@/SidebarAdmin.vue'
 import SuccessAlert from '@/SuccessAlert.vue'
 import ConfirmationDialog from '@/ConfirmationDialog.vue'
+import Login from '@/Login.vue'
 
 const app = createApp({});
 
@@ -29,5 +30,6 @@ app.component("error-alert", ErrorAlert);
 app.component("sidebar-admin", SidebarAdmin);
 app.component("success-alert", SuccessAlert);
 app.component("confirmation-dialog", ConfirmationDialog);
+app.component("login", Login);
 
 app.mount("#app");

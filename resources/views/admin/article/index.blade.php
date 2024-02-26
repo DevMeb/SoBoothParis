@@ -21,11 +21,11 @@
             destroy-route="{{ route('admin.article.destroy', ['article' => '__id__']) }}"
         >
 
-            <template v-slot:destroy="{ articleId }">
+            <template v-slot:destroy="{ articleId, confirmDelete }">
                 <form :action="`{{ route('admin.article.destroy', ['article' => '__id__']) }}`.replace('__id__', articleId)" method="POST" >
                     @csrf
                     @method('delete')
-                    <button type="button">SUPPPRIMER</button>
+                    <button @click="confirmDelete($event)" type="button" class="text-red-600 hover:text-red-900">Supprimer</button>
                 </form>
             </template>
 

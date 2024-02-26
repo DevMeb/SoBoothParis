@@ -13,7 +13,17 @@
     <body>
         <div id="app">
             <header class="fixed top-0 z-[999] w-full">
-                <Navbar current-route="{{ Route::currentRouteName() }}" />
+                <Navbar current-route="{{ Route::currentRouteName() }}" :user="{{ Auth::user() }}">
+                
+                
+                    <template v-slot:logout>
+                        <form action="{{ route('logout') }}" method="POST">
+                            @csrf
+                            @method('delete')
+                            <button type="submit" class="rounded-full bg-color-button px-2.5 py-1 text-sm font-semibold text-white shadow-sm">Se déconnecter</button>
+                        </form>
+                    </template>
+                </Navbar>
             </header>
 
             <main>
