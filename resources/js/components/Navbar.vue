@@ -8,7 +8,12 @@
         { name: 'Blog', href: '/blog', routeName: 'blog' }
     ]
 
-    const props = defineProps(['currentRoute'])
+    const navigationAdmin = [
+        { name: 'Articles', href: '/admin/article', routeName: 'admin.article' },
+        { name: 'Localité', href: '/admin/localité', routeName: 'admin.localité' },
+    ]
+
+    const props = defineProps(['currentRoute', 'user'])
 
     import Dropdown from '@/Dropdown.vue'
     import DropdownMobile from '@/DropdownMobile.vue'
@@ -43,7 +48,7 @@
 </script>
 
 <template>
-    <Disclosure as="nav" class="bg-gray-800" v-slot="{ open }">
+    <Disclosure as="nav" class="bg-gradient-to-r from-color-start to-color-end" v-slot="{ open }">
       <div class="mx-auto w-full px-2 sm:px-6 lg:px-8">
         <div class="relative flex h-16 items-center justify-between">
           <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
@@ -62,23 +67,39 @@
             <div class="hidden sm:ml-6 sm:block">
               <div class="flex space-x-4">
 
-                <Dropdown name="Locations" :items="itemsLocations" :icons="iconsLocations" width="w-72" />
-                <Dropdown name="Nos Bornes" :items="itemsBornes" :icons="iconsBornes" width="w-48" />
-
-                <a v-for="item in navigation" 
-                    :key="item.name" 
-                    :href="item.href" 
-                    :class="[
-                        currentRoute === item.routeName ? 'bg-gray-900 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white',
-                        'rounded-md px-3 py-2 text-sm font-medium'
-                    ]" 
-                    :aria-current="currentRoute === item.routeName ? 'page' : undefined"
-                >
-                    {{ item.name }}
-                </a>
-
-                <button type="button" class="rounded-md bg-white px-2.5 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">Réservation</button>
-
+                <template v-if="!user">
+                  <Dropdown name="Locations" :items="itemsLocations" :icons="iconsLocations" width="w-72" />
+                  <Dropdown name="Nos Bornes" :items="itemsBornes" :icons="iconsBornes" width="w-48" />
+  
+                  <a v-for="item in navigation" 
+                      :key="item.name" 
+                      :href="item.href" 
+                      :class="[
+                          currentRoute === item.routeName ? 'bg-color-button' : '',
+                          'rounded-md px-3 py-2 text-sm font-medium text-white hover:bg-black/30'
+                      ]" 
+                      :aria-current="currentRoute === item.routeName ? 'page' : undefined"
+                  >
+                      {{ item.name }}
+                  </a>
+  
+                  <button type="button" class="rounded-full bg-color-button px-2.5 py-1 text-sm font-semibold text-white shadow-sm">Faire un devis</button>
+  
+                </template>
+                <template v-else>
+                  <a v-for="item in navigationAdmin" 
+                      :key="item.name" 
+                      :href="item.href" 
+                      :class="[
+                          currentRoute.substring(0, currentRoute.lastIndexOf('.')) === item.routeName ? 'bg-color-button' : '',
+                          'rounded-md px-3 py-2 text-sm font-medium text-white hover:bg-black/30'
+                      ]" 
+                      :aria-current="currentRoute === item.routeName ? 'page' : undefined"
+                  >
+                      {{ item.name }}
+                  </a>
+                  <slot name="logout"></slot>
+                </template>
               </div>
             </div>
           </div>

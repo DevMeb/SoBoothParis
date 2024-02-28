@@ -15,13 +15,7 @@ class ArticleController extends Controller
     public function index()
     {
         return view('admin.article.index', [
-            /*
-            'articles' => [
-                    ['title' => 'Article 1', 'content' => 'Content 1'],
-                    ['title' => 'Article 2', 'content' => 'Content 2']
-                ]
-                */
-            'articles' => Article::orderBy('created_at', 'desc')->paginate(25)
+            'articles' => Article::orderBy('created_at', 'desc')->paginate(10)
         ]);
     }
 
@@ -39,30 +33,33 @@ class ArticleController extends Controller
      */
     public function store(ArticleFormRequest $request)
     {
-        dd('ici');
+        $article = Article::create($request->validated());
+        return to_route('admin.article.index')->with('success', "L'article a bien été crée");
     }
 
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(string $id)
+    public function edit(Article $article)
     {
-        //
+        return view('admin.article.form', [ 'article' => $article ]);
     }
 
     /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, string $id)
+    public function update(ArticleFormRequest $request, Article $article)
     {
-        //
+        $article->update($request->validated());
+        return to_route('admin.article.index')->with('success', "L'article a bien été modifié");
     }
 
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(string $id)
+    public function destroy(Article $article)
     {
-        //
+        $article->delete();
+        return to_route('admin.article.index')->with('success', "L'article a bien été supprimé");
     }
 }

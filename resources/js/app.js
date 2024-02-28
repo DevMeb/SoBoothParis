@@ -11,6 +11,10 @@ import CardBornes2 from "@/CardBornes2.vue"
 import TableAdmin from "@/TableAdmin.vue"
 import FormArticle from '@/FormArticle.vue'
 import ErrorAlert from '@/ErrorAlert.vue'
+import SidebarAdmin from '@/SidebarAdmin.vue'
+import SuccessAlert from '@/SuccessAlert.vue'
+import ConfirmationDialog from '@/ConfirmationDialog.vue'
+import Login from '@/Login.vue'
 
 const app = createApp({});
 
@@ -23,5 +27,9 @@ app.component("card-bornes2", CardBornes2);
 app.component("table-admin", TableAdmin);
 app.component("form-article", FormArticle);
 app.component("error-alert", ErrorAlert);
+app.component("sidebar-admin", SidebarAdmin);
+app.component("success-alert", SuccessAlert);
+app.component("confirmation-dialog", ConfirmationDialog);
+app.component("login", Login);
 
 app.mount("#app");
