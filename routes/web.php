@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Admin\ArticleController;
+use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\AuthController;
 use Illuminate\Support\Facades\Route;
 
@@ -32,12 +33,17 @@ Route::get('/localité', function () {
 })->name('localité');
 
 
-Route::get('/login', [AuthController::class, 'login'])->name('login');
+Route::get('/login', [AuthController::class, 'login'])
+    ->middleware('guest')
+    ->name('login');
+
 Route::post('/login', [AuthController::class, 'doLogin']);
-Route::delete('/logout', [AuthController::class, 'logout'])->name('logout');
 
-
+Route::delete('/logout', [AuthController::class, 'logout'])
+    ->middleware('auth')
+    ->name('logout');
 
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
     Route::resource('article', ArticleController::class)->except('show');
+    Route::resource('localité', LocalitéController::class)->except('show');
 });
