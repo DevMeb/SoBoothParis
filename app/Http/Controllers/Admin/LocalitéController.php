@@ -5,7 +5,6 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Admin\LocalitéFormRequest;
 use App\Models\Localité;
-use Illuminate\Http\Request;
 use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Facades\Storage;
 
@@ -39,8 +38,7 @@ class LocalitéController extends Controller
      */
     public function create()
     {
-        $localité = new Localité();
-        return view('admin.localité.form', [ 'localité' => $localité ]);
+        return view('admin.localité.form', [ 'localité' => new Localité() ]);
     }
 
     /**
@@ -48,15 +46,27 @@ class LocalitéController extends Controller
      */
     public function store(LocalitéFormRequest $request)
     {
+        $localité = Localité::create($this->handleUploadFile(new Localité(), $request));
+        return to_route('admin.localité.index')
+            ->with('success', "La localité à bien été crée");
+    }
+
+    private function handleUploadFile(Localité $localité, LocalitéFormRequest $request) {
         $data = $request->validated();
+
         $image = $request->validated('image');
 
-        if ($image !== null && !$image->getError()) {
-            $data['image'] = $image->store('localité', 'public');
+        if ($image === null || $image->getError()) {
+            return $data;
         }
 
-        $localité = Localité::create($data);
-        return to_route('admin.localité.index')->with('success', "La localité à bien été crée");
+        if ($localité->image) {
+            Storage::disk('public')->delete($localité->image);
+        }
+
+        $data['image'] = $image->store('localité', 'public');
+
+        return $data;
     }
 
     /**
@@ -70,24 +80,31 @@ class LocalitéController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(string $id)
+    public function edit(Localité $localité)
     {
-        //
+        return view('admin.localité.form', [ 'localité' => $localité ]);
     }
 
     /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, string $id)
+    public function update(LocalitéFormRequest $request, Localité $localité)
     {
-        //
+        $localité->update($this->handleUploadFile($localité, $request));
+        return to_route('admin.localité.index')
+            ->with('success', "La localité a bien été modifié");
     }
 
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(string $id)
+    public function destroy(Localité $localité)
     {
-        //
+        if ($localité->image) {
+            Storage::disk('public')->delete($localité->image);
+        }
+        
+        $localité->delete();
+        return to_route('admin.localité.index')->with('success', "La localité a bien été supprimé");
     }
 }
