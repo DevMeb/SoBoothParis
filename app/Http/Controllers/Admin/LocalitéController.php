@@ -57,19 +57,22 @@ class LocalitéController extends Controller
     private function handleUploadFile(Localité $localité, LocalitéFormRequest $request) {
         $data = $request->validated();
 
-        $image = $request->validated('image');
+        if (array_key_exists('image', $data)) {
+            $image = $request->validated('image');
 
-        dd($request->validated());
+            if ($image === null || $image->getError()) {
+                return $data;
+            }
+    
+            if ($localité->image) {
+                Storage::disk('public')->delete($localité->image);
+            }
+    
+            $data['image'] = $image->store('localité', 'public');
+        } elseif(array_key_exists('imagePath', $data)) {
+            $data['image'] = $data['imagePath'];
 
-        if ($image === null || $image->getError()) {
-            return $data;
         }
-
-        if ($localité->image) {
-            Storage::disk('public')->delete($localité->image);
-        }
-
-        $data['image'] = $image->store('localité', 'public');
 
         return $data;
     }

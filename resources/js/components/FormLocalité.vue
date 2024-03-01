@@ -1,7 +1,9 @@
 <script setup>
-import { ref } from 'vue'
+import { ref, toRefs } from 'vue'
 
 const props = defineProps(['name', 'images', 'imageSelected'])
+
+const { name } = toRefs(props.name)
 
 const existingImage = ref(false)
 </script>
@@ -16,7 +18,7 @@ const existingImage = ref(false)
               <label for="name" class="block text-sm font-medium leading-6 text-gray-900">Nom</label>
               <div class="mt-2">
                 <div class="flex rounded-md shadow-sm ring-1 ring-inset ring-gray-300 focus-within:ring-2 focus-within:ring-inset focus-within:ring-indigo-600 sm:max-w-md">
-                  <input :value="name" type="text" name="name" id="name" autocomplete="name" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
+                  <input v-model="name" type="text" name="name" id="name" autocomplete="name" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
                 </div>
               </div>
             </div>
