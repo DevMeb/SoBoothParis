@@ -23,7 +23,8 @@ class LocalitéFormRequest extends FormRequest
     {
         return [
             'name' => ['required', 'min:4'],
-            'image' => ['required', 'image'],
+            'image' => ['image'],
+            'imagePath' => ['string']
         ];
     }
 
@@ -32,7 +33,7 @@ class LocalitéFormRequest extends FormRequest
         return [
             'name.required' => 'Le nom est obligatoire.',
             'name.min' => 'Le nom doit faire au moins 4 caractères.',
-            'image.required' => 'L\'image est obligatoire.'
+            'image.image' => 'L\'image doit être une image.'
         ];
     }
 }

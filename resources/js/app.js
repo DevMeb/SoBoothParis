@@ -19,6 +19,10 @@ import SuccessAlert from '@/SuccessAlert.vue'
 import ConfirmationDialog from '@/ConfirmationDialog.vue'
 import Login from '@/Login.vue'
 
+import List from '@/List.vue'
+
+import SelectImage from '@/SelectImage.vue'
+
 const app = createApp({});
 
 app.component("navbar", Navbar);
@@ -37,5 +41,9 @@ app.component("sidebar-admin", SidebarAdmin);
 app.component("success-alert", SuccessAlert);
 app.component("confirmation-dialog", ConfirmationDialog);
 app.component("login", Login);
+app.component("list", List);
+
+app.component("select-image", SelectImage);
+
 
 app.mount("#app");

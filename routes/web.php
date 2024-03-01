@@ -3,6 +3,7 @@
 use App\Http\Controllers\Admin\ArticleController;
 use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\AuthController;
+use App\Models\Localité;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -29,7 +30,7 @@ Route::get('/tarifs', function () {
 })->name('tarif');
 
 Route::get('/localité', function () {
-    return view('localité');
+    return view('localité', [ 'localités' => Localité::all() ]);
 })->name('localité');
 
 

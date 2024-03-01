@@ -19,5 +19,7 @@
         button-text="Trouvez votre ville ci-dessous"
     >
     </content-section>
+
+    <list :localités='@json($localités)'></list>
         
 @endsection

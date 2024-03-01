@@ -24,8 +24,10 @@
 
         <form-localité
             :name='@json(old('name', $localité->name))'
-            :image='@json($localité->content)'
-        ></form-localité>
+            :images='@json($images)'
+            :image-selected='@json($localité->image)'
+        >
+        </form-localité>
     </form>
 </div>
 @endsection

@@ -27,7 +27,7 @@ class LocalitéController extends Controller
 
         foreach($localités as $localité) {
 
-            $localité->imageUrl = Storage::disk('public')->url($localité->image);
+            $localité->imageUrl = $this->generateImageUrl($localité->image);
         }
 
         return $localités;
@@ -38,7 +38,10 @@ class LocalitéController extends Controller
      */
     public function create()
     {
-        return view('admin.localité.form', [ 'localité' => new Localité() ]);
+        return view('admin.localité.form', [ 
+            'localité' => new Localité(),
+            'images' => $this->transformImagesUrl(Localité::all(['id', 'image'])->toArray())
+        ]);
     }
 
     /**
@@ -55,6 +58,8 @@ class LocalitéController extends Controller
         $data = $request->validated();
 
         $image = $request->validated('image');
+
+        dd($request->validated());
 
         if ($image === null || $image->getError()) {
             return $data;
@@ -82,7 +87,10 @@ class LocalitéController extends Controller
      */
     public function edit(Localité $localité)
     {
-        return view('admin.localité.form', [ 'localité' => $localité ]);
+        return view('admin.localité.form', [ 
+            'localité' => $localité,
+            'images' => $this->transformImagesUrl(Localité::all(['id', 'image'])->toArray()) 
+        ]);
     }
 
     /**
@@ -106,5 +114,27 @@ class LocalitéController extends Controller
         
         $localité->delete();
         return to_route('admin.localité.index')->with('success', "La localité a bien été supprimé");
+    }
+
+    private function transformImagesUrl(array $imagesPath) {
+
+        $imagesSelect = [];
+
+        $imageSelect = [];
+
+        foreach($imagesPath as $imagePath) {
+            $imageSelect['id'] = $imagePath['id'];
+            $imageSelect['name'] = 'Image numéro ' . $imagePath['id'];
+            $imageSelect['avatar'] = $this->generateImageUrl($imagePath['image']);
+            $imageSelect['path'] = $imagePath['image'];
+            
+            $imagesSelect[] = $imageSelect;
+        }
+
+        return $imagesSelect;
+    }
+
+    private function generateImageUrl(string $imagePath) {
+        return Storage::disk('public')->url($imagePath);
     }
 }
