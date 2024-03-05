@@ -58,9 +58,9 @@ const confirmDelete = (button) => {
                   <td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-0">{{ localité.name }}</td>
                   <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
                     
-                    <img class="w-20 h-auto" :src="localité.imageUrl" alt="Image bannière" />
+                    <img class="h-16 w-auto" :src="localité.imageUrl" alt="Image bannière" />
                   </td>
-                  <td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-0 flex justify-end gap-1">
+                  <td class="whitespace-nowrap px-3 py-4 text-right text-sm text-gray-500 font-medium sm:pr-0 flex justify-end items-center gap-1">
                     <a :href="editRoute.replace('__id__', localité.id)" class="text-indigo-600 hover:text-indigo-900">Modifier
                       <span class="sr-only"></span>
                     </a> 

@@ -3,9 +3,13 @@ import { ref, toRefs } from 'vue'
 
 const props = defineProps(['name', 'images', 'imageSelected'])
 
-const { name } = toRefs(props.name)
+const { name, imageSelected } = toRefs(props)
 
 const existingImage = ref(false)
+//Si la localité possède une image alors on affiche le select image
+if (imageSelected !== null) {
+  existingImage.value = true
+}
 </script>
 
 <template>

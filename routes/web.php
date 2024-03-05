@@ -3,6 +3,7 @@
 use App\Http\Controllers\Admin\ArticleController;
 use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
 use App\Models\Localité;
 use Illuminate\Support\Facades\Route;
 
@@ -29,10 +30,12 @@ Route::get('/tarifs', function () {
     return view('tarif');
 })->name('tarif');
 
-Route::get('/localité', function () {
-    return view('localité', [ 'localités' => Localité::all() ]);
-})->name('localité');
+Route::prefix('localité')->name('localité.')->group(function () {
 
+    Route::get('/', [ControllersLocalitéController::class, 'index'])->name('index');
+    Route::get('/{localité}', [ControllersLocalitéController::class, 'show'])->name('show');
+
+});
 
 Route::get('/login', [AuthController::class, 'login'])
     ->middleware('guest')

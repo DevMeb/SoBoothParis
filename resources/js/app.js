@@ -23,6 +23,8 @@ import List from '@/List.vue'
 
 import SelectImage from '@/SelectImage.vue'
 
+import Avis from '@/Avis.vue'
+
 const app = createApp({});
 
 app.component("navbar", Navbar);
@@ -43,7 +45,52 @@ app.component("confirmation-dialog", ConfirmationDialog);
 app.component("login", Login);
 app.component("list", List);
 
+app.component("avis", Avis);
+
 app.component("select-image", SelectImage);
 
 
 app.mount("#app");
+
+document.addEventListener("DOMContentLoaded", function() {
+    const slides = document.querySelectorAll(".slide");
+    const dotsContainer = document.querySelector(".dots");
+  
+    let currentSlide = 0;
+  
+    // Initialize dots
+    slides.forEach((slide, index) => {
+      const dot = document.createElement("span");
+      dot.classList.add("dot");
+      dot.addEventListener("click", () => {
+        goToSlide(index);
+      });
+      dotsContainer.appendChild(dot);
+    });
+  
+    const dots = document.querySelectorAll(".dot");
+  
+    // Initialize first slide
+    slides[currentSlide]?.classList.add("active");
+    dots[currentSlide]?.classList.add("active");
+  
+    // Function to go to a specific slide
+    function goToSlide(n) {
+      slides[currentSlide].classList.remove("active");
+      dots[currentSlide].classList.remove("active");
+      currentSlide = (n + slides.length) % slides.length;
+      slides[currentSlide].classList.add("active");
+      dots[currentSlide].classList.add("active");
+    }
+  
+    // Event listeners for next and previous buttons
+    document.querySelector(".prev")?.addEventListener("click", () => {
+      goToSlide(currentSlide - 1);
+    });
+  
+    document.querySelector(".next")?.addEventListener("click", () => {
+      goToSlide(currentSlide + 1);
+    });
+  });
+  
+  

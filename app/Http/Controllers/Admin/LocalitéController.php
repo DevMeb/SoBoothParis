@@ -71,7 +71,6 @@ class LocalitéController extends Controller
             $data['image'] = $image->store('localité', 'public');
         } elseif(array_key_exists('imagePath', $data)) {
             $data['image'] = $data['imagePath'];
-
         }
 
         return $data;
@@ -111,7 +110,12 @@ class LocalitéController extends Controller
      */
     public function destroy(Localité $localité)
     {
-        if ($localité->image) {
+
+        $localités = Localité::all('image')->except($localité->id)->toArray();
+        $imageIsUsedByOtherLocalité = in_array($localité->image, array_column($localités, 'image'));
+
+        //On supprime l'image si la localité la possède && si elle n'est pas utilisé par une autre localité 
+        if ($localité->image && !$imageIsUsedByOtherLocalité) {
             Storage::disk('public')->delete($localité->image);
         }
         

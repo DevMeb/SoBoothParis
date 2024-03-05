@@ -26,15 +26,15 @@
                 </Navbar>
             </header>
 
-            <main>
+            <main class="mt-16">
                 @yield('content')
             </main>
 
-            <!-- 
-            <footer class="fixed bottom-0 z-[999] w-full">
+            
+            <footer>
                 <footer-component />
             </footer>
-            -->
+            
         </div>
     </body>
 </html>
