@@ -58,3 +58,78 @@
       left: -50px;
     }
   }
+
+
+
+
+  /* caroussel */
+  /*
+  .carousel-container {
+    position: relative;
+    max-width: 100%; 
+    margin: auto;
+    overflow: hidden;
+  }
+  
+  .carousel-slide {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+  }
+  
+  .carousel-slide.active {
+    display: block;
+  }
+  
+  
+*/
+
+.carousel {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+}
+
+.slide {
+  display: none;
+  flex: 0 0 100%;
+}
+
+.slide.active {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.dots {
+  text-align: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: #FFF;
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #00AC9F;
+}
+
+html {
+  overflow-x: hidden;
+}

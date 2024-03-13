@@ -34,7 +34,7 @@ class ArticleController extends Controller
     public function store(ArticleFormRequest $request)
     {
         $article = Article::create($request->validated());
-        return to_route('admin.article.index')->with('success', "L'article a bien été crée");
+        return to_route('admin.article.index')->with('success', "L'article à bien été crée");
     }
 
     /**

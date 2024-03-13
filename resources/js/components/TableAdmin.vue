@@ -58,7 +58,7 @@ const confirmDelete = (button) => {
                 </tr>
               </thead>
               <tbody class="divide-y divide-gray-200">
-                <tr v-if="articles.data.length" v-for="article in articles.data" :key="article.title">
+                <tr v-if="articles.data.length" v-for="article in articles.data" :key="article.id">
                   <td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-gray-900 sm:pl-0">{{ article.title }}</td>
                   <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">{{ article.content }}</td>
                   <td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-0 flex justify-end gap-1">

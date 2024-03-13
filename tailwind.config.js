@@ -14,13 +14,14 @@ export default {
       colors: {
         'color-start': '#070b0e',
         'color-end': '#003b54',
-        'color-button': '#00AC9F'
+        'color-button': '#00AC9F',
+        'custom-blue': '#003B54',
       },
     },
   },
   plugins: [
     require('@tailwindcss/aspect-ratio'),
-    require('@tailwindcss/forms'),
+    require('@tailwindcss/forms')
   ],
 }
 

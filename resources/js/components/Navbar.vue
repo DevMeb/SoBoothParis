@@ -65,7 +65,7 @@
               <img class="h-16 w-auto logo" src="/public/images/logo_white_icon.png" alt="Your Company" />
             </div>
             <div class="hidden sm:ml-6 sm:block">
-              <div class="flex space-x-4">
+              <div class="flex space-x-4 items-center">
 
                 <template v-if="!user">
                   <Dropdown name="Locations" :items="itemsLocations" :icons="iconsLocations" width="w-72" />
