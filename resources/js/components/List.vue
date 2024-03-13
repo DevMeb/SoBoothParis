@@ -22,7 +22,7 @@ const props = defineProps(['localités']);
   <div class="mx-auto max-w-7xl px-6 lg:px-8">
     <ul role="list" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
       <li v-for="localité in localités" :key="localité.id" class="col-span-1 divide-y divide-gray-200 rounded-lg bg-white shadow">
-        <a :href="`localité/` + localité.id" class="focus:outline-none">
+        <a :href="`localité/${localité.slug}-${localité.id}`" class="focus:outline-none">
           <div class="flex w-full items-center justify-between space-x-6 p-6">
             <div class="flex-1 truncate">
               <div class="flex items-center space-x-3">

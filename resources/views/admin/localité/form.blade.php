@@ -23,9 +23,8 @@
         @method($localité->exists ? 'put' : 'post')
 
         <form-localité
-            :name='@json(old('name', $localité->name))'
+            :localité='@json($localité)'
             :images='@json($images)'
-            :image-selected='@json($localité->image)'
         >
         </form-localité>
     </form>

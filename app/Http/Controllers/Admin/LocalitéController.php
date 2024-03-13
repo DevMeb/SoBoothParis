@@ -7,6 +7,7 @@ use App\Http\Requests\Admin\LocalitéFormRequest;
 use App\Models\Localité;
 use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 
 class LocalitéController extends Controller
 {
@@ -49,9 +50,15 @@ class LocalitéController extends Controller
      */
     public function store(LocalitéFormRequest $request)
     {
-        $localité = Localité::create($this->handleUploadFile(new Localité(), $request));
-        return to_route('admin.localité.index')
-            ->with('success', "La localité à bien été crée");
+        $data = $this->handleUploadFile(new Localité(), $request);
+
+        // Définir le slug dans le tableau $data
+        $data['slug'] = Str::slug($data['name']);
+
+        // Créer la localité en base de données avec le tableau $data
+        $localité = Localité::create($data);
+
+        return to_route('admin.localité.index')->with('success', "La localité a bien été créée");
     }
 
     private function handleUploadFile(Localité $localité, LocalitéFormRequest $request) {
@@ -132,7 +139,7 @@ class LocalitéController extends Controller
         foreach($imagesPath as $imagePath) {
             $imageSelect['id'] = $imagePath['id'];
             $imageSelect['name'] = 'Image numéro ' . $imagePath['id'];
-            $imageSelect['avatar'] = $this->generateImageUrl($imagePath['image']);
+            $imageSelect['pathUrl'] = $this->generateImageUrl($imagePath['image']);
             $imageSelect['path'] = $imagePath['image'];
             
             $imagesSelect[] = $imageSelect;

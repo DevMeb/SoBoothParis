@@ -1,34 +1,22 @@
 <script setup>
-  import { ref } from 'vue'
-  import { Listbox, ListboxButton, ListboxLabel, ListboxOption, ListboxOptions } from '@headlessui/vue'
-  import { CheckIcon, ChevronUpDownIcon } from '@heroicons/vue/20/solid'
+import { Listbox, ListboxButton, ListboxLabel, ListboxOption, ListboxOptions } from '@headlessui/vue'
+import { CheckIcon, ChevronUpDownIcon } from '@heroicons/vue/20/solid'
+import { ref } from 'vue'
 
+const { selectedImage, images } = defineProps(['selectedImage', 'images'])
 
-  const props = defineProps(['images', 'imageSelected'])
-
-  const selectedImageFound = props.images.find(imageObj => imageObj.path === props.imageSelected);
-  const selected = ref(null)
-
-  if (selectedImageFound) {
-      selected.value = selectedImageFound
-  }
-
-  const emit = defineEmits(['new-image'])
-  const handleNewImage = () => {
-    emit('new-image')
-  }
-
+const selectedImageRef = ref(selectedImage)
 </script>
 
 <template>
-    <Listbox as="div" v-model="selected">
+    <Listbox as="div" v-model="selectedImageRef">
       <ListboxLabel class="block text-sm font-medium leading-6 text-gray-900">Choisir une image bannière existante</ListboxLabel>
       <div class="relative mt-2">
         <ListboxButton class="relative w-full cursor-default rounded-md bg-white py-1.5 pl-3 pr-10 text-left text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 sm:text-sm sm:leading-6">
-          <span class="flex items-center" v-if="selected">
-            <img :src="selected.avatar" alt="" class="h-16 w-auto flex-shrink-0 rounded-full" />
-            <span class="ml-3 block truncate">{{ selected.name }}</span>
-            <input type="hidden" name="imagePath" :value="selected.path"/>
+          <span class="flex items-center" v-if="selectedImageRef">
+            <img :src="selectedImageRef.pathUrl" alt="" class="h-16 w-auto flex-shrink-0 rounded-full" />
+            <span class="ml-3 block truncate">{{ selectedImageRef.name }}</span>
+            <input type="hidden" name="imagePath" :value="selectedImageRef.path"/>
           </span>
           <span v-else>
             <span class="ml-3 block truncate">Sélectionner une image</span>
@@ -43,7 +31,7 @@
             <ListboxOption as="template" v-for="image in images" :key="image.id" :value="image" v-slot="{ active, selected }">
               <li :class="[active ? 'bg-indigo-600 text-white' : 'text-gray-900', 'relative cursor-default select-none py-2 pl-3 pr-9']">
                 <div class="flex items-center">
-                  <img :src="image.avatar" alt="" class="h-16 w-auto flex-shrink-0 rounded-full" />
+                  <img :src="image.pathUrl" alt="" class="h-16 w-auto flex-shrink-0 rounded-full" />
                   <span :class="[selected ? 'font-semibold' : 'font-normal', 'ml-3 block truncate']">{{ image.name }}</span>
                 </div>
   
@@ -56,18 +44,4 @@
         </transition>
       </div>
     </Listbox>
-
-    <fieldset>
-        <legend class="sr-only">Image choices</legend>
-        <div class="space-y-5 mt-8">
-          <div class="relative flex items-start">
-            <div class="flex h-6 items-center">
-              <input @change="handleNewImage" id="existingImage" aria-describedby="existing-image" name="existing-image" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-600" />
-            </div>
-            <div class="ml-3 text-sm leading-6">
-              <label for="comments" class="font-medium text-gray-900">Ajouter une nouvelle bannière</label>
-            </div>
-          </div>
-        </div>
-    </fieldset>
 </template>

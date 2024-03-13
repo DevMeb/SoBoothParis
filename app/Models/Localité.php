@@ -12,11 +12,8 @@ class Localité extends Model
 
     public $fillable = [
         'name',
-        'image',    
+        'image',
+        'slug'    
     ];
-
-    public function imageUrl()
-    {
-        return Storage::disk('public')->url($this->image);
-    }
+    
 }

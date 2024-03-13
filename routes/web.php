@@ -30,10 +30,18 @@ Route::get('/tarifs', function () {
     return view('tarif');
 })->name('tarif');
 
+
+
 Route::prefix('localité')->name('localité.')->group(function () {
 
+    $idRegex = '[0-9]+';
+    $slugRegex = '[0-9a-z\-]+';
+
     Route::get('/', [ControllersLocalitéController::class, 'index'])->name('index');
-    Route::get('/{localité}', [ControllersLocalitéController::class, 'show'])->name('show');
+    Route::get('/{slug}-{localité}', [ControllersLocalitéController::class, 'show'])->name('show')->where([
+        'slug' => $slugRegex,
+        'localité' => $idRegex
+    ]);
 
 });
 

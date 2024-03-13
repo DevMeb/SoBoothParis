@@ -1,15 +1,18 @@
 <script setup>
-import { ref, toRefs } from 'vue'
+import { ref, computed } from 'vue'
 
-const props = defineProps(['name', 'images', 'imageSelected'])
+const { localité, images } = defineProps(['localité', 'images'])
 
-const { name, imageSelected } = toRefs(props)
+//const name = ref(localité.name)
+//const imagePath = ref(localité.image)
 
-const existingImage = ref(false)
-//Si la localité possède une image alors on affiche le select image
-if (imageSelected !== null) {
-  existingImage.value = true
+const currentInputType = ref(localité.image ? 'select' : 'upload');
+
+const toggleInputType = (type) => {
+  currentInputType.value = type
 }
+const selectedImage = computed(() => images.find(image => image.path === localité.image) || null)
+
 </script>
 
 <template>
@@ -22,14 +25,12 @@ if (imageSelected !== null) {
               <label for="name" class="block text-sm font-medium leading-6 text-gray-900">Nom</label>
               <div class="mt-2">
                 <div class="flex rounded-md shadow-sm ring-1 ring-inset ring-gray-300 focus-within:ring-2 focus-within:ring-inset focus-within:ring-indigo-600 sm:max-w-md">
-                  <input v-model="name" type="text" name="name" id="name" autocomplete="name" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
+                  <input v-model="localité.name" type="text" name="name" id="name" autocomplete="name" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
                 </div>
               </div>
             </div>
-
             
-            
-            <div class="sm:col-span-4" v-if="!existingImage">
+            <div class="sm:col-span-4" v-if="currentInputType === 'upload'">
               <label for="image" class="block text-sm font-medium leading-6 text-gray-900">Ajouter une nouvelle bannière</label>
               <div class="mt-2">
                 <div class="flex rounded-md shadow-sm ring-1 ring-inset ring-gray-300 focus-within:ring-2 focus-within:ring-inset focus-within:ring-indigo-600 sm:max-w-md">
@@ -38,11 +39,11 @@ if (imageSelected !== null) {
               </div>
 
               <fieldset>
-                <legend class="sr-only">Image choices</legend>
+                <legend class="sr-only">Choix Images</legend>
                 <div class="space-y-5 mt-8">
                   <div class="relative flex items-start">
                     <div class="flex h-6 items-center">
-                      <input v-model="existingImage" id="existingImage" aria-describedby="existing-image" name="existing-image" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-600" />
+                      <input v-model="showUploadInput" @click="toggleInputType('select')" id="uploadCheckbox" aria-describedby="uploadCheckboxe" name="uploadCheckbox" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-600" />
                     </div>
                     <div class="ml-3 text-sm leading-6">
                       <label for="comments" class="font-medium text-gray-900">Choisir une bannière existante</label>
@@ -52,8 +53,22 @@ if (imageSelected !== null) {
               </fieldset>
             </div>
 
-            <div v-else class="sm:col-span-4">
-              <select-image :images="images" :image-selected="imageSelected" @new-image="existingImage = false"></select-image>
+            <div v-if="currentInputType === 'select'" class="sm:col-span-4">
+              <select-image :images="images" :selected-image="selectedImage"></select-image>
+
+              <fieldset>
+                <legend class="sr-only">Choix Image</legend>
+                <div class="space-y-5 mt-8">
+                  <div class="relative flex items-start">
+                    <div class="flex h-6 items-center">
+                      <input @click="toggleInputType('upload')" id="selectCheckbox" aria-describedby="selectCheckbox" name="selectCheckbox" type="checkbox" class="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-600" />
+                    </div>
+                    <div class="ml-3 text-sm leading-6">
+                      <label for="comments" class="font-medium text-gray-900">Ajouter une nouvelle bannière</label>
+                    </div>
+                  </div>
+                </div>
+            </fieldset>
             </div>
 
           </div>
