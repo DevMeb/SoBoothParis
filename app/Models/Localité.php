@@ -10,10 +10,19 @@ class Localité extends Model
 {
     use HasFactory;
 
-    public $fillable = [
+    protected $fillable = [
         'name',
         'image',
-        'slug'    
+        'slug',
+        'title1',
+        'title2',
+        'title3',
+        'title4',
+        'text1',
+        'text2',
+        'text3',
+        'text4',
+        'text5'
     ];
     
 }

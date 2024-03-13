@@ -50,46 +50,43 @@ class LocalitéController extends Controller
      */
     public function store(LocalitéFormRequest $request)
     {
-        $data = $this->handleUploadFile(new Localité(), $request);
+        $data = $this->prepareLocalitéData($request);
+        $data['image'] = $this->handleImagePath(new Localité(), $request);
+        
+        //dd($data);
 
-        // Définir le slug dans le tableau $data
-        $data['slug'] = Str::slug($data['name']);
+        Localité::create($data);
 
-        // Créer la localité en base de données avec le tableau $data
-        $localité = Localité::create($data);
-
-        return to_route('admin.localité.index')->with('success', "La localité a bien été créée");
+        return to_route('admin.localité.index')
+            ->with('success', "La localité a bien été créée");
     }
 
-    private function handleUploadFile(Localité $localité, LocalitéFormRequest $request) {
+    private function prepareLocalitéData(LocalitéFormRequest $request) {
         $data = $request->validated();
+        $data['slug'] = Str::slug($data['name']);
+        return $data;
+    }
 
-        if (array_key_exists('image', $data)) {
-            $image = $request->validated('image');
-
-            if ($image === null || $image->getError()) {
-                return $data;
-            }
+    private function handleImagePath(Localité $localité, LocalitéFormRequest $request) {
+        $data = $request->validated();
     
+        // Gère le nouveau téléchargement d'image
+        if (isset($data['image'])) {
+            $image = $data['image'];
+    
+            // Si l'image actuelle existe, la supprime
             if ($localité->image) {
                 Storage::disk('public')->delete($localité->image);
             }
     
-            $data['image'] = $image->store('localité', 'public');
-        } elseif(array_key_exists('imagePath', $data)) {
-            $data['image'] = $data['imagePath'];
+            // Stocke et retourne le nouveau chemin de l'image
+            return $image->store('localité', 'public');
         }
-
-        return $data;
+    
+        // Gère le cas où un chemin d'image existant est fourni
+        return $data['imagePath'] ?? null;
     }
-
-    /**
-     * Display the specified resource.
-     */
-    public function show(string $id)
-    {
-        //
-    }
+    
 
     /**
      * Show the form for editing the specified resource.
@@ -107,7 +104,11 @@ class LocalitéController extends Controller
      */
     public function update(LocalitéFormRequest $request, Localité $localité)
     {
-        $localité->update($this->handleUploadFile($localité, $request));
+        $data = $this->prepareLocalitéData($request);
+        $data['image'] = $this->handleImagePath($localité, $request);
+
+        $localité->update($data);
+        
         return to_route('admin.localité.index')
             ->with('success', "La localité a bien été modifié");
     }
@@ -117,36 +118,42 @@ class LocalitéController extends Controller
      */
     public function destroy(Localité $localité)
     {
+        // Vérifier si une autre localité utilise la même image
+        $imageIsUsedByAnotherLocalité = Localité::where('image', $localité->image)->where('id', '!=', $localité->id)->exists();
 
-        $localités = Localité::all('image')->except($localité->id)->toArray();
-        $imageIsUsedByOtherLocalité = in_array($localité->image, array_column($localités, 'image'));
-
-        //On supprime l'image si la localité la possède && si elle n'est pas utilisé par une autre localité 
-        if ($localité->image && !$imageIsUsedByOtherLocalité) {
-            Storage::disk('public')->delete($localité->image);
+        // Si l'image n'est pas utilisée ailleurs, la supprimer
+        if (!$imageIsUsedByAnotherLocalité) {
+            $this->deleteImageIfExists($localité->image);
         }
-        
+
         $localité->delete();
-        return to_route('admin.localité.index')->with('success', "La localité a bien été supprimé");
+
+        return to_route('admin.localité.index')->with('success', "La localité a bien été supprimée");
+    }
+
+    private function deleteImageIfExists($imagePath) {
+        if ($imagePath && Storage::disk('public')->exists($imagePath)) {
+            Storage::disk('public')->delete($imagePath);
+        }
     }
 
     private function transformImagesUrl(array $imagesPath) {
-
         $imagesSelect = [];
-
-        $imageSelect = [];
-
-        foreach($imagesPath as $imagePath) {
-            $imageSelect['id'] = $imagePath['id'];
-            $imageSelect['name'] = 'Image numéro ' . $imagePath['id'];
-            $imageSelect['pathUrl'] = $this->generateImageUrl($imagePath['image']);
-            $imageSelect['path'] = $imagePath['image'];
-            
+    
+        foreach ($imagesPath as $imagePath) {
+            $imageSelect = [
+                'id' => $imagePath['id'],
+                'name' => 'Image numéro ' . $imagePath['id'],
+                'pathUrl' => $this->generateImageUrl($imagePath['image']),
+                'path' => $imagePath['image'],
+            ];
+    
             $imagesSelect[] = $imageSelect;
         }
-
+    
         return $imagesSelect;
     }
+    
 
     private function generateImageUrl(string $imagePath) {
         return Storage::disk('public')->url($imagePath);
