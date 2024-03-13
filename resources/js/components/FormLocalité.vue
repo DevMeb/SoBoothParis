@@ -71,6 +71,77 @@ const selectedImage = computed(() => images.find(image => image.path === localit
             </fieldset>
             </div>
 
+            <div class="sm:col-span-4">
+              <label for="title1" class="block text-sm font-medium leading-6 text-gray-900">Titre 1</label>
+              <div class="mt-2">
+                <div class="flex rounded-md shadow-sm ring-1 ring-inset ring-gray-300 focus-within:ring-2 focus-within:ring-inset focus-within:ring-indigo-600 sm:max-w-md">
+                  <input v-model="localité.title1" type="text" name="title1" id="title1" autocomplete="title1" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
+                </div>
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="title2" class="block text-sm font-medium leading-6 text-gray-900">Titre 2</label>
+              <div class="mt-2">
+                <div class="flex rounded-md shadow-sm ring-1 ring-inset ring-gray-300 focus-within:ring-2 focus-within:ring-inset focus-within:ring-indigo-600 sm:max-w-md">
+                  <input v-model="localité.title2" type="text" name="title2" id="title2" autocomplete="title2" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
+                </div>
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="text1" class="block text-sm font-medium leading-6 text-gray-900">Texte 1</label>
+              <div class="mt-2">
+                <textarea v-model="localité.text1" rows="4" name="text1" id="text1" class="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="text2" class="block text-sm font-medium leading-6 text-gray-900">Texte 2</label>
+              <div class="mt-2">
+                <textarea v-model="localité.text2" rows="4" name="text2" id="text2" class="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="text3" class="block text-sm font-medium leading-6 text-gray-900">Texte 3</label>
+              <div class="mt-2">
+                <textarea v-model="localité.text3" rows="4" name="text3" id="text3" class="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="text4" class="block text-sm font-medium leading-6 text-gray-900">Texte 4</label>
+              <div class="mt-2">
+                <textarea v-model="localité.text4" rows="4" name="text4" id="text4" class="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="title3" class="block text-sm font-medium leading-6 text-gray-900">Titre 3</label>
+              <div class="mt-2">
+                <div class="flex rounded-md shadow-sm ring-1 ring-inset ring-gray-300 focus-within:ring-2 focus-within:ring-inset focus-within:ring-indigo-600 sm:max-w-md">
+                  <input v-model="localité.title3" type="text" name="title3" id="title3" autocomplete="title3" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
+                </div>
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="title4" class="block text-sm font-medium leading-6 text-gray-900">Titre 4</label>
+              <div class="mt-2">
+                <div class="flex rounded-md shadow-sm ring-1 ring-inset ring-gray-300 focus-within:ring-2 focus-within:ring-inset focus-within:ring-indigo-600 sm:max-w-md">
+                  <input v-model="localité.title4" type="text" name="title4" id="title4" autocomplete="title4" class="block flex-1 border-0 bg-transparent py-1.5 pl-1 text-gray-900 placeholder:text-gray-400 focus:ring-0 sm:text-sm sm:leading-6" />
+                </div>
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="text5" class="block text-sm font-medium leading-6 text-gray-900">Text 5</label>
+              <div class="mt-2">
+                <textarea v-model="localité.text5" rows="4" name="text5" id="text5" class="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+              </div>
+            </div>
+
           </div>
         </div>
       </div>

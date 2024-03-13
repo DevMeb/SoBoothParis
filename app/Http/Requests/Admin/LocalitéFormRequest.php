@@ -22,7 +22,16 @@ class LocalitéFormRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'name' => ['required', 'min:4'],
+            'name' => ['required', 'string'],
+            'title1' => ['required', 'string'],
+            'title2' => ['required', 'string'],
+            'text1' => ['required', 'string'],
+            'text2' => ['required', 'string'],
+            'text3' => ['required', 'string'],
+            'text4' => ['required', 'string'],
+            'title3' => ['required', 'string'],
+            'title4' => ['required', 'string'],
+            'text5' => ['required', 'string'],
             'image' => ['image'],
             'imagePath' => ['string']
         ];
@@ -32,7 +41,7 @@ class LocalitéFormRequest extends FormRequest
     {
         return [
             'name.required' => 'Le nom est obligatoire.',
-            'name.min' => 'Le nom doit faire au moins 4 caractères.',
+            'name.string' => 'Le nom doit être une chaîne de caractère.',
             'image.image' => 'L\'image doit être une image.'
         ];
     }
