@@ -6,25 +6,25 @@
 
 <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
 
-    <img class="m-auto mt-24 mb-12 rounded-[40px]" src="{{$localité->imagePath}}">
+    <img class="m-auto mt-24 mb-12 rounded-[30px]" src="{{$localité->imagePath}}" alt="Image bannière">
  
-    <h2 class="text-center mb-12 text-color-button text-[25px] sm:text-[30px] font-bold">{{ $localité->title1 }}</h2>
+    <h2 class="text-center mb-12 text-color-button text-[25px] sm:text-[35px] font-bold">{{ $localité->title1 }}</h2>
 
     <ul role="list" class="grid grid-cols-[minmax(0,_0.75fr)] justify-center gap-x-4 gap-y-8 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-3 xl:gap-x-8 mb-20">
         <li class="relative">
-          <div class="mx-auto group aspect-h-[16] aspect-w-10 block w-[80%] overflow-hidden rounded-[40px] bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100">
+          <div class="mx-auto group aspect-h-[16] aspect-w-10 block w-[80%] overflow-hidden rounded-[30px] bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100">
             <img src="{{ asset('images/bornes/borne_1.png') }}" alt="Borne 1" class="pointer-events-none object-cover group-hover:opacity-75" />
           </div>
           <button type="button" class="flex justify-center absolute bottom-[-15px] left-1/2 transform -translate-x-1/2 underline rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">Découvrir</button>
         </li>
         <li class="relative">
-            <div class="mx-auto group aspect-h-[16] aspect-w-10 block w-[80%] overflow-hidden rounded-[40px] bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100">
+            <div class="mx-auto group aspect-h-[16] aspect-w-10 block w-[80%] overflow-hidden rounded-[30px] bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100">
               <img src="{{ asset('images/bornes/borne_2.png') }}" alt="Borne 1" class="pointer-events-none object-cover group-hover:opacity-75" />
             </div>
             <button type="button" class="flex justify-center absolute bottom-[-15px] left-1/2 transform -translate-x-1/2 absolute bottom-[-15px] underline rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">Découvrir</button>
         </li>
         <li class="relative">
-            <div class="mx-auto group aspect-h-[16] aspect-w-10 block w-[80%] overflow-hidden rounded-[40px] bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100">
+            <div class="mx-auto group aspect-h-[16] aspect-w-10 block w-[80%] overflow-hidden rounded-[30px] bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100">
               <img src="{{ asset('images/bornes/borne_3.png') }}" alt="Borne 1" class="pointer-events-none object-cover group-hover:opacity-75" />
             </div>
             <button type="button" class="flex justify-center absolute bottom-[-15px] left-1/2 transform -translate-x-1/2 absolute bottom-[-15px] underline rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">Découvrir</button>
