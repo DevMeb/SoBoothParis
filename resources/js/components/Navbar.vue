@@ -15,6 +15,8 @@
 
     const props = defineProps(['currentRoute', 'user'])
 
+    console.log('CURRENT ROUTE NAME', props.currentRoute)
+
     import Dropdown from '@/Dropdown.vue'
     import DropdownMobile from '@/DropdownMobile.vue'
 
@@ -50,7 +52,7 @@
 <template>
     <Disclosure as="nav" class="bg-gradient-to-r from-color-start to-color-end" v-slot="{ open }">
       <div class="mx-auto w-full px-2 sm:px-6 lg:px-8">
-        <div class="relative flex h-16 items-center justify-between">
+        <div class="relative flex h-24 items-center justify-between">
           <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
             <!-- Mobile menu button-->
             <DisclosureButton class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
@@ -62,10 +64,10 @@
           </div>
           <div class="flex flex-1 items-center justify-center sm:justify-between"> <!-- Remove because logo too big sm:items-stretch -->
             <div class="flex flex-shrink-0 items-center">
-              <img class="h-16 w-auto logo" src="/public/images/logo_white_icon.png" alt="Your Company" />
+              <img class="h-48 w-auto logo" src="/public/images/logo_white_big.png" alt="Your Company" />
             </div>
             <div class="hidden sm:ml-6 sm:block">
-              <div class="flex space-x-4 items-center">
+              <div class="flex space-x-2 items-center">
 
                 <template v-if="!user">
                   <Dropdown name="Locations" :items="itemsLocations" :icons="iconsLocations" width="w-72" />
@@ -75,15 +77,16 @@
                       :key="item.name" 
                       :href="item.href" 
                       :class="[
-                          currentRoute === item.routeName ? 'bg-color-button' : '',
-                          'rounded-md px-3 py-2 text-sm font-medium text-white hover:bg-black/30'
+                        currentRoute.substring(0, currentRoute.lastIndexOf('.')) === item.routeName ? 'bg-color-button' : '',
+                          'rounded-md px-3 py-2 text-base font-medium text-white hover:bg-black/30'
                       ]" 
                       :aria-current="currentRoute === item.routeName ? 'page' : undefined"
                   >
                       {{ item.name }}
                   </a>
   
-                  <button type="button" class="rounded-full bg-color-button px-2.5 py-1 text-sm font-semibold text-white shadow-sm">Faire un devis</button>
+                  <!-- Ajoute une classe supplémentaire spécifique à ce bouton -->
+                  <button type="button" class="specific-margin rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-sm">Faire un devis</button>
   
                 </template>
                 <template v-else>
@@ -92,7 +95,7 @@
                       :href="item.href" 
                       :class="[
                           currentRoute.substring(0, currentRoute.lastIndexOf('.')) === item.routeName ? 'bg-color-button' : '',
-                          'rounded-md px-3 py-2 text-sm font-medium text-white hover:bg-black/30'
+                          'rounded-md px-3 py-2 text-base font-medium text-white hover:bg-black/30'
                       ]" 
                       :aria-current="currentRoute === item.routeName ? 'page' : undefined"
                   >

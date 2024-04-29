@@ -4,7 +4,7 @@
 
 @section('content')
 
-    <div class="mt-[64px] pt-4">
+    <div class="pt-4">
 
         <table-localité
             :localités='@json($localités)'

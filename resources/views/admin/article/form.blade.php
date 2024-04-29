@@ -4,7 +4,7 @@
 
 @section('content')
 
-<div class="mx-auto max-w-7xl sm:px-6 lg:px-8 mt-[64px] pt-4">
+<div class="mx-auto max-w-7xl sm:px-6 lg:px-8 pt-4">
 
     @if($errors->any())
         <error-alert 
