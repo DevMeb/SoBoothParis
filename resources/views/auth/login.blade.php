@@ -3,7 +3,7 @@
 @section('title', 'Se connecter')
 
 @section('content')
-    <div class="mt-[64px] pt-4">
+    <div>
 
         <login>
 

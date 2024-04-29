@@ -3,7 +3,7 @@
 @section('title', 'Administration')
 
 @section('content')
-    <div class="mt-[64px] pt-4">
+    <div class="pt-4">
 
         @php
             $tableHeaders = ['Titre', 'Contenu'];
