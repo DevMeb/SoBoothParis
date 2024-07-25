@@ -52,6 +52,7 @@ app.component("select-image", SelectImage);
 
 app.mount("#app");
 
+/** Caroussel for locality **/
 document.addEventListener("DOMContentLoaded", function() {
     const slides = document.querySelectorAll(".slide");
     const dotsContainer = document.querySelector(".dots");
