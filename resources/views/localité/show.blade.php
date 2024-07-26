@@ -121,6 +121,8 @@
         </div>
     </div>
 
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
+
     <ul role="list" class="h-auto mt-20 grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-24 justify-center items-center">
         <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:ml-auto lg:mr-0">
             <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
@@ -197,6 +199,9 @@
     <div class="text-center">
         <button type="button" class="mt-12 mb-12 rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-custom">Estimer mon prix</button>
     </div>
+
+</div>
+
 
     <avis></avis>
 </div>
