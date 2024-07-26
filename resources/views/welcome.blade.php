@@ -262,54 +262,197 @@
             </div>
         </div>
 
-        <!-- Filtre en 4 étapes -->
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
 
-        <div class="h-[800px] relative bg-no-repeat bg-contain bg-small-custom-x md:bg-center" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
-            <h2 class="text-left text-3xl font-bold pt-12 pb-12 pl-12 text-[#00AC9F]">Votre filtre <span class="bg-[#003B54] rounded p-1"> personnalisé </span> <br> <span class="pl-20"> en 4 étapes </span></h2>
+            <!-- Filtre en 4 étapes -->
+            <div class="h-[800px] relative bg-no-repeat bg-contain bg-small-custom-x md:bg-custom-x" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
+                <h2 class="text-left text-3xl font-bold pt-12 pb-12 pl-12 text-[#00AC9F]">Votre filtre <span class="bg-[#003B54] rounded p-1"> personnalisé </span> <br> <span class="pl-20"> en 4 étapes </span></h2>
 
-            <div class="grid grid-cols-1 gap-12 w-[95%] md:w-[90%] lg:w-[80%] xl:w-[75%] mx-auto">
-                <!-- Step 1 -->
-                <div class="flex justify-left pl-2 md:justify-start lg:ml-28 xl:ml-44">
-                    <div class="text-left leading-4 min-w-64">
-                        <h3 class="font-bold text-[#003B54] text-[22px]">ÉTAPE 1</h3>
-                        <p class="font-coolvetica font-semibold text-[#003B54] text-[18px] pt-1">Définir le format</p>
-                        <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Choisir le format de votre cadre <br> photo parmi ceux proposés.</p>
+                <div class="grid grid-cols-1 gap-12 w-[95%] md:w-[90%] lg:w-[80%] xl:w-[75%] mx-auto">
+                    <!-- Step 1 -->
+                    <div class="flex justify-left pl-2 md:justify-start lg:ml-28 xl:ml-44">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#003B54] text-[22px]">ÉTAPE 1</h3>
+                            <p class="font-coolvetica font-semibold text-[#003B54] text-[18px] pt-1">Définir le format</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Choisir le format de votre cadre <br> photo parmi ceux proposés.</p>
+                        </div>
                     </div>
-                </div>
-                <!-- Step 2 -->
-                <div class="flex justify-left pl-2 md:justify-end lg:mr-18">
-                    <div class="text-left leading-4 min-w-64">
-                        <h3 class="font-bold text-[#0085FC] text-[22px]">ÉTAPE 2</h3>
-                        <p class="font-coolvetica font-semibold text-[#0085FC] text-[18px] pt-1">Personnalisation du filtre</p>
-                        <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Personnaliser la couleur et le design <br>
-                            de votre contour photo selon vos <br> envies.</p>
+                    <!-- Step 2 -->
+                    <div class="flex justify-left pl-2 md:justify-end lg:mr-18">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#0085FC] text-[22px]">ÉTAPE 2</h3>
+                            <p class="font-coolvetica font-semibold text-[#0085FC] text-[18px] pt-1">Personnalisation du filtre</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Personnaliser la couleur et le design <br>
+                                de votre contour photo selon vos <br> envies.</p>
+                        </div>
                     </div>
-                </div>
-                <!-- Step 3 -->
-                <div class="flex justify-left pl-2 md:justify-start lg:ml-28 xl:ml-40">
-                    <div class="text-left leading-4 min-w-64">
-                        <h3 class="font-bold text-[#AA2AAE] text-[22px]">ÉTAPE 3</h3>
-                        <p class="font-coolvetica font-semibold text-[#AA2AAE] text-[18px] pt-1">Customisation</p>
-                        <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Envoyer les éléments du texte <br> 
-                            personnalisé pour la création du filtre.</p>
+                    <!-- Step 3 -->
+                    <div class="flex justify-left pl-2 md:justify-start lg:ml-28 xl:ml-40">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#AA2AAE] text-[22px]">ÉTAPE 3</h3>
+                            <p class="font-coolvetica font-semibold text-[#AA2AAE] text-[18px] pt-1">Customisation</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Envoyer les éléments du texte <br> 
+                                personnalisé pour la création du filtre.</p>
+                        </div>
                     </div>
-                </div>
-                <!-- Step 4 -->
-                <div class="flex justify-left pl-2 md:justify-end lg:mr-18">
-                    <div class="text-left leading-4 min-w-64">
-                        <h3 class="font-bold text-[#00AC9F] text-[22px]">ÉTAPE 4</h3>
-                        <p class="font-coolvetica font-semibold text-[#00AC9F] text-[18px] pt-1">Validation</p>
-                        <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Votre filtre est prêt pour le jour J.</p>
+                    <!-- Step 4 -->
+                    <div class="flex justify-left pl-2 md:justify-end lg:mr-18">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#00AC9F] text-[22px]">ÉTAPE 4</h3>
+                            <p class="font-coolvetica font-semibold text-[#00AC9F] text-[18px] pt-1">Validation</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Votre filtre est prêt pour le jour J.</p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="mt-12 flex justify-center">
-            <div class="bg-teal-500 text-white font-bold py-4 px-8 rounded-full shadow-lg text-center">
-                <p>Découvrez votre solution personnalisée</p>
-                <button class="mt-4 bg-gradient-to-r from-green-400 to-blue-500 text-white font-bold py-2 px-6 rounded-full shadow-lg hover:from-green-500 hover:to-blue-600">Je fais ma demande</button>
+
+            <div class="flex justify-center px-4">
+                <div class="w-full md:w-[75%] lg:w-[50%] h-auto md:h-[300px] bg-[#00283D] text-white border-8 border-[#00AC9F] font-bold py-4 px-4 md:px-8 rounded-[50px] flex flex-col items-center justify-center text-center">
+                    <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                        <p class="text-[20px] md:text-[30px]">Découvrez votre solution personnalisée</p>
+                        <img src="{{ asset('images/accueil/icone_etoile.png') }}" alt="Icon" class="h-16 md:h-28">
+                    </div>
+                    <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais ma demande</button>
+                </div>
+            </div>
+            
+            <!-- Cadres --> 
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                <h2 class="text-center text-3xl font-bold text-[#00AC9F] mb-12">Des formats de cadre photo <span class="bg-[#003B54] rounded p-1">variés</span></h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 lg:gap-16 justify-items-center items-center mx-4 mb-16">
+                    <!-- Colonne 1: Bandelette -->
+                    <div class="relative flex flex-col items-center justify-start mb-8 md:mb-0 h-full">
+                        <div class="absolute top-0 w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none">
+                            Bandelette
+                        </div>
+                        <img src="{{ asset('images/accueil/cadre1.png') }}" alt="Bandelette" class="w-60 h-auto object-contain shadow-custom mt-6 md:mt-8 lg:mt-10">
+                    </div>
+                
+                    <!-- Colonne 2: Paysage et Paysage 3 Photos Vertical -->
+                    <div class="relative flex flex-col justify-between items-center mb-8 md:mb-0 h-full">
+                        <div class="relative flex items-center justify-center w-full">
+                            <div class="absolute top-0 w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none">
+                                Paysage
+                            </div>
+                            <img src="{{ asset('images/accueil/cadre2.png') }}" alt="Paysage" class="w-60 md:w-72 lg:w-80 h-auto object-contain shadow-custom mt-6 md:mt-8 lg:mt-10">
+                        </div>
+                
+                        <div class="relative flex items-center justify-center w-full">
+                            <div class="absolute top-0 w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none">
+                                Paysage 3 Photos <br> Horizontale
+                            </div>
+                            <img src="{{ asset('images/accueil/cadre3.png') }}" alt="Paysage 3 Photos Vertical" class="w-60 md:w-72 lg:w-80 h-auto object-contain shadow-custom mt-6 md:mt-8 lg:mt-10">
+                        </div>
+                    </div>
+                
+                    <!-- Colonne 3: Paysage 3 Photos Horizontal -->
+                    <div class="relative flex flex-col items-center justify-center mb-8 md:mb-0 h-full">
+                        <div class="w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none mb-2">
+                            Paysage 3 Photos Horizontal
+                        </div>
+                        <img src="{{ asset('images/accueil/cadre4.png') }}" alt="Paysage 3 Photos Horizontal" class="w-80 md:w-96 lg:w-[28rem] h-auto object-contain shadow-custom">
+                    </div>
+                
+                    <!-- Colonne 4: Portrait -->
+                    <div class="relative flex flex-col items-center justify-start mb-8 md:mb-0 h-full">
+                        <div class="w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none mb-2">
+                            Portrait
+                        </div>
+                        <img src="{{ asset('images/accueil/cadre5.png') }}" alt="Portrait" class="w-auto h-full object-cover shadow-custom"> <!-- Utilisation de object-cover -->
+                    </div>
+                </div>
+
+                <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Estimer mon prix</button>
+
+                
+            </div>
+
+            <!-- Photomaton -->
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">L’art de Personnaliser votre Photomaton</h2>
+                <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-8">
+                    <!-- Images Section -->
+                    <div class="flex flex-wrap items-center justify-center gap-4 px-2">
+                        <img src="{{ asset('images/rotate/4.jpg') }}" alt="Cadre 1" class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg transform rotate-[-12deg]">
+                        <img src="{{ asset('images/accueil/photomaton2.png') }}" alt="Cadre 2" class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg transform -rotate-[2deg] -ml-4">
+                        <img src="{{ asset('images/rotate/5.jpg') }}" alt="Cadre 3" class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg transform rotate-[5deg] -ml-4">
+                    </div>
+                    <!-- Text Section -->
+                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 px-2 sm:px-4 lg:px-8 max-w-2xl">
+                        <p>Qui a dit que les cadres étaient réservés aux musées ? Avec nos contours photo personnalisés, chaque photo devient une œuvre d'art... où vous êtes la star !</p>
+                        <br>
+                        <p>Chez So Booth Paris, vous avez la possibilité entre choisir un filtre dans une base de donnée comprenant plus de 500 filtres ou bien nous vous laissons le luxe de pouvoir réaliser un filtre 100% sur-mesure en fonction de vos besoins.</p>
+                        <br>
+                        <p>Votre histoire mérite son propre cadre, et nous sommes là pour le dessiner... avec un peu de paillettes ! Vos évènements ne méritent-ils pas ce petit plus qui les rend éternels ?</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- GIF -->
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12 px-4">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Notre gamme de toiles de fond qualitatives</h2>
+                <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-8 w-full">
+                    
+                    <!-- Text Section -->
+                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 w-full lg:w-1/2">
+                        <p>Nous avons une vaste sélection de toiles de fond pour convenir à tous les styles d’évènements. Du bois vintage à l’art déco crème en passant par les décors florales, nous avons tout !</p>
+                        <br>
+                        <p>Avec des dimensions généreuses de 2m40 par 2m40, nos backdrops créent un espace captivant qui invite à l'immersion. Que ce soit pour un mariage, un anniversaire, ou un évènement professionnel, ils offrent un arrière-plan idéal qui sublime chaque photo et chaque instant.</p>
+                        <br>
+                        <p>Chacun de nos toiles de fond sont fabriqués à partir de matériaux qualitatif, garantissant un rendu visuel époustouflant. La richesse des textures et la précision des détails feront de chaque photo une œuvre d'art.</p>
+                        <br>
+                        <p>Si vous êtes à la recherche d’un design totalement sur mesure, faites-le nous savoir et nous pouvons réaliser cela pour un supplément.</p>
+                    </div>
+            
+                    <!-- Video Section -->
+                    <div class="flex flex-wrap items-center justify-center gap-4 w-full lg:w-1/2">
+                        <!-- Example MP4 -->
+                        <video class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg" autoplay loop muted>
+                            <source src="{{ asset('images/accueil/gif.mp4') }}" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            
+        
+            <div class="mt-12 mb-12 flex flex-col justify-center items-center gap-10">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">360 Vidéo Booth : Soyez la Star à 360°</h2>
+                <div class="text-center text-[17px] leading-6 px-4 sm:px-8 lg:px-16">
+                    <p>Le photobooth 360 réinvente l'éclat de chaque fête. Imaginez-vous au centre d'une tornade de joie, où chaque éclat de rire et mouvement est capté sous une pluie d'angles. Ici, pas besoin d'être un acrobate pour faire le show : notre caméra tourne autour de vous, faisant de chaque geste une scène digne d'un film d'action, mais avec plus de paillettes et moins d'explosions. Notre setup complet, doté d'une cabine géante, crée un univers où chaque vidéo est un chef-d'œuvre lumineux. Soyez prêts à devenir la star virale, sous un ciel de LEDs, où la qualité rencontre le spectacle pour une expérience inoubliable.</p>
+                </div>
+            </div>
+        
+            <!-- VIDEOS -->
+            <div class="flex flex-col sm:flex-row justify-around mb-12 gap-4">
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_3.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_1.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_4.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_2.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
             </div>
         </div>
+        
+        
+        
+        
+        
     </div>
-
 @endsection

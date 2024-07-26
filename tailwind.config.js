@@ -23,7 +23,7 @@ export default {
       },
       backgroundPosition: {
         'custom-x': '52.5% center',
-        'small-custom-x': '190px center'
+        'small-custom-x': '150px center'
       },
     },
   },
