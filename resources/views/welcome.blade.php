@@ -371,15 +371,15 @@
             <!-- Photomaton -->
             <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
                 <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">L’art de Personnaliser votre Photomaton</h2>
-                <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-8">
+                <div class="flex flex-col lg:flex-row items-center lg:items-center justify-between gap-8">
                     <!-- Images Section -->
                     <div class="flex flex-wrap items-center justify-center gap-4 px-2">
-                        <img src="{{ asset('images/rotate/4.jpg') }}" alt="Cadre 1" class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg transform rotate-[-12deg]">
-                        <img src="{{ asset('images/accueil/photomaton2.png') }}" alt="Cadre 2" class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg transform -rotate-[2deg] -ml-4">
-                        <img src="{{ asset('images/rotate/5.jpg') }}" alt="Cadre 3" class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg transform rotate-[5deg] -ml-4">
+                        <img src="{{ asset('images/rotate/4.jpg') }}" alt="Cadre 1" class="h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto shadow-lg transform rotate-[-12deg]">
+                        <img src="{{ asset('images/accueil/photomaton2.png') }}" alt="Cadre 2" class="h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto shadow-lg transform -rotate-[2deg] -ml-4">
+                        <img src="{{ asset('images/rotate/5.jpg') }}" alt="Cadre 3" class="h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto shadow-lg transform rotate-[5deg] -ml-4">
                     </div>
                     <!-- Text Section -->
-                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 px-2 sm:px-4 lg:px-8 max-w-2xl">
+                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 px-2 sm:px-4 lg:px-8 max-w-2xl text-justify">
                         <p>Qui a dit que les cadres étaient réservés aux musées ? Avec nos contours photo personnalisés, chaque photo devient une œuvre d'art... où vous êtes la star !</p>
                         <br>
                         <p>Chez So Booth Paris, vous avez la possibilité entre choisir un filtre dans une base de donnée comprenant plus de 500 filtres ou bien nous vous laissons le luxe de pouvoir réaliser un filtre 100% sur-mesure en fonction de vos besoins.</p>
@@ -393,10 +393,10 @@
             <!-- GIF -->
             <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12 px-4">
                 <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Notre gamme de toiles de fond qualitatives</h2>
-                <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-8 w-full">
+                <div class="flex flex-col lg:flex-row items-center lg:items-center justify-between gap-8 w-full">
                     
                     <!-- Text Section -->
-                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 w-full lg:w-1/2">
+                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 w-full lg:w-1/2 text-justify">
                         <p>Nous avons une vaste sélection de toiles de fond pour convenir à tous les styles d’évènements. Du bois vintage à l’art déco crème en passant par les décors florales, nous avons tout !</p>
                         <br>
                         <p>Avec des dimensions généreuses de 2m40 par 2m40, nos backdrops créent un espace captivant qui invite à l'immersion. Que ce soit pour un mariage, un anniversaire, ou un évènement professionnel, ils offrent un arrière-plan idéal qui sublime chaque photo et chaque instant.</p>
@@ -409,7 +409,7 @@
                     <!-- Video Section -->
                     <div class="flex flex-wrap items-center justify-center gap-4 w-full lg:w-1/2">
                         <!-- Example MP4 -->
-                        <video class="h-[15rem] sm:h-[18rem] md:h-[20rem] w-auto shadow-lg" autoplay loop muted>
+                        <video class="h-[15rem] sm:h-[14rem] md:h-[25rem] w-full shadow-lg" autoplay loop muted>
                             <source src="{{ asset('images/accueil/gif.mp4') }}" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
@@ -417,7 +417,6 @@
                 </div>
             </div>
             
-        
             <div class="mt-12 mb-12 flex flex-col justify-center items-center gap-10">
                 <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">360 Vidéo Booth : Soyez la Star à 360°</h2>
                 <div class="text-center text-[17px] leading-6 px-4 sm:px-8 lg:px-16">
@@ -449,9 +448,161 @@
                 </div>
             </div>
         </div>
+
+        <!-- Banniere 360 -->
+        <div class="w-screen h-[400px] relative bg-no-repeat bg-cover bg-center" style="background-image: url('{{ asset('images/accueil/banniere_360.png') }}');">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-start px-4 lg:px-16">
+                <h2 class="text-left text-white text-[25px] sm:text-[35px] font-bold">Réservez votre expérience 360° dès maintenant</h2>
+
+                <div class="w-full max-w-6xl mb-12 flex flex-col lg:flex-row justify-start items-start gap-6 mt-12">
+                    <!-- Text and Buttons Section -->
+                    <div class="w-full lg:w-2/3 flex flex-col items-end text-left font-coolvetica text-justify">
+                        <p class="font-coolvetica font-bold text-[17px] text-white leading-6">
+                            Ne ratez pas l'opportunité de rendre votre fête inoubliable avec la dernière des animations tendances du moment. Réservez dès maintenant et préparez-vous à revivre vos moments joyeux encore et encore.
+                        </p>
+                        <div class="flex justify-start mt-12 gap-10 font-semibold">
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">En savoir +</button>
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">Faire un devis</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       <!-- Carroussel -->
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 -mt-12">
+            <div class="relative overflow-hidden">
+                <div class="flex transition-transform duration-300 ease-in-out" >
+                    <!-- Flèche gauche -->
+                    <div class="fleche-gauche flex justify-center items-center cursor-pointer">
+                        <img src="{{ asset('images/accueil/diapo_fleche_gauche.png') }}" alt="Flèche gauche" class="w-12 h-12 sm:w-16 sm:h-16 md:w-auto md:h-[20rem] object-contain">
+                    </div>
+
+                    <!-- Images -->
+                    <div class="flex space-x-4" id="carousel">
+                        <div id="1" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_filtre.png') }}" alt="Filtre Personnalisé" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <div id="2" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_slowmotion.png') }}" alt="Slowmotion" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <div id="3" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_galerie.png') }}" alt="Galerie Web" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <div id="4" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_partage.png') }}" alt="Partage des vidéos" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <!-- Images cachées -->
+                        <div id="5" class="vignette hidden flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_eclairage.png') }}" alt="Image 5" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <!-- Images cachées -->
+                        <div id="6" class="vignette hidden flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_video.png') }}" alt="Image 6" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+                    </div>
+
+                    <!-- Flèche droite -->
+                    <div class="fleche-droite flex justify-center items-center cursor-pointer">
+                        <img src="{{ asset('images/accueil/diapo_fleche_droite.png') }}" alt="Flèche droite" class="w-12 h-12 sm:w-16 sm:h-16 md:w-auto md:h-[20rem] object-contain">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Icône main -->
+            <div class="flex justify-center items-center mt-6">
+                <img src="{{ asset('images/accueil/diapo_main.png') }}" alt="Icône main" class="w-12 h-12 sm:w-16 sm:h-16 md:w-32 md:h-32">
+            </div>
+        </div>
+
         
         
-        
+        <!-- Fond bleu -->
+        <div class="bg-gradient-to-r from-color-start to-color-end p-12">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
+                <!-- Mirroir magique -->
+                <h2 class="text-center text-white text-[25px] sm:text-[35px] font-bold">Un Photobooth 100% Personnalisé</h2>
+            
+                <div class="mb-12 flex flex-col lg:flex-row justify-center items-center gap-6 mt-12 px-4">
+                    <!-- Image Section -->
+                    <div class="w-full lg:w-2/3 flex justify-center">
+                        <img src="{{ asset('images/accueil/mirroir_magique.png') }}" alt="Mirror" class="h-[30rem] object-contain w-auto">
+                    </div>
+            
+                    <!-- Text and Buttons Section -->
+                    <div class="w-full lg:w-2/3 flex flex-col items-center lg:items-end text-center lg:text-left font-coolvetica text-justify">
+                        <p class="font-coolvetica font-bold text-[17px] text-white leading-6">
+                            Découvrez le Miroir Magique, l'invité surprise qui va pimenter vos mariages et anniversaires ! Plus qu'un simple photobooth, c'est le photographe de soirée dont vous ne saviez pas que vous aviez besoin, alliant style élégant et technologie avant-gardiste avec son écran miroir de 43 pouces. Souriez, posez, et laissez le Miroir Magique capturer vos moments les plus fous avec une touche d'humour.
+                        </p>
+                        <div class="flex justify-center lg:justify-start mt-4 gap-10 font-bold">
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">En savoir +</button>
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">Faire un devis</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid Mirroir -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 py-8">
+                <!-- Card 1 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_photo.png') }}" alt="Photo Haute Définition" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 2 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_filtre.png') }}" alt="Filtre Personnalisé" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 3 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_impression.png') }}" alt="Impression Illimitées" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 4 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_ecran.png') }}" alt="Écran Tactile Large" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 5 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_flash.png') }}" alt="Flash Professionnel" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 6 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_galerie.png') }}" alt="Galerie Web" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 7 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_partage.png') }}" alt="Partage par Email" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 8 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_mode.png') }}" alt="Mode Boomerang/GIF" class="h-auto object-contain w-full mb-4">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100] mb-12">
+            <ul role="list" class="h-auto mt-20 grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-24 justify-center items-center">
+                <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:ml-auto lg:mr-0">
+                    <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
+                        <img src="{{ asset('images/evenements/1.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+                    </div>
+                    <h2 class="text-[25px] font-bold text-[#F2F2F2]">Photobooth Mariage</h2>
+                    <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
+                </li>
+                <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:mr-auto lg:ml-0">
+                    <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
+                        <img src="{{ asset('images/evenements/2.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+                    </div>
+                    <h2 class="text-[25px] font-bold text-[#F2F2F2]">Photobooth Anniversaire</h2>
+                    <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
+                </li>
+            </ul>
+        </div>
         
         
     </div>

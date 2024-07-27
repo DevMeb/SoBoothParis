@@ -123,81 +123,82 @@
 
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
 
-    <ul role="list" class="h-auto mt-20 grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-24 justify-center items-center">
-        <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:ml-auto lg:mr-0">
-            <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
-                <img src="{{ asset('images/evenements/1.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+        <ul role="list" class="h-auto mt-20 grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-24 justify-center items-center">
+            <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:ml-auto lg:mr-0">
+                <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
+                    <img src="{{ asset('images/evenements/1.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+                </div>
+                <h2 class="text-[25px] font-bold text-[#F2F2F2]">Évènement Corporate</h2>
+                <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
+            </li>
+            <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:mr-auto lg:ml-0">
+                <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
+                    <img src="{{ asset('images/evenements/2.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+                </div>
+                <h2 class="text-[25px] font-bold text-[#F2F2F2]">Évènement Privé</h2>
+                <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
+            </li>
+        </ul>
+
+        <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+            <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">{{ $localité->title3 }}</h2>
+            <div class="text-left text-[17px] leading-6 px-4 sm:px-8 lg:px-16">
+                <p>
+                    So Booth Paris transforme chaque photobooth en œuvre d'art personnalisée ! Oubliez les filtres génériques et plongez dans un monde
+                    où chaque photo devient un chef-d'œuvre unique. Chez nous, la personnalisation n’est pas qu’un effet de mode, c’est notre recette
+                    secrète pour pimenter l'expérience ! Envie de cadres photo qui racontent une histoire, la vôtre ? Notre graphiste est à votre service,
+                    prêt à transformer vos idées les plus folles en réalité. Et pour ceux qui aiment avoir l'embarras du choix, notre catalogue de designs
+                    personnalisables est si vaste que même les plus indécis trouveront leur bonheur.
+                </p>
             </div>
-            <h2 class="text-[25px] font-bold text-[#F2F2F2]">Évènement Corporate</h2>
-            <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
-        </li>
-        <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:mr-auto lg:ml-0">
-            <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
-                <img src="{{ asset('images/evenements/2.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+        </div>
+
+        <div class="flex justify-center flex-wrap gap-4 md:gap-1">
+            <img src="{{ asset('images/rotate/2.png') }}" alt="Image 2" class="h-48 w-auto transform -rotate-2 shadow-custom md:h-72" />
+            <img src="{{ asset('images/rotate/5.jpg') }}" alt="Image 5" class="h-48 w-auto transform rotate-3 shadow-custom md:h-72" />
+            <img src="{{ asset('images/rotate/3.jpg') }}" alt="Image 3" class="h-48 w-auto transform -rotate-3 shadow-custom md:h-72" />
+            <img src="{{ asset('images/rotate/1.png') }}" alt="Image 1" class="h-48 w-auto transform rotate-2 shadow-custom md:h-72" />
+            <img src="{{ asset('images/rotate/4.jpg') }}" alt="Image 4" class="h-48 w-auto transform -rotate-2 shadow-custom md:h-72" />
+        </div>
+
+        <div class="mt-12 mb-12 flex justify-center items-center">
+            <button type="button" class="rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-custom">Faire un devis</button>
+        </div>
+
+        <div class="mt-12 mb-12 flex flex-col justify-center items-center gap-10">
+            <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">{{ $localité->title4 }}</h2>
+            <div class="text-center text-[17px] leading-6 px-4 sm:px-8 lg:px-16">
+                <p>{{ $localité->text5 }}</p>
             </div>
-            <h2 class="text-[25px] font-bold text-[#F2F2F2]">Évènement Privé</h2>
-            <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
-        </li>
-    </ul>
-
-    <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
-        <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">{{ $localité->title3 }}</h2>
-        <div class="text-left text-[17px] leading-6 px-4 sm:px-8 lg:px-16">
-            <p>
-                So Booth Paris transforme chaque photobooth en œuvre d'art personnalisée ! Oubliez les filtres génériques et plongez dans un monde
-                où chaque photo devient un chef-d'œuvre unique. Chez nous, la personnalisation n’est pas qu’un effet de mode, c’est notre recette
-                secrète pour pimenter l'expérience ! Envie de cadres photo qui racontent une histoire, la vôtre ? Notre graphiste est à votre service,
-                prêt à transformer vos idées les plus folles en réalité. Et pour ceux qui aiment avoir l'embarras du choix, notre catalogue de designs
-                personnalisables est si vaste que même les plus indécis trouveront leur bonheur.
-            </p>
         </div>
-    </div>
 
-    <div class="flex justify-center flex-wrap gap-4 md:gap-1">
-        <img src="{{ asset('images/rotate/2.png') }}" alt="Image 2" class="h-48 w-auto transform -rotate-2 shadow-custom md:h-72" />
-        <img src="{{ asset('images/rotate/5.jpg') }}" alt="Image 5" class="h-48 w-auto transform rotate-3 shadow-custom md:h-72" />
-        <img src="{{ asset('images/rotate/3.jpg') }}" alt="Image 3" class="h-48 w-auto transform -rotate-3 shadow-custom md:h-72" />
-        <img src="{{ asset('images/rotate/1.png') }}" alt="Image 1" class="h-48 w-auto transform rotate-2 shadow-custom md:h-72" />
-        <img src="{{ asset('images/rotate/4.jpg') }}" alt="Image 4" class="h-48 w-auto transform -rotate-2 shadow-custom md:h-72" />
-    </div>
+        <!-- VIDEOS -->
+        <div class="flex flex-col sm:flex-row justify-around mb-12 gap-4">
+            <div class="w-full sm:w-[250px] h-[400px]">
+                <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                    <source src="{{asset('vidéos/vidéo_3.mp4')}}" type="video/mp4">
+                </video>
+            </div>
+            <div class="w-full sm:w-[250px] h-[400px]">
+                <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                    <source src="{{asset('vidéos/vidéo_1.mp4')}}" type="video/mp4">
+                </video>
+            </div>
+            <div class="w-full sm:w-[250px] h-[400px]">
+                <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                    <source src="{{asset('vidéos/vidéo_4.mp4')}}" type="video/mp4">
+                </video>
+            </div>
+            <div class="w-full sm:w-[250px] h-[400px]">
+                <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                    <source src="{{asset('vidéos/vidéo_2.mp4')}}" type="video/mp4">
+                </video>
+            </div>
+        </div>
 
-    <div class="mt-12 mb-12 flex justify-center items-center">
-        <button type="button" class="rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-custom">Faire un devis</button>
-    </div>
-
-    <div class="mt-12 mb-12 flex flex-col justify-center items-center gap-10">
-        <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">{{ $localité->title4 }}</h2>
-        <div class="text-center text-[17px] leading-6 px-4 sm:px-8 lg:px-16">
-            <p>{{ $localité->text5 }}</p>
+        <div class="text-center">
+            <button type="button" class="mt-12 mb-12 rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-custom">Estimer mon prix</button>
         </div>
-    </div>
-
-    <!-- VIDEOS -->
-    <div class="flex flex-col sm:flex-row justify-around mb-12 gap-4">
-        <div class="w-full sm:w-[250px] h-[400px]">
-            <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
-                <source src="{{asset('vidéos/vidéo_3.mp4')}}" type="video/mp4">
-            </video>
-        </div>
-        <div class="w-full sm:w-[250px] h-[400px]">
-            <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
-                <source src="{{asset('vidéos/vidéo_1.mp4')}}" type="video/mp4">
-            </video>
-        </div>
-        <div class="w-full sm:w-[250px] h-[400px]">
-            <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
-                <source src="{{asset('vidéos/vidéo_4.mp4')}}" type="video/mp4">
-            </video>
-        </div>
-        <div class="w-full sm:w-[250px] h-[400px]">
-            <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
-                <source src="{{asset('vidéos/vidéo_2.mp4')}}" type="video/mp4">
-            </video>
-        </div>
-    </div>
-
-    <div class="text-center">
-        <button type="button" class="mt-12 mb-12 rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-custom">Estimer mon prix</button>
     </div>
 
 </div>
