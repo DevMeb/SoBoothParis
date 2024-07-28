@@ -3,8 +3,607 @@
 @section('title', 'Page d\'accueil')
 
 @section('content')
-    <div>
-        {{-- Contenu de la page d'accueil --}}
-        <h1>ACCUEIL</h1>
+    <div class="relative">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
+            <img class="m-auto mt-12 mb-8 rounded-[30px] max-w-full h-auto" src="{{ asset('images/accueil/location_photobooth.jpg') }}" alt="Image bannière">
+
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Location de Photobooth</h2>
+                <div class="font-coolvetica font-bold text-center text-[17px] text-[#070B0E] leading-5 px-4 sm:px-8 lg:px-16">
+                    <p>
+                        Préparez-vous à être flashés ! Chez So Booth Paris, nous faisons de la location de photobooth une véritable aventure, pas juste un clic sur un bouton. Imaginez un monde où chaque sourire, chaque grimace et chaque pose devient un trésor mémorable.
+                    </p>
+                    <br>
+                    <p>Que vous planifiez le mariage de l'année, une fête d'anniversaire ou une réunion de famille, ou une réunion de famille où même l'oncle le plus réservé se lâche, notre gamme de photobooth personnalisés est là pour épicer chaque occasion. Oubliez la location de photomaton classique, plongez dans l'univers So Booth Paris et découvrez nos tarifs qui ne feront pas pleurer votre portefeuille.
+                    </p>
+                    <br>
+                    <p>Embarquez dans l'expérience unique du photobooth, où personnaliser votre expérience devient une partie de plaisir. Chaque animation photo booth est une promesse de rire, de partage et de souvenirs inoubliables, faisant de chaque instant un moment d'exception.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bornes -->
+
+            <div class="mb-24 flex flex-col justify-center items-center gap-10 mt-12 px-4">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
+                <div class="flex justify-center flex-wrap gap-24 mt-4">
+                    <div class="cursor-pointer relative rounded-[25px] shadow-lg border-8 border-[#00AC9F] w-full sm:w-80 h-[40rem] transition-transform transform hover:scale-105">
+                        <div class="w-[70%] absolute top-[-30px] left-1/2 transform -translate-x-1/2 bg-white text-[#000000] font-arimo font-bold px-2 py-1 rounded-[25px] border-4 border-[#00AC9F] flex items-center gap-2">
+                            <img src="{{ asset('images/accueil/icone_borne1.png') }}" alt="Icon" class="w-12 h-12">
+                            Recommandé
+                        </div>
+                        <img class="w-full h-full rounded-[15px]" src="{{ asset('images/accueil/borne1.png') }}" alt="Photobooth">
+                        <div class="flex justify-center mt-4 mb-2">
+                            <button class="bg-gradient-to-r from-color-end to-color-start text-white px-4 py-2 rounded-[8px] font-coolvetica font-bold">Voir la borne ></button>
+                        </div>
+                    </div>
+                    <div class="cursor-pointer relative rounded-[25px] shadow-lg border-8 border-[#00AC9F] w-full sm:w-80 h-[40rem] transition-transform transform hover:scale-105">
+                        <img class="w-full h-full rounded-[15px]" src="{{ asset('images/accueil/borne2.png') }}" alt="Miroir Magique">
+                        <div class="flex justify-center mt-4 mb-2">
+                            <button class="bg-gradient-to-r from-color-end to-color-start text-white px-4 py-2 rounded-[8px] font-coolvetica font-bold">Voir la borne ></button>
+                        </div>
+                    </div>
+                    <div class="cursor-pointer relative rounded-[25px] shadow border-8 border-[#00AC9F] w-full sm:w-80 h-[40rem] transition-transform transform hover:scale-105">
+                        <img class="w-full h-full rounded-[15px]" src="{{ asset('images/accueil/borne3.png') }}" alt="360 Vidéo Booth">
+                        <div class="flex justify-center mt-4 mb-2">
+                            <button class="bg-gradient-to-r from-color-end to-color-start text-white px-4 py-2 rounded-[8px] font-coolvetica font-bold">Voir la borne ></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende !</h2>
+                <div class="font-coolvetica font-bold text-center text-[17px] text-[#070B0E] leading-5 px-4 sm:px-8 lg:px-16">
+                    <p>
+                        Envie de marquer les esprits ? La location d'un photobooth catapulte votre événement de "sympa" à "spectaculaire" ! C'est le secret pour des photos hilarantes, des rires ininterrompus et des souvenirs qui collent aux réfrigérateurs bien après la fête. Avec des options infinies de personnalisation, chaque clic reflète votre style unique, rendant votre soirée absolument inoubliable.
+                    </p>
+                    <br>
+                    <p> Un photobooth, c'est bien plus qu'une animation : c'est une invitation à l'amusement pur, garantissant que chaque invité reparte avec un sourire. Prêt à faire de votre fête le nouvel incontournable ? Contactez-nous et offrez à vos convives l'expérience ultime qu'ils méritent. Faites le pas, osez l'exceptionnel avec un photobooth, et regardez votre événement devenir la légende de demain !
+                    </p>
+                </div>
+
+                <button type="button" class="mt-8 mb-8 rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-sm">Estimer mon prix</button>
+            </div>
+        </div>
+
+        <!-- Fond bleu -->
+
+        <div class="bg-gradient-to-r from-color-start to-color-end p-12">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
+                <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                    <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Un Photobooth 100% Personnalisé</h2>
+                    <div class="font-coolvetica font-bold text-center text-[17px] text-white leading-5 px-4 sm:px-8 lg:px-16">
+                        <p>
+                            Vous rêvez d'un événement qui sort de l'ordinaire, où chaque détail reflète votre personnalité ?  Ne cherchez pas plus, un photobooth 100% personnalisé est exactement ce qu'il vous faut ! 
+                        </p>
+                        <br>
+                        <p>Chez nous, la personnalisation n'est pas juste un terme marketing : c'est une promesse. Des écrans d'accueil qui accueillent vos invités par votre nom, des fonds de décor de divers motif, des accessoires de tout type et un filtre personnalisé de A à Z selon vos désirs, choisis spécialement pour s'aligner avec le thème de votre soirée. 
+                        </p>
+                        <br>
+                        <p>Ensemble, nous transformons chaque photobooth en une pièce maîtresse de votre événement. Pourquoi se contenter d'un souvenir générique quand chaque photo peut être une extension de votre événement ? Que ce soit pour un mariage féérique, une fête d'anniversaire épique, ou une cérémonie, notre photobooth personnalisé est le moyen idéal pour marquer les esprits.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Barre horizontale -->
+
+                <div class="flex justify-center items-center mt-12">
+                    <div class="w-1/4 h-1 bg-white"></div>
+                </div>
+
+                <div class="flex justify-center items-center mt-20 mb-52">
+                    <div class="relative flex items-center">
+                        <!-- Bouton -->
+                        <button class="shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] relative bg-gradient-to-r from-color-start-button to-color-end-button text-white font-bold py-4 px-8 rounded shadow-lg">Faire un devis gratuitement</button>
+                        <!-- Icône -->
+                        <img src="{{ asset('images/accueil/icone_barre_horrizontale.png') }}" alt="Icon" class="absolute w-56 h-56 -top-32 -left-36"> <!-- Position absolue pour l'icône -->
+                    </div>
+                </div>
+
+                <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                    <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Location photobooth en ile-de-france et dans les régions voisines</h2>
+                    <div class="flex flex-col lg:flex-row items-center lg:justify-between sm:gap-4">
+                        <!-- Image -->
+                        <div class="mb-8 lg:mb-0 flex justify-center lg:w-1/2">
+                            <img src="{{ asset('images/accueil/idf_ia.png') }}" alt="Photobooth" class="rounded-[35px] shadow-lg h-[400px] lg:h-[600px] w-auto">
+                        </div>
+                        <!-- Texte -->
+                        <div class="lg:w-1/2 font-coolvetica font-bold text-white text-[18px] px-4 lg:px-0">
+                            <p class="mb-4">À la recherche d'une idée brillante pour animer votre prochain événement en Île-de-France ou dans ses régions avoisinantes ?</p>
+                            <p class="mb-4">Chez So Booth Paris, nous comprenons l'importance de chaque détail. C'est pourquoi nous offrons un service de location de photobooth flexible, clé en main et étendu, couvrant toute l'Île-de-France et au-delà, garantissant que votre événement, grand ou petit, sera mémorable.</p>
+                            <p class="mb-4">Nos photobooths, faciles à utiliser et entièrement personnalisables, sont parfaits pour tous types d'occasions : mariages, anniversaires, cérémonies ou bar mitzvah.</p>
+                            <p class="mb-4">Vous nommez l'événement, nous y ajoutons la vie !</p>
+                            <p class="mb-4">Avec notre support client très réactif, organiser la location de votre photobooth est aussi simple que de dire "cheese".</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 font-coolvetica font-bold text-white">
+                        <!-- Card 1 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_reactivite.png') }}" alt="Réactivité" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Réactivité</h3>
+                                <p class="font-catamaran text-[15px]">Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les événements de dernières minutes.</p>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_service.png') }}" alt="Services Personnalisés" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Services Personnalisés</h3>
+                                <p class="font-catamaran text-[15px]">Bénéficiez de notre expérience pour avoir des conseils personnalisés sur l'emplacement idéal du photobooth pour faire les plus belles photos.</p>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_flexibilite.png') }}" alt="Flexibilité" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Flexibilité</h3>
+                                <p class="font-catamaran text-[15px]">Vous avez la possibilité de choisir les horaires qui vous conviennent le mieux, quelque soit le jour de l'événement.</p>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_transparence.png') }}" alt="Transparance" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Transparence</h3>
+                                <p class="font-catamaran text-[15px]">Notre politique est basée sur la transparence totale avec une tarification claire et sans surprises. Louer un photobooth en toute tranquillité avec notre livraison gratuite dans toute l'Île-de-France : votre satisfaction garantie, sans frais supplémentaires.</p>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_confort.png') }}" alt="Confort du clé en main" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Confort du clé en main</h3>
+                                <p class="font-catamaran text-[15px]">Vous bénéficiez d'une solution clé en main, en bénéficiant d'un service complet sans avoir à se soucier de l'aspect logistique.</p>
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_temps.png') }}" alt="Gain de temps" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Gain de temps</h3>
+                                <p class="font-catamaran text-[15px]">Votre temps est limité et précieux. Faites confiance en notre service clé en main en évitant multiples déplacements pour récupérer/redonner le photomaton.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                        <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Location Selfie Box : Cheeeese ! </h2>
+                        <div class="font-coolvetica font-bold text-center text-[17px] text-white leading-5 px-4 sm:px-8 lg:px-16">
+                            <p>
+                                Saisissez chaque instant magique avec notre borne photo innovante ! Fiez-vous à l'expertise de So Booth Paris, votre partenaire privilégié pour la location de photo booth, et injectez une triple dose de sourire dans vos événements. 
+                            </p>
+                            <br>
+                            <p>Saisissez chaque instant magique avec notre borne photo innovante ! Fiez-vous à l'expertise de So Booth Paris, votre partenaire privilégié pour la location de photo booth, et injectez une triple dose de sourire dans vos événements. 
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="text-center text-3xl font-bold mb-12 text-teal-400">La Boîte à Merveilles : Que Cache notre Photobooth?</h2>
+                <div class="flex flex-col lg:flex-row justify-between items-center font-coolvetica font-bold text-white">
+                    <!-- Left Column -->
+                    <div class="flex flex-col space-y-8 lg:w-1/3">
+                        <!-- Feature 1 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_tactile.png') }}" alt="Écran Tactile" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Écran Tactile</h3>
+                                <p class="font-catamaran text-[15px]">Une interface ludique et intuitive qui guide vos invités à travers l'expérience photobooth avec la facilité d'un glissement de doigt.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 2 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_filtre.png') }}" alt="Filtre Personnalisé" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Filtre Personnalisé</h3>
+                                <p class="font-catamaran text-[15px]">Customiser votre contour photo selon vos désirs pour que chaque cliché se transforme en véritables oeuvres d'art.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 3 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_galerie.png') }}" alt="Galerie Web" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Galerie Web</h3>
+                                <p class="font-catamaran text-[15px]">La caverne d'Ali Baba numérique, où les rires et les sourires de votre soirée sont conservés pour l'éternité.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 4 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_flash.png') }}" alt="Flash" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Flash</h3>
+                                <p class="font-catamaran text-[15px]">Souriez, vous êtes Flashé ! Capturez le bonheur plus vite que l'éclair.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Center Image -->
+                    <div class="my-12 lg:my-0 lg:w-1/3 flex justify-center">
+                        <img src="{{ asset('images/accueil/photobooth.png') }}" alt="Photobooth" class="rounded-lg h-96 w-auto">
+                    </div>
+                    <!-- Right Column -->
+                    <div class="flex flex-col space-y-8 lg:w-1/3">
+                        <!-- Feature 5 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_photo.png') }}" alt="Photo Haute Définition" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Photo Haute Définition</h3>
+                                <p class="font-catamaran text-[15px]">Les tirages photos sont tellement nettes, que vous pourriez vous demander si vos invités n'ont pas été secrètement recrutés par des agences de mannequins.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 6 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_impression.png') }}" alt="Impression Instantanée Illimitée" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Impression Instantanée Illimitée</h3>
+                                <p class="font-catamaran text-[15px]">Imaginez une fête où les photos ne s'épuisent jamais, comme une fontaine magique de souvenirs qui imprime à l'infini.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 7 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_mode.png') }}" alt="Mode Boomerang et GIF" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Mode Boomerang et GIF</h3>
+                                <p class="font-catamaran text-[15px]">Pour ceux qui aiment voir leurs amis faire la même grimace, encore et encore.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 8 -->
+                        <div class="flex items-start space-x-4">
+                            <img src="{{ asset('images/accueil/icone_partage.png') }}" alt="Partage par Email" class="h-28">
+                            <div>
+                                <h3 class="mb-2 text-[20px]">Partage par Email</h3>
+                                <p class="font-catamaran text-[15px]">Vos souvenirs livrés plus vite qu'un éclair dans votre espace email.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
+
+            <!-- Filtre en 4 étapes -->
+            <div class="h-[800px] relative bg-no-repeat bg-contain bg-small-custom-x md:bg-custom-x" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
+                <h2 class="text-left text-3xl font-bold pt-12 pb-12 pl-12 text-[#00AC9F]">Votre filtre <span class="bg-[#003B54] rounded p-1"> personnalisé </span> <br> <span class="pl-20"> en 4 étapes </span></h2>
+
+                <div class="grid grid-cols-1 gap-12 w-[95%] md:w-[90%] lg:w-[80%] xl:w-[75%] mx-auto">
+                    <!-- Step 1 -->
+                    <div class="flex justify-left pl-2 md:justify-start lg:ml-28 xl:ml-44">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#003B54] text-[22px]">ÉTAPE 1</h3>
+                            <p class="font-coolvetica font-semibold text-[#003B54] text-[18px] pt-1">Définir le format</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Choisir le format de votre cadre <br> photo parmi ceux proposés.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex justify-left pl-2 md:justify-end lg:mr-18">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#0085FC] text-[22px]">ÉTAPE 2</h3>
+                            <p class="font-coolvetica font-semibold text-[#0085FC] text-[18px] pt-1">Personnalisation du filtre</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Personnaliser la couleur et le design <br>
+                                de votre contour photo selon vos <br> envies.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex justify-left pl-2 md:justify-start lg:ml-28 xl:ml-40">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#AA2AAE] text-[22px]">ÉTAPE 3</h3>
+                            <p class="font-coolvetica font-semibold text-[#AA2AAE] text-[18px] pt-1">Customisation</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Envoyer les éléments du texte <br> 
+                                personnalisé pour la création du filtre.</p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="flex justify-left pl-2 md:justify-end lg:mr-18">
+                        <div class="text-left leading-4 min-w-64">
+                            <h3 class="font-bold text-[#00AC9F] text-[22px]">ÉTAPE 4</h3>
+                            <p class="font-coolvetica font-semibold text-[#00AC9F] text-[18px] pt-1">Validation</p>
+                            <p class="font-catamaran font-thin text-[#070B0E] text-[15px] pt-2">Votre filtre est prêt pour le jour J.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center px-4">
+                <div class="w-full md:w-[75%] lg:w-[50%] h-auto md:h-[300px] bg-[#00283D] text-white border-8 border-[#00AC9F] font-bold py-4 px-4 md:px-8 rounded-[50px] flex flex-col items-center justify-center text-center">
+                    <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                        <p class="text-[20px] md:text-[30px]">Découvrez votre solution personnalisée</p>
+                        <img src="{{ asset('images/accueil/icone_etoile.png') }}" alt="Icon" class="h-16 md:h-28">
+                    </div>
+                    <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais ma demande</button>
+                </div>
+            </div>
+            
+            <!-- Cadres --> 
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                <h2 class="text-center text-3xl font-bold text-[#00AC9F] mb-12">Des formats de cadre photo <span class="bg-[#003B54] rounded p-1">variés</span></h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 lg:gap-16 justify-items-center items-center mx-4 mb-16">
+                    <!-- Colonne 1: Bandelette -->
+                    <div class="relative flex flex-col items-center justify-start mb-8 md:mb-0 h-full">
+                        <div class="absolute top-0 w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none">
+                            Bandelette
+                        </div>
+                        <img src="{{ asset('images/accueil/cadre1.png') }}" alt="Bandelette" class="w-60 h-auto object-contain shadow-custom mt-6 md:mt-8 lg:mt-10">
+                    </div>
+                
+                    <!-- Colonne 2: Paysage et Paysage 3 Photos Vertical -->
+                    <div class="relative flex flex-col justify-between items-center mb-8 md:mb-0 h-full">
+                        <div class="relative flex items-center justify-center w-full">
+                            <div class="absolute top-0 w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none">
+                                Paysage
+                            </div>
+                            <img src="{{ asset('images/accueil/cadre2.png') }}" alt="Paysage" class="w-60 md:w-72 lg:w-80 h-auto object-contain shadow-custom mt-6 md:mt-8 lg:mt-10">
+                        </div>
+                
+                        <div class="relative flex items-center justify-center w-full">
+                            <div class="absolute top-0 w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none">
+                                Paysage 3 Photos <br> Horizontale
+                            </div>
+                            <img src="{{ asset('images/accueil/cadre3.png') }}" alt="Paysage 3 Photos Vertical" class="w-60 md:w-72 lg:w-80 h-auto object-contain shadow-custom mt-6 md:mt-8 lg:mt-10">
+                        </div>
+                    </div>
+                
+                    <!-- Colonne 3: Paysage 3 Photos Horizontal -->
+                    <div class="relative flex flex-col items-center justify-center mb-8 md:mb-0 h-full">
+                        <div class="w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none mb-2">
+                            Paysage 3 Photos Horizontal
+                        </div>
+                        <img src="{{ asset('images/accueil/cadre4.png') }}" alt="Paysage 3 Photos Horizontal" class="w-80 md:w-96 lg:w-[28rem] h-auto object-contain shadow-custom">
+                    </div>
+                
+                    <!-- Colonne 4: Portrait -->
+                    <div class="relative flex flex-col items-center justify-start mb-8 md:mb-0 h-full">
+                        <div class="w-full text-center font-catamaran text-[#003B54] font-semibold px-2 py-1 leading-none mb-2">
+                            Portrait
+                        </div>
+                        <img src="{{ asset('images/accueil/cadre5.png') }}" alt="Portrait" class="w-auto h-full object-cover shadow-custom"> <!-- Utilisation de object-cover -->
+                    </div>
+                </div>
+
+                <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Estimer mon prix</button>
+
+                
+            </div>
+
+            <!-- Photomaton -->
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">L’art de Personnaliser votre Photomaton</h2>
+                <div class="flex flex-col lg:flex-row items-center lg:items-center justify-between gap-8">
+                    <!-- Images Section -->
+                    <div class="flex flex-wrap items-center justify-center gap-4 px-2">
+                        <img src="{{ asset('images/rotate/4.jpg') }}" alt="Cadre 1" class="h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto shadow-lg transform rotate-[-12deg]">
+                        <img src="{{ asset('images/accueil/photomaton2.png') }}" alt="Cadre 2" class="h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto shadow-lg transform -rotate-[2deg] -ml-4">
+                        <img src="{{ asset('images/rotate/5.jpg') }}" alt="Cadre 3" class="h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto shadow-lg transform rotate-[5deg] -ml-4">
+                    </div>
+                    <!-- Text Section -->
+                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 px-2 sm:px-4 lg:px-8 max-w-2xl text-justify">
+                        <p>Qui a dit que les cadres étaient réservés aux musées ? Avec nos contours photo personnalisés, chaque photo devient une œuvre d'art... où vous êtes la star !</p>
+                        <br>
+                        <p>Chez So Booth Paris, vous avez la possibilité entre choisir un filtre dans une base de donnée comprenant plus de 500 filtres ou bien nous vous laissons le luxe de pouvoir réaliser un filtre 100% sur-mesure en fonction de vos besoins.</p>
+                        <br>
+                        <p>Votre histoire mérite son propre cadre, et nous sommes là pour le dessiner... avec un peu de paillettes ! Vos évènements ne méritent-ils pas ce petit plus qui les rend éternels ?</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- GIF -->
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12 px-4">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Notre gamme de toiles de fond qualitatives</h2>
+                <div class="flex flex-col lg:flex-row items-center lg:items-center justify-between gap-8 w-full">
+                    
+                    <!-- Text Section -->
+                    <div class="font-coolvetica font-bold text-center lg:text-left text-[17px] text-[#070B0E] leading-5 w-full lg:w-1/2 text-justify">
+                        <p>Nous avons une vaste sélection de toiles de fond pour convenir à tous les styles d’évènements. Du bois vintage à l’art déco crème en passant par les décors florales, nous avons tout !</p>
+                        <br>
+                        <p>Avec des dimensions généreuses de 2m40 par 2m40, nos backdrops créent un espace captivant qui invite à l'immersion. Que ce soit pour un mariage, un anniversaire, ou un évènement professionnel, ils offrent un arrière-plan idéal qui sublime chaque photo et chaque instant.</p>
+                        <br>
+                        <p>Chacun de nos toiles de fond sont fabriqués à partir de matériaux qualitatif, garantissant un rendu visuel époustouflant. La richesse des textures et la précision des détails feront de chaque photo une œuvre d'art.</p>
+                        <br>
+                        <p>Si vous êtes à la recherche d’un design totalement sur mesure, faites-le nous savoir et nous pouvons réaliser cela pour un supplément.</p>
+                    </div>
+            
+                    <!-- Video Section -->
+                    <div class="flex flex-wrap items-center justify-center gap-4 w-full lg:w-1/2">
+                        <!-- Example MP4 -->
+                        <video class="h-[15rem] sm:h-[14rem] md:h-[25rem] w-full shadow-lg" autoplay loop muted>
+                            <source src="{{ asset('images/accueil/gif.mp4') }}" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 mb-12 flex flex-col justify-center items-center gap-10">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">360 Vidéo Booth : Soyez la Star à 360°</h2>
+                <div class="text-center text-[17px] leading-6 px-4 sm:px-8 lg:px-16">
+                    <p>Le photobooth 360 réinvente l'éclat de chaque fête. Imaginez-vous au centre d'une tornade de joie, où chaque éclat de rire et mouvement est capté sous une pluie d'angles. Ici, pas besoin d'être un acrobate pour faire le show : notre caméra tourne autour de vous, faisant de chaque geste une scène digne d'un film d'action, mais avec plus de paillettes et moins d'explosions. Notre setup complet, doté d'une cabine géante, crée un univers où chaque vidéo est un chef-d'œuvre lumineux. Soyez prêts à devenir la star virale, sous un ciel de LEDs, où la qualité rencontre le spectacle pour une expérience inoubliable.</p>
+                </div>
+            </div>
+        
+            <!-- VIDEOS -->
+            <div class="flex flex-col sm:flex-row justify-around mb-12 gap-4">
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_3.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_1.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_4.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
+                <div class="w-full sm:w-[250px] h-[400px]">
+                    <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
+                        <source src="{{asset('vidéos/vidéo_2.mp4')}}" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <!-- Banniere 360 -->
+        <div class="w-screen h-[400px] relative bg-no-repeat bg-cover bg-center" style="background-image: url('{{ asset('images/accueil/banniere_360.png') }}');">
+            <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-start px-4 lg:px-16">
+                <h2 class="text-left text-white text-[25px] sm:text-[35px] font-bold">Réservez votre expérience 360° dès maintenant</h2>
+
+                <div class="w-full max-w-6xl mb-12 flex flex-col lg:flex-row justify-start items-start gap-6 mt-12">
+                    <!-- Text and Buttons Section -->
+                    <div class="w-full lg:w-2/3 flex flex-col items-end text-left font-coolvetica text-justify">
+                        <p class="font-coolvetica font-bold text-[17px] text-white leading-6">
+                            Ne ratez pas l'opportunité de rendre votre fête inoubliable avec la dernière des animations tendances du moment. Réservez dès maintenant et préparez-vous à revivre vos moments joyeux encore et encore.
+                        </p>
+                        <div class="flex justify-start mt-12 gap-10 font-semibold">
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">En savoir +</button>
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">Faire un devis</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       <!-- Carroussel -->
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 -mt-12">
+            <div class="relative overflow-hidden">
+                <div class="flex transition-transform duration-300 ease-in-out" >
+                    <!-- Flèche gauche -->
+                    <div class="fleche-gauche flex justify-center items-center cursor-pointer">
+                        <img src="{{ asset('images/accueil/diapo_fleche_gauche.png') }}" alt="Flèche gauche" class="w-12 h-12 sm:w-16 sm:h-16 md:w-auto md:h-[20rem] object-contain">
+                    </div>
+
+                    <!-- Images -->
+                    <div class="flex space-x-4" id="carousel">
+                        <div id="1" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_filtre.png') }}" alt="Filtre Personnalisé" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <div id="2" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_slowmotion.png') }}" alt="Slowmotion" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <div id="3" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_galerie.png') }}" alt="Galerie Web" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <div id="4" class="vignette flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_partage.png') }}" alt="Partage des vidéos" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <!-- Images cachées -->
+                        <div id="5" class="vignette hidden flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_eclairage.png') }}" alt="Image 5" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+
+                        <!-- Images cachées -->
+                        <div id="6" class="vignette hidden flex justify-center items-center cursor-pointer">
+                            <img src="{{ asset('images/accueil/diapo_video.png') }}" alt="Image 6" class="object-contain w-full h-auto rounded-[20px] border-4 border-[#003B54]">
+                        </div>
+                    </div>
+
+                    <!-- Flèche droite -->
+                    <div class="fleche-droite flex justify-center items-center cursor-pointer">
+                        <img src="{{ asset('images/accueil/diapo_fleche_droite.png') }}" alt="Flèche droite" class="w-12 h-12 sm:w-16 sm:h-16 md:w-auto md:h-[20rem] object-contain">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Icône main -->
+            <div class="flex justify-center items-center mt-6">
+                <img src="{{ asset('images/accueil/diapo_main.png') }}" alt="Icône main" class="w-12 h-12 sm:w-16 sm:h-16 md:w-32 md:h-32">
+            </div>
+        </div>
+
+        
+        
+        <!-- Fond bleu -->
+        <div class="bg-gradient-to-r from-color-start to-color-end p-12">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
+                <!-- Mirroir magique -->
+                <h2 class="text-center text-white text-[25px] sm:text-[35px] font-bold">Un Photobooth 100% Personnalisé</h2>
+            
+                <div class="mb-12 flex flex-col lg:flex-row justify-center items-center gap-6 mt-12 px-4">
+                    <!-- Image Section -->
+                    <div class="w-full lg:w-2/3 flex justify-center">
+                        <img src="{{ asset('images/accueil/mirroir_magique.png') }}" alt="Mirror" class="h-[30rem] object-contain w-auto">
+                    </div>
+            
+                    <!-- Text and Buttons Section -->
+                    <div class="w-full lg:w-2/3 flex flex-col items-center lg:items-end text-center lg:text-left font-coolvetica text-justify">
+                        <p class="font-coolvetica font-bold text-[17px] text-white leading-6">
+                            Découvrez le Miroir Magique, l'invité surprise qui va pimenter vos mariages et anniversaires ! Plus qu'un simple photobooth, c'est le photographe de soirée dont vous ne saviez pas que vous aviez besoin, alliant style élégant et technologie avant-gardiste avec son écran miroir de 43 pouces. Souriez, posez, et laissez le Miroir Magique capturer vos moments les plus fous avec une touche d'humour.
+                        </p>
+                        <div class="flex justify-center lg:justify-start mt-4 gap-10 font-bold">
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">En savoir +</button>
+                            <button class="bg-[#00AC9F] text-white px-3 py-2 rounded-full shadow-lg hover:bg-[#009688] transition duration-300">Faire un devis</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid Mirroir -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 py-8">
+                <!-- Card 1 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_photo.png') }}" alt="Photo Haute Définition" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 2 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_filtre.png') }}" alt="Filtre Personnalisé" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 3 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_impression.png') }}" alt="Impression Illimitées" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 4 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_ecran.png') }}" alt="Écran Tactile Large" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 5 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_flash.png') }}" alt="Flash Professionnel" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 6 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_galerie.png') }}" alt="Galerie Web" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 7 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_partage.png') }}" alt="Partage par Email" class="h-auto object-contain w-full mb-4">
+                </div>
+                <!-- Card 8 -->
+                <div class="relative p-4 bg-white rounded-[20px] border-4 border-[#00AC9F] max-h-[14rem]">
+                    <img src="{{ asset('images/accueil/grid_mode.png') }}" alt="Mode Boomerang/GIF" class="h-auto object-contain w-full mb-4">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100] mb-12">
+            <ul role="list" class="h-auto mt-20 grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-24 justify-center items-center">
+                <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:ml-auto lg:mr-0">
+                    <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
+                        <img src="{{ asset('images/evenements/1.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+                    </div>
+                    <h2 class="text-[25px] font-bold text-[#F2F2F2]">Photobooth Mariage</h2>
+                    <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
+                </li>
+                <li class="relative bg-custom-blue rounded-lg flex flex-col items-center pt-4 pb-4 p-2 gap-2 w-[90%] sm:w-[80%] lg:w-[75%] xl:w-[70%] h-[500px] mr-auto ml-auto lg:mr-auto lg:ml-0">
+                    <div class="group aspect-w-16 aspect-h-9 block w-full overflow-hidden rounded-lg bg-gray-100 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 focus-within:ring-offset-gray-100 h-[82%]">
+                        <img src="{{ asset('images/evenements/2.jpg') }}" alt="Your Company" class="pointer-events-none object-cover group-hover:opacity-75 w-full h-full" />
+                    </div>
+                    <h2 class="text-[25px] font-bold text-[#F2F2F2]">Photobooth Anniversaire</h2>
+                    <button type="button" class="rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">En savoir +</button>
+                </li>
+            </ul>
+        </div>
+        
+        
     </div>
 @endsection

@@ -52,6 +52,7 @@ app.component("select-image", SelectImage);
 
 app.mount("#app");
 
+/** Caroussel for locality **/
 document.addEventListener("DOMContentLoaded", function() {
     const slides = document.querySelectorAll(".slide");
     const dotsContainer = document.querySelector(".dots");
@@ -91,6 +92,45 @@ document.addEventListener("DOMContentLoaded", function() {
     document.querySelector(".next")?.addEventListener("click", () => {
       goToSlide(currentSlide + 1);
     });
-  });
-  
-  
+
+
+    //Caroussel Accueil
+
+    let carousel = document.getElementById('carousel');
+
+    function prevVignette() {
+        // Supprimer la classe hidden de la première vignette cachée et ajouter la classe hidden à la première vignette visible
+        let firstHiddenVignette = document.querySelector('.vignette.hidden');
+        let firstVisibleVignette = document.querySelector('.vignette:not(.hidden)');
+
+        if (firstHiddenVignette && firstVisibleVignette) {
+            firstHiddenVignette.classList.remove('hidden');
+            firstVisibleVignette.classList.add('hidden');
+            
+            // Déplacer la vignette visible vers la fin
+            carousel.appendChild(firstVisibleVignette);
+        }
+    }
+
+    function nextVignette() {
+        // Trouve la dernière vignette cachée et la première vignette visible
+        let firstHiddenVignette = document.querySelector('.vignette.hidden');
+        const visibleVignettes = document.querySelectorAll('.vignette:not(.hidden)');
+
+        // Obtenir la dernière vignette visible
+        const lastVisibleVignette = visibleVignettes[visibleVignettes.length - 1];
+
+        if (firstHiddenVignette && lastVisibleVignette) {
+            // Ajouter la classe hidden à la première vignette visible et enlever la classe hidden de la dernière vignette cachée
+            lastVisibleVignette.classList.add('hidden');
+            firstHiddenVignette.classList.remove('hidden');
+
+            // Déplacer la vignette cachée vers le début
+            carousel.prepend(firstHiddenVignette);
+        }
+    }
+
+    // Ajouter les écouteurs d'événements pour les flèches
+    document.querySelector('.fleche-gauche').addEventListener('click', prevVignette);
+    document.querySelector('.fleche-droite').addEventListener('click', nextVignette);
+});
