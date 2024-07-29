@@ -12,6 +12,7 @@ export default {
         'raleway': ['Raleway', 'sans-serif'],
         'arimo': ['Arimo', 'sans-serif'],
         'catamaran': ['Catamaran', 'sans-serif'],
+        'league-spartan': ['League Spartan', 'sans-serif'],
       },
       colors: {
         'color-start': '#070b0e',
@@ -24,6 +25,9 @@ export default {
       backgroundPosition: {
         'custom-x': '52.5% center',
         'small-custom-x': '150px center'
+      },
+      scale: {
+        '225': 'scale(2.25)',
       },
     },
   },

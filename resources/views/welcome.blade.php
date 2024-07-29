@@ -364,8 +364,6 @@
                 </div>
 
                 <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Estimer mon prix</button>
-
-                
             </div>
 
             <!-- Photomaton -->
@@ -409,7 +407,7 @@
                     <!-- Video Section -->
                     <div class="flex flex-wrap items-center justify-center gap-4 w-full lg:w-1/2">
                         <!-- Example MP4 -->
-                        <video class="h-[15rem] sm:h-[14rem] md:h-[25rem] w-full shadow-lg" autoplay loop muted>
+                        <video class="h-[15rem] sm:h-[14rem] md:h-[25rem] w-full" autoplay loop muted>
                             <source src="{{ asset('images/accueil/gif.mp4') }}" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
@@ -604,6 +602,87 @@
             </ul>
         </div>
         
+        <!-- COMMENT LOUER UN PHOTOBOOTH -->
+        <div class="bg-gradient-to-r from-color-start to-color-end p-12">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 -mt-12">
+                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+                    <img src="{{ asset('images/accueil/location_icone_1.png') }}" alt="Cadre 1" style="transform: scale(2.25);" class="scale-225 h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                    <div class="flex flex-col justify-center items-center font-league-spartan uppercase text-white font-bold text-center space-y-2">
+                        <h3 class="text-[1.25rem] sm:text-[2rem] md:text-[3rem]">Comment louer un</h3>
+                        <h3 class="text-[2rem] sm:text-[4rem] md:text-[6rem]">Photobooth ?</h3>
+                    </div>
+                </div>
+        
+                
+            </div>
+        </div>
+        
+        <!-- Etapes comment louer un photobooth -->
+        <div class="space-y-12 bg-gradient-to-r from-color-start to-color-end">
+            <!-- Etape 1 -->
+            <div class="flex flex-col lg:flex-row items-center bg-white rounded-l-[60px] p-8 shadow-lg ml-auto w-[80%] sm:w-[60%]">
+                <img src="{{ asset('images/accueil/location_etape1.png') }}" alt="Estimation du prix" class="scale-[2.25] w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 object-contain">
+                <div class="lg:ml-8 mt-4 lg:mt-0 flex flex-col justify-center">
+                    <h3 class="bg-[#00283d] text-white rounded-full px-4 py-2 text-center font-bold inline-block whitespace-nowrap">Etape 1 : Estimation du prix</h3>
+                    <p class="font-catamaran mt-4 text-black">
+                        Remplissez les informations pour obtenir un devis personnalisé. 
+                        Notre équipe reste à votre disposition par email ou téléphone pour pouvoir vous guider.
+                    </p>
+                </div>
+            </div>
+        
+            <!-- Etape 2 -->
+            <div class="flex flex-col lg:flex-row justify-end items-center bg-white rounded-r-[60px] p-8 shadow-lg mr-auto w-[80%] sm:w-[60%]">
+                <div class="lg:ml-8 mt-4 lg:mt-0 flex flex-col justify-center">
+                    <h3 class="bg-[#00283d] text-white rounded-full px-4 py-2 text-center font-bold inline-block whitespace-nowrap">Etape 2 : Validation du Devis</h3>
+                    <p class="font-catamaran mt-4 text-black">
+                        La validation du devis se fait en signant le contrat de location >et en laissant un acompte de 100€
+                        pour pouvoir bloquer la réservation.
+                    </p>
+                </div>
+                <img src="{{ asset('images/accueil/location_etape2.png') }}" alt="Estimation du prix" class="scale-[1.75] w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 object-contain">
+            </div>
+
+            <!-- Etape 3 -->
+            <div class="flex flex-col lg:flex-row items-center bg-white rounded-l-[60px] p-8 shadow-lg ml-auto w-[80%] sm:w-[60%]">
+                <img src="{{ asset('images/accueil/location_etape3.png') }}" alt="Estimation du prix" class="scale-[2.25] w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 object-contain">
+                <div class="lg:ml-8 mt-4 lg:mt-0 flex flex-col justify-center">
+                    <h3 class="bg-[#00283d] text-white rounded-full px-4 py-2 text-center font-bold inline-block whitespace-nowrap">Etape 3 : Personnalisation du Filtre</h3>
+                    <p class="font-catamaran mt-4 text-black">
+                        Vous avez la possibilité entre choisir un filtre dans une base de donnée comprenant plus de 500 filtres 
+                        ou bien nous vous laissons le luxe de pouvoir réaliser un filtre 100% sur-mesure en fonction de vos besoins.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Etape 4 -->
+            <div class="flex flex-col lg:flex-row justify-end items-center bg-white rounded-r-[60px] p-8 shadow-lg mr-auto w-[80%] sm:w-[60%]">
+                <div class="lg:ml-8 mt-4 lg:mt-0 flex flex-col justify-center">
+                    <h3 class="bg-[#00283d] text-white rounded-full px-4 py-2 text-center font-bold inline-block whitespace-nowrap">Etape 4 : Organisation Logistique</h3>
+                    <p class="font-catamaran mt-4 text-black">
+                        Un membre de l’équipe prendra contact avec vous pour pouvoir organiser 
+                        les détails logistiques de la meilleure des manières en fonction de vos besoins.
+                    </p>
+                </div>
+                <img src="{{ asset('images/accueil/location_etape4.png') }}" alt="Estimation du prix" class="scale-[2.75] w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 object-contain">
+            </div>
+
+            <!-- Etape 5 -->
+            <div class="flex flex-col lg:flex-row items-center bg-white rounded-l-[60px] p-8 shadow-lg ml-auto w-[80%] sm:w-[60%]">
+                <img src="{{ asset('images/accueil/location_etape5.png') }}" alt="Estimation du prix" class="scale-[2.25] w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 object-contain">
+                <div class="lg:ml-8 mt-4 lg:mt-0 flex flex-col justify-center">
+                    <h3 class="bg-[#00283d] text-white rounded-full px-4 py-2 text-center font-bold inline-block whitespace-nowrap">Etape 5 : Amusez-vous le jour J</h3>
+                    <p class="font-catamaran mt-4 text-black">
+                        Vous pouvez désormais profiter de votre photobooth pour repartir avec des moments inoubliables. <br>
+                        Ayez l’esprit tranquille, un technicien sera présent pour veiller au bon déroulement durant votre évènement.
+                    </p>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 mb-12 flex justify-center">
+                <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais ma demande</button>
+            </div>
+        </div>
         
     </div>
 @endsection
