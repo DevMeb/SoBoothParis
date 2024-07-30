@@ -13,6 +13,7 @@ export default {
         'arimo': ['Arimo', 'sans-serif'],
         'catamaran': ['Catamaran', 'sans-serif'],
         'league-spartan': ['League Spartan', 'sans-serif'],
+        'canva-sans': ['Canva Sans', 'sans-serif'],
       },
       colors: {
         'color-start': '#070b0e',

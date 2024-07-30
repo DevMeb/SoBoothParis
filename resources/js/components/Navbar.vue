@@ -21,11 +21,7 @@
     import DropdownMobile from '@/DropdownMobile.vue'
 
     const itemsLocations = [
-        'Location Photobooth',
-        'Location Photobooth Particulier',
-        'Location Photobooth Entreprises',
-        'Location Photobooth Mariage',
-        'Location Photobooth Anniversaire',
+      { name: 'Location Photobooth', href: '/', routeName: 'location' },
     ]
 
     const iconsLocations = [

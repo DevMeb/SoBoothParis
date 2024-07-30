@@ -683,6 +683,123 @@
                 <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais ma demande</button>
             </div>
         </div>
+
+        <!-- Zoom sur photobooth -->
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 my-12">
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+                <img src="{{ asset('images/accueil/zoom_1.png') }}" alt="Cadre 1" class="scale-[1.5] sm:scale-[2.25] h-[10rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                <div class="flex flex-col justify-center items-center font-league-spartan uppercase text-black font-bold text-center space-y-2">
+                    <h3 class="text-[1rem] sm:text-[2rem] md:text-[3rem]">Zoom sur</h3>
+                    <h3 class="text-[1.5rem] sm:text-[2.5rem] md:text-[4rem]">le photobooth</h3>
+                </div>
+            </div>
         
+            <div class="flex justify-center items-center px-4 sm:px-12 md:px-24">
+                <p class="font-coolvetica text-black font-bold text-sm sm:text-base md:text-lg lg:text-xl text-center">
+                    Un photobooth est une borne selfie interactive conçue pour capturer des moments amusants 
+                    et mémorables lors d'événements tels que les mariages, anniversaires, fêtes d'entreprise, 
+                    et bien d'autres occasions. Le photo box permet de prendre des photos, des gifs et des boomerangs lors d’un événement,
+                    et de les imprimer et les partager au format numérique.
+                </p>
+            </div>
+
+            <!-- Etapes zomm sur photobooth -->
+            <div class="flex flex-col space-y-4">
+                <!-- Instalation --> 
+                <div class="flex flex-col lg:flex-row justify-center items-center lg:space-x-4 space-y-4 lg:space-y-0">
+                    <img src="{{ asset('images/accueil/zoom_2.png') }}" alt="Cadre 1" class="scale-[1.5] sm:scale-[2.25] h-[10rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                    <div class="flex flex-col text-center lg:text-left">
+                        <h3 class="font-canva-sans font-bold text-2xl lg:text-3xl text-[#00ac9f]">Installation</h3>
+                        <p class="font-catamaran text-lg lg:text-xl text-[#070b0e]">
+                            L'installation du photobooth est rapide et gérée entièrement par le technicien. 
+                            Selon les conditions, cela peut prendre de 30 minutes à 1 heure. 
+                            L'équipe technique s'occupe de tout, depuis le montage jusqu'aux réglages finaux,
+                            garantissant ainsi que l'appareil soit opérationnel bien avant l'arrivée de vos invités.
+                        </p>
+                    </div>
+                </div>
+            
+                <!-- Gestion sur place --> 
+                <div class="flex flex-col lg:flex-row justify-center items-center lg:space-x-4 space-y-4 lg:space-y-0">
+                    <div class="flex flex-col text-center lg:text-left">
+                        <h3 class="font-canva-sans font-bold text-2xl lg:text-3xl text-[#00ac9f]">Gestion sur Place</h3>
+                        <p class="font-catamaran text-lg lg:text-xl text-[#070b0e]">
+                            Toutes nos formules comprennent un animateur qui reste sur place pour s'assurer
+                            du bon fonctionnement de l'appareil, aider les invités à utiliser le photobooth,
+                            et veiller à ce que tout le monde profite de l'expérience au maximum.
+                        </p>
+                    </div>
+                    <img src="{{ asset('images/accueil/zoom_3.png') }}" alt="Cadre 1" class="scale-[1.5] sm:scale-[2.25] h-[10rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                </div>
+            
+                <!-- Espace --> 
+                <div class="flex flex-col lg:flex-row justify-center items-center lg:space-x-4 space-y-4 lg:space-y-0">
+                    <img src="{{ asset('images/accueil/zoom_4.png') }}" alt="Cadre 1" class="scale-[1.5] sm:scale-[2.25] h-[10rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                    <div class="flex flex-col text-center lg:text-left">
+                        <h3 class="font-canva-sans font-bold text-2xl lg:text-3xl text-[#00ac9f]">Espace</h3>
+                        <p class="font-catamaran text-lg lg:text-xl text-[#070b0e]">
+                            Un espace d'environ 3 mètres carrés est nécessaire pour l’installation de l'équipement,
+                            mais aussi pour assurer une circulation aisée pour vos invités. Pour les configurations 
+                            plus élaborées ou les accessoires supplémentaires, un peu plus d'espace peut être nécessaire.
+                        </p>
+                    </div>
+                </div>
+            
+                <!-- Expérience sur mesure -->
+                <div class="flex flex-col lg:flex-row justify-center items-center lg:space-x-4 space-y-4 lg:space-y-0">
+                    <div class="flex flex-col text-center lg:text-left">
+                        <h3 class="font-canva-sans font-bold text-2xl lg:text-3xl text-[#00ac9f]">Expérience sur-mesure</h3>
+                        <p class="font-catamaran text-lg lg:text-xl text-[#070b0e]">
+                            On s'engage à offrir une expérience de qualité et personnalisée, garantissant que chaque moment
+                            capturé reflète la joie et l'unicité de votre célébration. Pour toute demande spéciale,
+                            veuillez nous contacter directement.
+                        </p>
+                    </div>
+                    <img src="{{ asset('images/accueil/zoom_5.png') }}" alt="Cadre 1" class="scale-[1.5] sm:scale-[2.25] h-[10rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                </div>
+            
+                <!-- Facilité d'utilisation -->
+                <div class="flex flex-col lg:flex-row justify-center items-center lg:space-x-4 space-y-4 lg:space-y-0">
+                    <img src="{{ asset('images/accueil/zoom_6.png') }}" alt="Cadre 1" class="scale-[1.5] sm:scale-[2.25] h-[10rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                    <div class="flex flex-col text-center lg:text-left">
+                        <h3 class="font-canva-sans font-bold text-2xl lg:text-3xl text-[#00ac9f]">Facilité d’utilisation</h3>
+                        <p class="font-catamaran text-lg lg:text-xl text-[#070b0e]">
+                            Conçus pour être accessibles à tous, nos photo box disposent d'interfaces utilisateur intuitives.
+                            Les écrans tactiles facilitent la prise de photos, le choix des filtres,
+                            et l'impression ou le partage des clichés. Aucune compétence technique n'est nécessaire,
+                            permettant ainsi à chaque invité, quel que soit son âge, de profiter pleinement 
+                            de l'expérience sans aucune aide.
+                        </p>
+                    </div>
+                </div>
+            
+                <!-- Fiabilité -->
+                <div class="flex flex-col lg:flex-row justify-center items-center lg:space-x-4 space-y-4 lg:space-y-0">
+                    <div class="flex flex-col text-center lg:text-left">
+                        <h3 class="font-canva-sans font-bold text-2xl lg:text-3xl text-[#00ac9f]">Fiabilité</h3>
+                        <p class="font-catamaran text-lg lg:text-xl text-[#070b0e]">
+                            Conçus pour être accessibles à tous, nos photo box disposent d'interfaces utilisateur intuitives.
+                            Les écrans tactiles facilitent la prise de photos, le choix des filtres,
+                            et l'impression ou le partage des clichés. Aucune compétence technique n'est nécessaire,
+                            permettant ainsi à chaque invité, quel que soit son âge, de profiter pleinement 
+                            de l'expérience sans aucune aide.
+                        </p>
+                    </div>
+                    <img src="{{ asset('images/accueil/zoom_6.png') }}" alt="Cadre 1" class="scale-[1.5] sm:scale-[2.25] h-[10rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 mb-12 flex justify-center">
+            <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais ma demande</button>
+        </div>
+
+        <avis></avis>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 mb-12 flex justify-end">
+            <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Faire un devis</button>
+        </div>
+
+        <!-- Stats -->
     </div>
 @endsection
