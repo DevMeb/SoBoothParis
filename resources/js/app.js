@@ -133,4 +133,19 @@ document.addEventListener("DOMContentLoaded", function() {
     // Ajouter les écouteurs d'événements pour les flèches
     document.querySelector('.fleche-gauche').addEventListener('click', prevVignette);
     document.querySelector('.fleche-droite').addEventListener('click', nextVignette);
+
+    //Circles stats
+
+    const circles = document.querySelectorAll('.progress-circle');
+    circles.forEach(circle => {
+        const percentage = circle.getAttribute('data-percentage');
+        const radius = circle.r.baseVal.value;
+        const circumference = 2 * Math.PI * radius;
+
+        circle.style.strokeDasharray = `${circumference} ${circumference}`;
+        circle.style.strokeDashoffset = `${circumference}`;
+
+        const offset = circumference - (percentage / 100 * circumference);
+        circle.style.strokeDashoffset = offset;
+    });
 });

@@ -606,7 +606,7 @@
         <div class="bg-gradient-to-r from-color-start to-color-end p-12">
             <div class="container mx-auto px-4 sm:px-6 lg:px-8 -mt-12">
                 <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
-                    <img src="{{ asset('images/accueil/location_icone_1.png') }}" alt="Cadre 1" style="transform: scale(2.25);" class="scale-225 h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto">
+                    <img src="{{ asset('images/accueil/location_icone_1.png') }}" alt="Cadre 1" class="scale-125 h-[15rem] sm:h-[14rem] md:h-[20rem] w-auto">
                     <div class="flex flex-col justify-center items-center font-league-spartan uppercase text-white font-bold text-center space-y-2">
                         <h3 class="text-[1.25rem] sm:text-[2rem] md:text-[3rem]">Comment louer un</h3>
                         <h3 class="text-[2rem] sm:text-[4rem] md:text-[6rem]">Photobooth ?</h3>
@@ -800,6 +800,90 @@
             <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Faire un devis</button>
         </div>
 
-        <!-- Stats -->
+        <!-- Le photobooth en quelques chiffres -->
+        <div class="w-full flex flex-col">
+            <!-- Titre -->
+            <div class="flex justify-center items-center bg-[#00ac9f] p-24">
+                <h1 class="uppercase font-league-spartan text-white font-bold text-md sm:text-2xl md:text-3xl lg:text-5xl whitespace-nowrap">Le photobooth en quelques chiffres</h1>
+            </div>
+
+            <!-- Stats -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-10">
+                <div class="flex flex-col md:flex-row justify-evenly items-center font-bold space-y-8 md:space-y-0">
+                    <!-- Stat 1 -->
+                    <div class="flex flex-col justify-center items-center space-y-2">
+                        <img src="{{ asset('images/accueil/stat_1.png') }}" alt="Stat 1" class="scale-[1.5] sm:scale-[2] h-[10rem] sm:h-[14rem] md:h-[16rem] w-auto">
+                        <h3 class="font-canva-sans text-[#00ac9f] text-[20px] md:text-[25px]">Évènements Servis</h3>
+                        <p class="font-anton text-[#00283d] text-[40px] md:text-[50px]">45</p>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="flex flex-col justify-center items-center space-y-2">
+                        <img src="{{ asset('images/accueil/stat_2.png') }}" alt="Stat 1" class="scale-[1.5] sm:scale-[2] h-[10rem] sm:h-[14rem] md:h-[16rem] w-auto">
+                        <h3 class="font-canva-sans text-[#00ac9f] text-[20px] md:text-[25px]">Photo Capturé</h3>
+                        <p class="font-anton text-[#00283d] text-[40px] md:text-[50px]">13 500</p>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="flex flex-col justify-center items-center space-y-2">
+                        <img src="{{ asset('images/accueil/stat_3.png') }}" alt="Stat 1" class="scale-[1.5] sm:scale-[2] h-[10rem] sm:h-[14rem] md:h-[16rem] w-auto">
+                        <h3 class="font-canva-sans text-[#00ac9f] text-[20px] md:text-[25px]">Nombre de sourire</h3>
+                        <p class="font-anton text-[#00283d] text-[40px] md:text-[50px]">40 500</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Stats ronds -->
+            <div class="bg-[#00283d] flex flex-col justify-center items-center"> 
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8  p-4 sm:p-8 lg:p-24">
+                    <!-- Card 1 -->
+                    <div class="flex flex-col items-center gap-4 sm:gap-8">
+                        <h3 class="text-center text-white font-bold mt-4 font-sf-pro-display text-[20px] sm:text-[25px] lg:text-[30px]">MARIAGES</h3>
+                        <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+                            <svg class="w-full h-full transform -rotate-90">
+                                <!-- Fond du cercle -->
+                                <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#d3d3d3" fill="none"></circle>
+                                <!-- Barre de progression -->
+                                <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#00AC9F" fill="none" class="progress-circle" data-percentage="70" stroke-linecap="round"></circle>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center text-[40px] sm:text-[60px] lg:text-[80px] font-bold text-white">70%</div>
+                        </div>
+                        <p class="font-hk-grotesk font-bold text-center text-white mt-2 text-[12px] sm:text-[14px] lg:text-[15px] max-w-xs">70% des mariages incluent désormais une forme d'animation interactive, le photobooth étant l'option la plus populaire.</p>
+                    </div>
+                
+                    <!-- Card 2 -->
+                    <div class="flex flex-col items-center gap-4 sm:gap-8">
+                        <h3 class="text-center text-white font-bold mt-4 font-sf-pro-display text-[20px] sm:text-[25px] lg:text-[30px]">UTILISATION</h3>
+                        <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+                            <svg class="w-full h-full transform -rotate-90">
+                                <!-- Fond du cercle -->
+                                <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#d3d3d3" fill="none"></circle>
+                                <!-- Barre de progression -->
+                                <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#00AC9F" fill="none" class="progress-circle" data-percentage="80" stroke-linecap="round"></circle>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center text-[40px] sm:text-[60px] lg:text-[80px] font-bold text-white">80%</div>
+                        </div>
+                        <p class="text-center font-bold text-white mt-2 text-[12px] sm:text-[14px] lg:text-[15px] max-w-xs">80% des invités interagissent au moins une fois avec le photobooth pendant l'événement.</p>
+                    </div>
+                
+                    <!-- Card 3 -->
+                    <div class="flex flex-col items-center gap-4 sm:gap-8">
+                        <h3 class="text-center text-white font-bold mt-4 font-sf-pro-display text-[20px] sm:text-[25px] lg:text-[30px]">PHOTOBOOTH PERSONNALISÉ</h3>
+                        <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+                            <svg class="w-full h-full transform -rotate-90">
+                                <!-- Fond du cercle -->
+                                <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#d3d3d3" fill="none"></circle>
+                                <!-- Barre de progression -->
+                                <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#00AC9F" fill="none" class="progress-circle" data-percentage="90" stroke-linecap="round"></circle>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center text-[40px] sm:text-[60px] lg:text-[80px] font-bold text-white">90%</div>
+                        </div>
+                        <p class="text-center font-bold text-white mt-2 text-[12px] sm:text-[14px] lg:text-[15px] max-w-xs">90% des mariés qui ont opté pour un photobooth personnalisé estiment que cela a ajouté une touche unique à leur réception.</p>
+                    </div>    
+                </div>
+                <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais ma demande</button>            
+            </div>
+            
+                        
+        </div>
     </div>
 @endsection

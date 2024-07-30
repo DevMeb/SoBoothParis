@@ -14,6 +14,10 @@ export default {
         'catamaran': ['Catamaran', 'sans-serif'],
         'league-spartan': ['League Spartan', 'sans-serif'],
         'canva-sans': ['Canva Sans', 'sans-serif'],
+        'anton': ['Anton', 'sans-serif'],
+        'sf-pro-display': ['SF Pro Display', 'sans-serif'],
+        'agrandir': ['Angrandir', 'sans-serif'],
+        'hk-grotesk': ['HK Grotesk', 'sans-serif'],
       },
       colors: {
         'color-start': '#070b0e',
