@@ -882,8 +882,144 @@
                 </div>
                 <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais ma demande</button>            
             </div>
-            
-                        
+                      
         </div>
+
+        <!-- Tableau --> 
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 mb-12 flex flex-col gap-24 justify-center items-center mt-24">
+            <h1 class="font-league-spartan font-bold text-[#00ac9f] text-xl sm:text-2xl lg:text-[50px] mb-4 ">Quelle est la meilleure borne ?</h1>
+            <p class="font-coolvetica text-[#070b0e] text-sm sm:text-base lg:text-lg leading-relaxed mb-4 text-center font-bold">
+                Nous sommes fiers d’avoir à disposition 3 types de bornes photo et vidéo,
+                chacune conçue pour capturer vos moments les plus précieux de manière unique et innovante.
+                Face à cette diversité, choisir l'option idéale pour votre évènement peut s'avérer complexe.
+                C'est pourquoi nous avons préparé un tableau comparatif détaillé, qui vous guidera dans votre décision 
+                en mettant en lumière les caractéristiques spécifiques de chaque borne. 
+            </p>
+            <div class="overflow-x-auto">
+                <img src="{{ asset('images/accueil/tableau.png') }}" alt="Tableau" class="max-w-screen-lg mx-auto h-auto">
+            </div>
+
+            <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Je fais mon choix</button>
+        </div>
+
+        <!-- Les avantages -->
+        <div class="space-y-12 bg-[#00283d]">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-24 justify-center items-center mt-24">
+                <div class="relative flex flex-col lg:flex-row m-20 pb-12 p-6 min-h-[350px] rounded-[30px] border-4 border-white justify-center lg:justify-between items-center gap-8">
+                    <img class="h-32 w-auto lg:h-52" src="{{ asset('images/icones/bullseye_3d.png') }}" alt="Icone cible" />
+                    <div class="flex flex-col justify-center text-left gap-4 text-white flex-1">
+                        <h2 class="text-[20px] lg:text-[25px] font-bold text-[#00ac9f]">Les Avantages de louer un Photobooth pour votre soirée </h2>
+                        <p class="text-[16px] lg:text-[18px]">
+                            Pensez à un photobooth comme à un super-héros de la fête, capable de sauver même les événements 
+                            les plus timides d'un destin d'oubli. Cet invité de choix catapulte votre fête dans une 
+                            dimension où le rire est roi et chaque photo, un trésor de moments hilarants. 
+                        </p>
+                        <p class="text-[16px] lg:text-[18px]">
+                            Avec un photobooth, l'ambiance monte en flèche : adieu les discussions coin-cuisine et 
+                            bonjour les séances photo dignes d'un tapis rouge. Le photobooth agit tel un aimant à 
+                            bonnes ondes, attirant même les plus réservés dans son orbite de fun.
+                        </p>
+                    </div>
+                    <div class="lg:absolute lg:bottom-4 lg:right-4 mt-4 lg:mt-0">
+                        <button type="button" class="rounded-full bg-color-button px-6 py-3 text-base font-semibold text-white shadow-sm">Faire un devis</button>
+                    </div>
+                </div>
+
+                <div class="mb-24 flex flex-col justify-center items-center gap-10 mt-12 px-4">
+                    <h2 class="text-center mb-8 text-color-button text-[25px] sm:text-[35px] font-bold">Budget Photobooth : Capturez la Magie Sans Casser la Tirelire !</h2>
+                    <div class="flex justify-center flex-wrap gap-24 mt-4">
+                        <div class="cursor-pointer relative rounded-[25px] shadow-lg border-8 border-WHITE w-full sm:w-80 h-[40rem] transition-transform transform hover:scale-105">
+                            <img class="w-full h-full rounded-[15px]" src="{{ asset('images/bornes/borne_1.png') }}" alt="Photobooth">
+                            <div class="flex justify-center mt-4 mb-2">
+                                <button class="bg-white text-[#00ac9f] px-4 py-2 rounded-[8px] font-coolvetica font-bold">Voir la borne ></button>
+                            </div>
+                        </div>
+                        <div class="cursor-pointer relative rounded-[25px] shadow-lg border-8 border-WHITE w-full sm:w-80 h-[40rem] transition-transform transform hover:scale-105">
+                            <img class="w-full h-full rounded-[15px]" src="{{ asset('images/bornes/borne_2.png') }}" alt="Photobooth">
+                            <div class="flex justify-center mt-4 mb-2">
+                                <button class="bg-white text-[#00ac9f] px-4 py-2 rounded-[8px] font-coolvetica font-bold">Voir la borne ></button>
+                            </div>
+                        </div>
+                        <div class="cursor-pointer relative rounded-[25px] shadow-lg border-8 border-WHITE w-full sm:w-80 h-[40rem] transition-transform transform hover:scale-105">
+                            <img class="w-full h-full rounded-[15px]" src="{{ asset('images/bornes/borne_3.png') }}" alt="Photobooth">
+                            <div class="flex justify-center mt-4 mb-2">
+                                <button class="bg-white text-[#00ac9f] px-4 py-2 rounded-[8px] font-coolvetica font-bold">Voir la borne ></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Choisir ma borne</button>
+
+            </div>
+
+        </div>
+
+        <faq></faq>
+
+        <div class="flex justify-center px-4">
+            <div class="w-full md:w-[75%] lg:w-[50%] h-auto md:h-[300px] bg-[#00283D] text-white border-8 border-[#00AC9F] font-bold py-4 px-4 md:px-8 rounded-[50px] flex flex-col items-center justify-center text-center">
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                    <p class="text-[20px] md:text-[30px]">Réserver maitenant pour garantir votre date !</p>
+                </div>
+                <button type="button" class="mt-8 mb-4 md:mb-8 rounded-full bg-color-button px-4 md:px-6 py-2 md:py-4 text-base font-semibold text-white shadow-sm">Faire un devis</button>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-24 justify-center items-center mt-24">
+            <div class="mb-12 flex flex-col justify-center items-center gap-10 mt-12">
+                <h2 class="text-center text-color-button text-[25px] sm:text-[35px] font-bold">Votre Devis Photobooth Sans Frais Cachés</h2>
+                <div class="font-coolvetica font-bold text-center text-[17px] text-[#070B0E] leading-5 px-4 sm:px-8 lg:px-16">
+                    <p>
+                        Notre engagement envers la transparence des prix incarne notre dévouement à offrir un service
+                        exceptionnel et fiable. En choisissant notre entreprise, vous bénéficiez d'une clarté absolue : le devis fourni détaille
+                        chaque aspect de votre service sans frais cachés ni additions inattendues. Nous valorisons la confiance et
+                        la satisfaction de nos clients, garantissant une expérience sans équivoque où l'intégrité
+                        de notre tarification reflète notre promesse de qualité et de professionnalisme. 
+                    </p>
+                </div>
+
+                <button type="button" class="mt-8 mb-8 rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-sm">Je passe à l'action</button>
+            </div>
+        </div>
+
+        <div class="bg-[#00283d] py-12">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col items-center text-white">
+                    <h3 class="text-2xl sm:text-3xl lg:text-4xl font-bold mb-8 font-sf-pro-display font-bold underline text-[#00ac9f]">Contactez-nous pour toute demande particulière</h3>
+                    <div class="flex flex-col md:flex-row md:space-x-12 justify-center items-center">
+                        <div class="flex flex-col items-center md:items-start space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-[#00AC9F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                                </svg>                              
+                                <p class="text-lg font-sf-pro-display font-bold">07 84 86 71 81</p>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-[#00AC9F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                                </svg>
+                                <p class="text-lg font-sf-pro-display font-bold">contact@soboothparis.com</p>
+                            </div>
+                        </div>
+                        <div class="mt-8 md:mt-0 md:w-1/2">
+                            <p class="font-coolvetica font-bold text-sm sm:text-base lg:text-lg leading-relaxed text-center md:text-left">
+                                Votre événement est unique, et votre expérience de photomaton devrait l'être aussi. 
+                                Partagez votre vision, votre thème et la personnalité de vos invités. 
+                                Nous concevrons des filtres sur-mesure qui font écho à l'ambiance de votre événement. 
+                                Pensez à des accessoires thématiques pour une fête rugissante des années 20, ou à des 
+                                hashtags personnalisés pour le lancement d'une marque. Nous veillerons à ce que votre 
+                                photomaton s'intègre parfaitement à votre événement, dépassant les attentes et suscitant 
+                                un véritable plaisir. Vos invités ne partiront pas seulement avec des photos, ils partiront 
+                                avec des histoires gravées en pixels.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+
     </div>
 @endsection

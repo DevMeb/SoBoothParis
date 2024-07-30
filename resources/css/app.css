@@ -2,6 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+/* app.css */
+@import url('https://fonts.googleapis.com/css2?family=Coolvetica:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Canva+Sans:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Agrandir:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=HK+Grotesk:wght@400;700&display=swap');
+
 .favicon {
     height: 2rem; /* 2 REM pour une hauteur de 32 pixels */
     width: auto; /* Laisser la largeur être ajustée automatiquement */
