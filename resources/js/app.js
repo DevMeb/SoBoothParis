@@ -2,6 +2,28 @@ import "./bootstrap";
 
 import { createApp } from "vue";
 
+const app = createApp({});
+
+import * as imagesComponents from './components/images';
+import * as titlesComponents from './components/titles';
+import * as textsComponents from './components/textes';
+import * as buttonsComponents from './components/buttons';
+import * as cardsIcones from './components/cards';
+
+
+// Fonction pour enregistrer les composants globalement
+const registerComponents = (components) => {
+  Object.entries(components).forEach(([name, component]) => {
+    app.component(name, component);
+  });
+};
+
+registerComponents(imagesComponents);
+registerComponents(titlesComponents);
+registerComponents(textsComponents);
+registerComponents(buttonsComponents);
+registerComponents(cardsIcones);
+
 import Navbar from "@/Navbar.vue";
 import ImageHeader from "@/ImageHeader.vue";
 import ContentSection from "@/ContentSection.vue";
@@ -27,8 +49,6 @@ import Avis from '@/Avis.vue'
 
 import Faq from '@/Faq.vue'
 
-const app = createApp({});
-
 app.component("navbar", Navbar);
 app.component("image-header", ImageHeader);
 app.component("content-section", ContentSection);
@@ -37,7 +57,6 @@ app.component("card-bornes", CardBornes);
 app.component("card-bornes2", CardBornes2);
 app.component("table-admin", TableAdmin);
 app.component("table-localité", TableLocalité);
-
 app.component("form-article", FormArticle);
 app.component("form-localité", FormLocalité);
 app.component("error-alert", ErrorAlert);
@@ -46,18 +65,16 @@ app.component("success-alert", SuccessAlert);
 app.component("confirmation-dialog", ConfirmationDialog);
 app.component("login", Login);
 app.component("list", List);
-
 app.component("avis", Avis);
-
 app.component("faq", Faq);
-
-
 app.component("select-image", SelectImage);
 
 
 app.mount("#app");
 
 /** Caroussel for locality **/
+
+/*
 document.addEventListener("DOMContentLoaded", function() {
     const slides = document.querySelectorAll(".slide");
     const dotsContainer = document.querySelector(".dots");
@@ -159,3 +176,5 @@ document.addEventListener("DOMContentLoaded", function() {
   updateProgressCircles();
   window.addEventListener('resize', updateProgressCircles);
 });
+
+*/

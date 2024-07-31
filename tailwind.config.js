@@ -22,10 +22,14 @@ export default {
       colors: {
         'color-start': '#070b0e',
         'color-end': '#003b54',
-        'color-button': '#00AC9F',
+        'color-blue-sky': '#00AC9F',
+        'color-black': '#070b0e',
         'custom-blue': '#003B54',
         'color-start-button': '#00C2FF',
-        'color-end-button': '#9C23DD'
+        'color-end-button': '#9C23DD',
+        'color-dark': '#00283d',
+        'color-blue-light': '#0085FC',
+        'color-purple': '#AA2AAE',
       },
       backgroundPosition: {
         'custom-x': '52.5% center',
@@ -33,6 +37,19 @@ export default {
       },
       scale: {
         '225': 'scale(2.25)',
+      },
+      borderRadius: {
+        '30': '30px',
+        '50': '50px',
+        'xl': '1.25rem', 
+        'lg': '0.9375rem',
+        'md': '0.5rem', 
+      },
+      scale: {
+        '400': '4',
+        '300': '3',
+        '250': '2.5',
+        '200': '2',
       },
     },
   },

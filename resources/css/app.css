@@ -2,7 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
-/* app.css */
+/* reset css */
+@import 'reset.css';
+
+/* fonts */
 @import url('https://fonts.googleapis.com/css2?family=Coolvetica:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap');
@@ -13,6 +16,14 @@
 @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Agrandir:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=HK+Grotesk:wght@400;700&display=swap');
+
+/* Shadow bottom */
+@layer utilities {
+  .shadow-bottom {
+    @apply shadow-black;
+    box-shadow: 0 15px 13px -7px rgba(0, 0, 0, 10);
+  }
+}
 
 .favicon {
     height: 2rem; /* 2 REM pour une hauteur de 32 pixels */
