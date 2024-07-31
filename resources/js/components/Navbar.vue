@@ -2,47 +2,46 @@
   import { Disclosure, DisclosureButton, DisclosurePanel, Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/vue'
   import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline'
   
-    const navigation = [
-        { name: 'Tarifs', href: '/tarifs', routeName: 'tarif' },
-        { name: 'Localité', href: '/localité', routeName: 'localité' },
-        { name: 'Blog', href: '/blog', routeName: 'blog' }
-    ]
+  const props = defineProps(['currentRoute', 'user'])
 
-    const navigationAdmin = [
-        { name: 'Articles', href: '/admin/article', routeName: 'admin.article' },
-        { name: 'Localité', href: '/admin/localité', routeName: 'admin.localité' },
-    ]
+  const navigation = [
+      { name: 'Tarifs', href: '/tarifs', routeName: 'tarif' },
+      { name: 'Localité', href: '/localité', routeName: 'localité' },
+      { name: 'Blog', href: '/blog', routeName: 'blog' }
+  ]
 
-    const props = defineProps(['currentRoute', 'user'])
+  const navigationAdmin = [
+      { name: 'Articles', href: '/admin/article', routeName: 'admin.article' },
+      { name: 'Localité', href: '/admin/localité', routeName: 'admin.localité' },
+  ]
 
-    console.log('CURRENT ROUTE NAME', props.currentRoute)
 
-    import Dropdown from '@/Dropdown.vue'
-    import DropdownMobile from '@/DropdownMobile.vue'
+  import Dropdown from '@/Dropdown.vue'
+  import DropdownMobile from '@/DropdownMobile.vue'
 
-    const itemsLocations = [
-      { name: 'Location Photobooth', href: '/', routeName: 'location' },
-    ]
+  const itemsLocations = [
+    { name: 'Location Photobooth', href: '/', routeName: 'location' },
+  ]
 
-    const iconsLocations = [
-        'MapIcon',
-        'HomeIcon',
-        'BriefcaseIcon',
-        'HeartIcon',
-        'CakeIcon',
-    ]
+  const iconsLocations = [
+      'MapIcon',
+      'HomeIcon',
+      'BriefcaseIcon',
+      'HeartIcon',
+      'CakeIcon',
+  ]
 
-    const itemsBornes = [
-        'Photobooth',
-        'Miroir Magique',
-        '360 Vidéo booth',
-    ]
+  const itemsBornes = [
+      'Photobooth',
+      'Miroir Magique',
+      '360 Vidéo booth',
+  ]
 
-    const iconsBornes = [
-        'CameraIcon',
-        'LightBulbIcon',
-        'ArrowPathRoundedSquareIcon',
-    ]
+  const iconsBornes = [
+      'CameraIcon',
+      'LightBulbIcon',
+      'ArrowPathRoundedSquareIcon',
+  ]
 </script>
 
 <template>
@@ -107,7 +106,7 @@
   
       <DisclosurePanel class="sm:hidden">
         <div class="space-y-1 px-2 pb-3 pt-2">
-          <DropdownMobile name="Locations" :items="itemsLocations" :icons="iconsLocations" />
+          <DropdownMobile name="Locations" :items="linksLocations" :icons="iconsLocations" />
           <DropdownMobile name="Nos Bornes" :items="itemsBornes" :icons="iconsBornes" />
           <DisclosureButton 
             v-for="item in navigation" 
