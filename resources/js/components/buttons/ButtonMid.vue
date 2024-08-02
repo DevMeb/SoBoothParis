@@ -5,7 +5,7 @@
               'px-8 py-4 text-lg': big,
               'shadow-bottom': shadow,
             }"
-            class="mt-12 rounded-full bg-color-blue-sky  font-bold text-white">
+            class="rounded-full bg-color-blue-sky  font-bold text-white">
         {{ text }}
     </button>
 </template>

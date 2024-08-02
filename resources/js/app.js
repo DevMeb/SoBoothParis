@@ -74,7 +74,7 @@ app.mount("#app");
 
 /** Caroussel for locality **/
 
-/*
+
 document.addEventListener("DOMContentLoaded", function() {
     const slides = document.querySelectorAll(".slide");
     const dotsContainer = document.querySelector(".dots");
@@ -176,5 +176,3 @@ document.addEventListener("DOMContentLoaded", function() {
   updateProgressCircles();
   window.addEventListener('resize', updateProgressCircles);
 });
-
-*/
