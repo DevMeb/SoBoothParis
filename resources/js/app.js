@@ -136,7 +136,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
     function nextVignette() {
         // Trouve la dernière vignette cachée et la première vignette visible
-        let firstHiddenVignette = document.querySelector('.vignette.hidden');
+        const firstHiddenVignette = document.querySelector('.vignette.hidden');
         const visibleVignettes = document.querySelectorAll('.vignette:not(.hidden)');
 
         // Obtenir la dernière vignette visible
@@ -153,8 +153,8 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     // Ajouter les écouteurs d'événements pour les flèches
-    document.querySelector('.fleche-gauche').addEventListener('click', prevVignette);
-    document.querySelector('.fleche-droite').addEventListener('click', nextVignette);
+    document.querySelector('.fleche-gauche').addEventListener('click', nextVignette);
+    document.querySelector('.fleche-droite').addEventListener('click', prevVignette);
 
     //Circles stats
 

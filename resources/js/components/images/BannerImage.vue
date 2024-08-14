@@ -1,7 +1,8 @@
 <template>
       <img
-        class="m-auto mt-12 rounded-30 max-w-full h-auto"
+        class="mt-6 max-w-full h-auto"
         :src="src"
+        :srcset="srcSet"
         :alt="alt"
       />
 </template>
@@ -15,6 +16,10 @@
     alt: {
       type: String,
       default: 'Image bannière'
-    }
+    },
+    srcSet: {
+      type: String,
+      required: false
+    },
   });
 </script>

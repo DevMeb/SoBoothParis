@@ -25,9 +25,10 @@ export default {
         'color-end': '#003b54',
         'color-blue-sky': '#00AC9F',
         'color-black': '#070b0e',
+        'color-white': '#ffffff',
         'custom-blue': '#003B54',
-        'color-start-button': '#00C2FF',
-        'color-end-button': '#9C23DD',
+        'color-start-rainbow': '#00C2FF',
+        'color-end-rainbow': '#9C23DD',
         'color-dark': '#00283d',
         'color-blue-light': '#0085FC',
         'color-purple': '#AA2AAE',
@@ -40,6 +41,7 @@ export default {
         '225': 'scale(2.25)',
       },
       borderRadius: {
+        'button-tel': '0.75rem',
         '25': '25px',
         '30': '30px',
         '50': '50px',
@@ -56,6 +58,9 @@ export default {
         '250': '2.5',
         '200': '2',
       },
+      fontSize: {
+        'title-tel': '1.750rem',
+      }
     },
   },
   plugins: [

@@ -1,5 +1,4 @@
 /* fonts */
-@import url('https://fonts.googleapis.com/css2?family=Coolvetica:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@400;700&display=swap');
@@ -11,186 +10,122 @@
 @import url('https://fonts.googleapis.com/css2?family=Agrandir:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=HK+Grotesk:wght@400;700&display=swap');
 
+@font-face {
+  font-family: 'Coolvetica';
+  src: url('../fonts/Coolvetica.woff2') format('woff2'),
+       url('../fonts/Coolvetica.woff') format('woff'),
+       url('../fonts/Coolvetica.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 
-/* reset css */
+/* reset css 
 @import 'reset.css';
-
-
-
-/* Shadow bottom */
-@layer utilities {
-  .shadow-bottom {
-    @apply shadow-black;
-    box-shadow: 0 15px 13px -7px rgba(0, 0, 0, 10);
-  }
-}
-
-.favicon {
-    height: 2rem; /* 2 REM pour une hauteur de 32 pixels */
-    width: auto; /* Laisser la largeur être ajustée automatiquement */
-}
-
-
-/* Wave card */
-
-#wave {
-  position: relative;
-  height: 70px;
-  width: 600px;
-  background: #e0efe3;
-}
-
-#wave:before {
-        content: "";
-        display: block;
-        position: absolute;
-        border-radius: 100% 50%;
-        width: 340px;
-    height: 80px;
-    background-color: white;
-    right: -5px;
-    top: 40px;
-}
-
-#wave:after {
-        content: "";
-        display: block;
-        position: absolute;
-        border-radius: 100% 50%;
-        width: 300px;
-    height: 70px;
-    background-color: #e0efe3;
-    left: 0;
-    top: 27px;
-}
-
-
-
-
-@media only screen and (min-width: 640px) and (max-width: 669px) {
-    .logo {
-      height: 2.125rem;
-    }
-
-  }
-
-  @media (max-width: 730px) {
-    /* Ajoutez vos styles spécifiques ici */
-    .dropdown {
-      /* Exemple de style pour la barre de navigation */
-      left: -50px;
-    }
-  }
-
-
-
-
-  /* caroussel */
-  /*
-  .carousel-container {
-    position: relative;
-    max-width: 100%; 
-    margin: auto;
-    overflow: hidden;
-  }
-  
-  .carousel-slide {
-    display: none;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover; 
-  }
-  
-  .carousel-slide.active {
-    display: block;
-  }
-  
-  
 */
 
-.carousel {
-  position: relative;
-  overflow: hidden;
-  margin: 0 auto;
-}
 
-.slides {
-  display: flex;
-}
+@layer base {
+  
+  /* Sections */
+  .section {
+    @apply flex flex-col justify-center items-center mt-20;
+  }
 
-.slide {
-  display: none;
-  flex: 0 0 100%;
-}
+  .section_base {
+    @apply section gap-y-9;
+  }
 
-.slide.active {
-  display: block;
-}
+  .section_vignettes {
+      @apply section gap-y-12;
+  }
 
-img {
-  max-width: 100%;
-  height: auto;
-}
+  .section_with_padding_top_and_x /* Utile pour la première section d'un fond bleu car pas de padding top et x */
+  {
+    @apply section_base pt-10 px-6;
+  }
 
-.dots {
-  text-align: center;
-}
+  .section_with_padding_bot_and_x /* Utile pour la dernière section d'un fond bleu car pas de padding bot et x */
+  {
+    @apply section_base pb-10 px-6;
+  }
 
-.dot {
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  background-color: #FFF;
-  border-radius: 50%;
-  margin: 0 5px;
-  cursor: pointer;
-}
+  .section_with_padding_x /* Utile pour les sections après la première d'un fond bleu car pas de padding x */
+  {
+    @apply section_base px-6;
 
-.dot.active {
-  background-color: #00AC9F;
-}
-/*
-html {
-  overflow-x: hidden;
-}
-  */
+  }
 
-html, body {
-  height: 100%;
-  margin: 0;
-}
+  
+  /* Titles */
+  .title_base {
+    @apply font-arimo text-title-tel font-bold text-color-blue-sky leading-8 text-center;
+  }
 
-#app {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh; /* Utilise vh pour être basé sur la hauteur de la fenêtre */
-}
+  .title_savoir_faire
+  {
+    @apply font-coolvetica text-white text-xl;
+  }
 
-main {
-  flex: 1; /* Permet au main de se développer pour pousser le footer vers le bas */
-}
+  .title_card {
+    @apply bg-color-dark rounded p-0.5;
+  }
+  
+  /* Paragraphes */
+  .p_base {
+    @apply font-coolvetica text-justify text-lg leading-6;
+  }
 
-/* Crée une règle CSS plus spécifique pour outrepasser space-x-2 */
-.flex.space-x-2 .specific-margin {
-  margin-left: 5rem; /* Équivalent à ml-20 dans Tailwind */
-}
+  .p_black {
+    @apply p_base text-color-black;
+  }
 
-.shadow-custom {
-  box-shadow: 1px 10px 28px 0px rgba(0,0,0,0.73);
-  -webkit-box-shadow: 1px 10px 28px 0px rgba(0,0,0,0.73);
-  -moz-box-shadow: 1px 10px 28px 0px rgba(0,0,0,0.73);
-}
+  .p_white {
+    @apply p_base text-color-white;
+  }
 
-.arrow {
-  position: absolute;
-  width: 8rem;
-  height: 8rem;
+  .p_savoir_faire {
+    @apply font-catamaran text-white text-center font-bold text-lg leading-6;
+  }
+
+  /* Shadow */
+  .shadow_bottom {
+    box-shadow: 0 15px 13px -7px rgba(0, 0, 0, 50);
+  }
+
+  /* Cards */
+  .cards_grid {
+    @apply flex flex-col gap-y-9;
+  }
+
+  .card_image_button {
+    @apply flex flex-col items-center gap-y-7;
+  }
+
+  .div_card_button {
+    @apply flex justify-center font-coolvetica text-lg;
+  }
+
+  .card_button {
+    @apply bg-gradient-to-r from-color-end to-color-start px-3 py-0.5 text-white rounded-md shadow_bottom;
+  }
+
+  /* Buttons */
+  .button_base {
+    @apply font-coolvetica rounded-button-tel text-white bg-color-blue-sky px-2.5 py-1 text-xl;
+  }
+
+  .button_base_shadow {
+    @apply button_base shadow_bottom; 
+  }
+
+  .button_rainbow {
+    @apply mt-16 p-2 relative shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] 
+    font-coolvetica rounded-md text-white bg-color-blue-sky 
+    text-xl max-w-[150px] bg-gradient-to-r from-color-start-rainbow to-color-end-rainbow
+  }
 }
