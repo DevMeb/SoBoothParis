@@ -1,69 +1,96 @@
-/* fonts */
-@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap');
+/* Import Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Canva+Sans:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=SF+Pro:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Agrandir:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=HK+Grotesk:wght@400;700&display=swap');
 
-@font-face {
-  font-family: 'Coolvetica';
-  src: url('../fonts/Coolvetica.woff2') format('woff2'),
-       url('../fonts/Coolvetica.woff') format('woff'),
-       url('../fonts/Coolvetica.otf') format('opentype');
-  font-weight: normal;
-  font-style: normal;
-}
-
+/* Tailwind Directives */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+main {
+  overflow-x: hidden;
+}
+/* Local Font-Face Definitions */
+@font-face {
+  font-family: 'Agrandir';
+  src: url('../fonts/Agrandir/Agrandir.woff2') format('woff2'),
+       url('../fonts/Agrandir/Agrandir.woff') format('woff'),
+       url('../fonts/Agrandir/Agrandir.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
 
-/* reset css 
-@import 'reset.css';
-*/
 
+@font-face {
+  font-family: 'Anton';
+  src: url('../fonts/Anton/Anton.woff2') format('woff2'),
+       url('../fonts/Anton/Anton.woff') format('woff'),
+       url('../fonts/Anton/Anton.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Catamaran';
+  src: url('../fonts/Catamaran/Catamaran.woff2') format('woff2'),
+       url('../fonts/Catamaran/Catamaran.woff') format('woff'),
+       url('../fonts/Catamaran/Catamaran.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Coolvetica';
+  src: url('../fonts/Coolvetica/Coolvetica.woff2') format('woff2'),
+       url('../fonts/Coolvetica/Coolvetica.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'HK Grotesk';
+  src: url('../fonts/HK_Grotesk/HK_Grotesk.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'League Spartan';
+  src: url('../fonts/League_Spartan/League_Spartan.woff2') format('woff2'),
+       url('../fonts/League_Spartan/League_Spartan.woff') format('woff'),
+       url('../fonts/League_Spartan/League_Spartan.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway/Raleway.woff2') format('woff2'),
+       url('../fonts/Raleway/Raleway.woff') format('woff'),
+       url('../fonts/Raleway/Raleway.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('../fonts/SF_Pro_Display/SF_Pro_Display.woff2') format('woff2'),
+       url('../fonts/SF_Pro_Display/SF_Pro_Display.woff') format('woff'),
+       url('../fonts/SF_Pro_Display/SF_Pro_Display.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
 
 @layer base {
   
   /* Sections */
-  .section {
-    @apply flex flex-col justify-center items-center mt-20;
-  }
-
   .section_base {
-    @apply section gap-y-9;
+    @apply flex flex-col items-center justify-center px-6 gap-y-8;
   }
 
-  .section_vignettes {
-      @apply section gap-y-12;
-  }
-
-  .section_with_padding_top_and_x /* Utile pour la première section d'un fond bleu car pas de padding top et x */
-  {
-    @apply section_base pt-10 px-6;
-  }
-
-  .section_with_padding_bot_and_x /* Utile pour la dernière section d'un fond bleu car pas de padding bot et x */
-  {
-    @apply section_base pb-10 px-6;
-  }
-
-  .section_with_padding_x /* Utile pour les sections après la première d'un fond bleu car pas de padding x */
-  {
-    @apply section_base px-6;
-
-  }
-
-  
   /* Titles */
   .title_base {
-    @apply font-arimo text-title-tel font-bold text-color-blue-sky leading-8 text-center;
+    @apply font-sf-pro-display text-center text-title_mobile text-color-blue-sky;
   }
 
   .title_savoir_faire
@@ -72,20 +99,16 @@
   }
 
   .title_card {
-    @apply bg-color-dark rounded p-0.5;
+    @apply bg-color-dark rounded px-1 py-0;
   }
   
   /* Paragraphes */
   .p_base {
-    @apply font-coolvetica text-justify text-lg leading-6;
-  }
-
-  .p_black {
-    @apply p_base text-color-black;
+    @apply font-coolvetica text-justify;
   }
 
   .p_white {
-    @apply p_base text-color-white;
+    @apply p_base text-white;
   }
 
   .p_savoir_faire {
@@ -94,16 +117,12 @@
 
   /* Shadow */
   .shadow_bottom {
-    box-shadow: 0 15px 13px -7px rgba(0, 0, 0, 50);
+    box-shadow: 0 38px 29px -32px rgba(0, 0, 0, 50);
   }
 
   /* Cards */
   .cards_grid {
     @apply flex flex-col gap-y-9;
-  }
-
-  .card_image_button {
-    @apply flex flex-col items-center gap-y-7;
   }
 
   .div_card_button {
@@ -116,15 +135,15 @@
 
   /* Buttons */
   .button_base {
-    @apply font-coolvetica rounded-button-tel text-white bg-color-blue-sky px-2.5 py-1 text-xl;
+    @apply font-coolvetica bg-color-blue-sky px-2.5 py-1 text-white rounded-md text-xl;
   }
 
   .button_base_shadow {
-    @apply button_base shadow_bottom; 
+    @apply button_base; 
   }
 
   .button_rainbow {
-    @apply mt-16 p-2 relative shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] 
+    @apply mt-8 p-2 shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] 
     font-coolvetica rounded-md text-white bg-color-blue-sky 
     text-xl max-w-[150px] bg-gradient-to-r from-color-start-rainbow to-color-end-rainbow
   }

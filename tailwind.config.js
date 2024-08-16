@@ -59,7 +59,16 @@ export default {
         '200': '2',
       },
       fontSize: {
-        'title-tel': '1.750rem',
+        'title_mobile': '27px',
+        'text-mobile': '16px',
+      },
+      spacing: {
+        'xs_mobile': '10px',
+        'xsm_mobile': '20px',
+        'sm_mobile': '30px',
+        'base_mobile': '40px',
+        'md_mobile': '50px',
+        'lg_mobile': '70px',
       }
     },
   },

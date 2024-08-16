@@ -1,6 +1,6 @@
 <template>
-  <div class="card_image_button">
-    <img :src="src" :alt="alt" />
+  <div class="flex flex-col gap-y-6">
+    <img :src="src" :alt="alt" class="shadow_bottom" />
     <div class="div_card_button">
         <button class="card_button">
             Voir la borne >

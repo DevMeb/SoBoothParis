@@ -4,384 +4,791 @@
 
 @section('content')
 <!-- Premier fond blanc -->
-<div class="px-6">
+
+<!-- Location de Photobooth-->
+<section class="section_base">
     <img
-        class="mt-6 max-w-full h-full rounded-md"
-        src="{{ asset('images/accueil/bannieres/banniere_mobile.png') }}"
-        
+        class="pt-8"
+        src="{{ asset('images/accueil/bannieres/mobile.png') }}"
         alt="Location Photobooth"
-      />
-    <!--
-    <banner-image 
-        src="{{ asset('images/accueil/location_photobooth.jpg') }}"
-        
-        alt="Location Photobooth"
-    >
-    </banner-image>
-    -->
+    />
 
-    <!-- location de Photobooth NEW TEL -->
-    <section class="section_base">
-        <h1 class="title_base">Location de Photobooth</h1>
-       <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
-       <p class="p_black">
-            Préparez-vous à être flashés ! Chez So Booth Paris, nous faisons de la location de photobooth
-            une véritable aventure, pas juste un clic sur un bouton. Imaginez un monde où chaque sourire, chaque grimace et
-            chaque pose devient un trésor mémorable.
-       </p>
-       <p class="p_black">
-            Que vous planifiez le mariage de l'année, une fête d'anniversaire ou une réunion de famille,
-            ou une réunion de famille où même l'oncle le plus réservé se lâche, 
-            notre gamme de photobooth personnalisés est là pour épicer chaque occasion. 
-            Oubliez la location de photomaton classique, plongez dans l'univers So Booth Paris et 
-            découvrez nos tarifs qui ne feront pas pleurer votre portefeuille.
-       </p>
-       <p class="p_black">
-            Embarquez dans l'expérience unique du photobooth, où personnaliser votre expérience devient une partie de plaisir.
-            Chaque animation photo booth est une promesse de rire, de partage et de souvenirs inoubliables, 
-            faisant de chaque instant un moment d'exception.
-       </p>
-       <!--
-        <dynamic-text 
-            text="Préparez-vous à être flashés ! Chez So Booth Paris, nous faisons de la location de photobooth
-                une véritable aventure, pas juste un clic sur un bouton. Imaginez un monde où chaque sourire, chaque grimace et
-                chaque pose devient un trésor mémorable.">
-        </dynamic-text>
-        -->
-        <!--
-        <dynamic-text 
-            text="Que vous planifiez le mariage de l'année, une fête d'anniversaire ou une réunion de famille,
-                ou une réunion de famille où même l'oncle le plus réservé se lâche, 
-                notre gamme de photobooth personnalisés est là pour épicer chaque occasion. 
-                Oubliez la location de photomaton classique, plongez dans l'univers So Booth Paris et 
-                découvrez nos tarifs qui ne feront pas pleurer votre portefeuille.">
-        </dynamic-text>
-        -->
-        <!--
-        <dynamic-text 
-            text="Embarquez dans l'expérience unique du photobooth, où personnaliser votre expérience devient une partie de plaisir.
-                Chaque animation photo booth est une promesse de rire, de partage et de souvenirs inoubliables, 
-                faisant de chaque instant un moment d'exception.">
-        </dynamic-text>
-        -->
-    </section>
+    <h1 class="title_base">Location de Photobooth</h1>
+    <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
+    <p class="p_base">
+        Préparez-vous à être flashés ! Chez So Booth Paris, nous faisons de la location de photobooth
+        une véritable aventure, pas juste un clic sur un bouton. Imaginez un monde où chaque sourire, chaque grimace et
+        chaque pose devient un trésor mémorable.
+    </p>
+    <p class="p_base">
+        Que vous planifiez le mariage de l'année, une fête d'anniversaire ou une réunion de famille,
+        ou une réunion de famille où même l'oncle le plus réservé se lâche, 
+        notre gamme de photobooth personnalisés est là pour épicer chaque occasion. 
+        Oubliez la location de photomaton classique, plongez dans l'univers So Booth Paris et 
+        découvrez nos tarifs qui ne feront pas pleurer votre portefeuille.
+    </p>
+    <p class="p_base">
+        Embarquez dans l'expérience unique du photobooth, où personnaliser votre expérience devient une partie de plaisir.
+        Chaque animation photo booth est une promesse de rire, de partage et de souvenirs inoubliables, 
+        faisant de chaque instant un moment d'exception.
+    </p>
+</section>
 
-    <!-- Bornes NEW TEL --> 
-    <section class="section_vignettes">
-        <h2 class="title_base">
-            Catalogue de Bornes Photo : Des options pour chaque occasion !
-        </h2>
-        <!-- dynamic-title title="Catalogue de Bornes Photo : Des options pour chaque occasion !"></dynamic-title> -->
+<!-- Catalogue de Bornes Photo : Des options pour chaque occasion ! -->
+<section class="section_base mt-16">
+    <h2 class="title_base leading-7">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
 
-        <div class="cards_grid">
-            <card-image src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth"></card-image>
-            <card-image src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Miroir Magique"></card-image>
-            <card-image src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth"></card-image>
-            <!-- <card-image src="{{ asset('images/accueil/borne1.png') }}" alt="Photobooth"></card-image> 
-            <!-- <card-image src="{{ asset('images/accueil/vignettes/borne2.png') }}" alt="Miroir Magique"></card-image> -->
-            <!-- <card-image src="{{ asset('images/accueil/vignettes/borne3.png') }}" alt="360 Vidéo Booth"></card-image> -->
-        </div>
-    </section>
+    <card-image src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth"></card-image>
+    <card-image src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Miroir Magique"></card-image>
+    <card-image src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth"></card-image>
+</section>
 
-    <!-- Pourquoi louer un Photobooth ? -->
-    <!--
-    <section class="mt-20 flex flex-col justify-center items-center gap-10">
-        <dynamic-title title="Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende !"></dynamic-title>
-        <dynamic-text 
-            text='Envie de marquer les esprits ? La location d&apos;un photobooth catapulte votre événement de "sympa" à "spectaculaire" ! 
-            C&apos;est le secret pour des photos hilarantes, des rires ininterrompus et des souvenirs qui collent aux réfrigérateurs bien après la fête.
-            Avec des options infinies de personnalisation, chaque clic reflète votre style unique, rendant votre soirée absolument inoubliable.'>
-        </dynamic-text>
-        <dynamic-text 
-            text=" Un photobooth, c'est bien plus qu'une animation : c'est une invitation à l'amusement pur, garantissant que chaque invité
-            reparte avec un sourire. Prêt à faire de votre fête le nouvel incontournable ? Contactez-nous et offrez à vos convives l'expérience
-            ultime qu'ils méritent. Faites le pas, osez l'exceptionnel avec un photobooth, et regardez votre événement devenir la légende de demain !">
-        </dynamic-text>
+<!-- Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende ! -->
+<section class="section_base mt-16 pt-16 bg-color-dark">
+    <h2 class="title_base leading-7">Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende !</h2>
+    <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
+    <p class="p_white">
+        Envie de marquer les esprits ? La location d'un photobooth catapulte votre événement de "sympa" à "spectaculaire" !
+        C'est le secret pour des photos hilarantes, des rires ininterrompus et des souvenirs qui collent aux réfrigérateurs bien après la fête.
+        Avec des options infinies de personnalisation, chaque clic reflète votre style unique, rendant votre soirée absolument inoubliable.
+    </p>
+    <p class="p_white">
+        Un photobooth, c'est bien plus qu'une animation : c'est une invitation à l'amusement pur, 
+        garantissant que chaque invité reparte avec un sourire.
+        Prêt à faire de votre fête le nouvel incontournable ? 
+        Contactez-nous et offrez à vos convives l'expérience ultime qu'ils méritent. Faites le pas,
+        osez l'exceptionnel avec un photobooth, et regardez votre événement devenir la légende de demain !
+    </p>
 
-        <button-mid text="Estimer mon prix"></button-mid>
-    </section>
-    -->
-</div> 
+    <button class="button_base">Estimer mon prix</button>
+</section>
 
-<!-- Premier fond bleu -->
-<div class="bg-color-dark">
-    <!-- Pourquoi louer un Photobooth NEW TEL -->
-    <section class="section_with_padding_top_and_x">
-        <h2 class="title_base">Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende !</h2>
-        <p class="p_white">
-            Envie de marquer les esprits ? La location d'un photobooth catapulte votre événement de "sympa" à "spectaculaire" !
-            C'est le secret pour des photos hilarantes, des rires ininterrompus et des souvenirs qui collent aux réfrigérateurs bien après la fête.
-            Avec des options infinies de personnalisation, chaque clic reflète votre style unique, rendant votre soirée absolument inoubliable.
-        </p>
-        <p class="p_white">
-            Un photobooth, c'est bien plus qu'une animation : c'est une invitation à l'amusement pur, garantissant que chaque invité reparte avec un sourire.
-            Prêt à faire de votre fête le nouvel incontournable ? Contactez-nous et offrez à vos convives l'expérience ultime qu'ils méritent.
-            Faites le pas, osez l'exceptionnel avec un photobooth, et regardez votre événement devenir la légende de demain !
-        </p>
+<!-- Un Photobooth 100% Personnalisé -->
+<section class="section_base pt-16 bg-color-dark">
+    <h2 class="title_base">Un Photobooth 100% Personnalisé</h2>
 
-        <button class="button_base_shadow">Estimer mon prix</button>
-       <!--
-        <dynamic-text 
-            text="Préparez-vous à être flashés ! Chez So Booth Paris, nous faisons de la location de photobooth
-                une véritable aventure, pas juste un clic sur un bouton. Imaginez un monde où chaque sourire, chaque grimace et
-                chaque pose devient un trésor mémorable.">
-        </dynamic-text>
-        -->
-        <!--
-        <dynamic-text 
-            text="Que vous planifiez le mariage de l'année, une fête d'anniversaire ou une réunion de famille,
-                ou une réunion de famille où même l'oncle le plus réservé se lâche, 
-                notre gamme de photobooth personnalisés est là pour épicer chaque occasion. 
-                Oubliez la location de photomaton classique, plongez dans l'univers So Booth Paris et 
-                découvrez nos tarifs qui ne feront pas pleurer votre portefeuille.">
-        </dynamic-text>
-        -->
-        <!--
-        <dynamic-text 
-            text="Embarquez dans l'expérience unique du photobooth, où personnaliser votre expérience devient une partie de plaisir.
-                Chaque animation photo booth est une promesse de rire, de partage et de souvenirs inoubliables, 
-                faisant de chaque instant un moment d'exception.">
-        </dynamic-text>
-        -->
-    </section>
+    <p class="p_white">
+        Vous rêvez d'un événement qui sort de l'ordinaire, où chaque détail reflète votre personnalité ?  
+        Ne cherchez pas plus, un photobooth 100% personnalisé est exactement ce qu'il vous faut ! 
+    </p>
+    <p class="p_white">
+        Chez nous, la personnalisation n'est pas juste un terme marketing : c'est une promesse. 
+        Des écrans d'accueil qui accueillent vos invités par votre nom,des fonds de décor de divers motif, des accessoires de tout type et un filtre personnalisé 
+        de A à Z selon vos désirs, choisis spécialement pour s'aligner avec le thème de votre soirée. 
+    </p>
 
-    <!-- Un photobooth 100% Personnalisé  NEW TEL-->
-    <section class="section_with_padding_x">
-        <h2 class="title_base">Un Photobooth 100% Personnalisé</h2>
-        <p class="p_white">
-            Vous rêvez d'un événement qui sort de l'ordinaire, où chaque détail reflète votre personnalité ?  
-            Ne cherchez pas plus, un photobooth 100% personnalisé est exactement ce qu'il vous faut ! 
-        </p>
-        <p class="p_white">
-            Chez nous, la personnalisation n'est pas juste un terme marketing : c'est une promesse. 
-            Des écrans d'accueil qui accueillent vos invités par votre nom,des fonds de décor de divers motif, des accessoires de tout type et un filtre personnalisé 
-            de A à Z selon vos désirs, choisis spécialement pour s'aligner avec le thème de votre soirée. 
-        </p>
+    <p class="p_white">
+        Ensemble, nous transformons chaque photobooth en une pièce maîtresse de votre événement. 
+        Pourquoi se contenter d'un souvenir générique quand chaque photo peut être une extension de votre événement ?
+        Que ce soit pour un mariage féérique, une fête d'anniversaire épique, ou une cérémonie, 
+        notre photobooth personnalisé est le moyen idéal pour marquer les esprits.
+    </p>
 
-        <p class="p_white">
-            Ensemble, nous transformons chaque photobooth en une pièce maîtresse de votre événement. 
-            Pourquoi se contenter d'un souvenir générique quand chaque photo peut être une extension de votre événement ?
-            Que ce soit pour un mariage féérique, une fête d'anniversaire épique, ou une cérémonie, 
-            notre photobooth personnalisé est le moyen idéal pour marquer les esprits.
-        </p>
+    
+    <button 
+        class="button_rainbow relative">
+            <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute -top-1/2 -left-1/2"/>
+        Faire un devis gratuitement
+    </button>
+</section>
 
-        
-        <button 
-            class="button_rainbow">
-                <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute -top-1/2 -left-1/2"/>
-            Faire un devis gratuitement
-        </button>
-    </section>
+<!-- IDF -->
+<section class="section_base pt-16 bg-color-dark">
+    <h2 class="title_base text-xl">Location photobooth en Île-de-France et dans les régions voisines</h2>
+    
+    <img src="{{ asset('images/accueil/idf/mobile.png') }}" alt="Baguette magique" class=""/>
 
-    <!-- IDF  NEW TEL-->
-    <section class="section_with_padding_x">
-        <h2 class="title_base">Location photobooth en Île-de-France et dans les régions voisines</h2>
-        <img src="{{ asset('images/accueil/idf/mobile.png') }}" alt="Baguette magique" class=""/>
-        <div class="flex flex-col gap-y-9">
-            <p class="p_white">
-                À la recherche d'une idée brillante pour animer votre prochain événement en Île-de-France ou dans ses régions avoisinantes ? 
-            </p>
-            <p class="p_white">
-                Chez So Booth Paris, nous comprenons l'importance de chaque détail. 
-                C'est pourquoi nous offrons un service de location de photobooth flexible, clé en main et étendu, 
-                couvrant toute l'Île-de-France et au-delà, garantissant que votre événement, grand ou petit, sera mémorable. 
-            </p>
-            <p class="p_white">
-                Nos photobooths, faciles à utiliser et entièrement personnalisables, sont parfaits pour tous types d'occasions : mariages, anniversaires, 
-                cérémonies ou bar mitzvah. 
-            </p>
-            <p class="p_white">
-                Vous nommez l'événement, nous y ajoutons la vie !
-            </p>
-            <p class="p_white">
-                Avec notre support client très réactif, organiser la location de votre photobooth est aussi simple que de dire "cheese".
-            </p>
-        </div>
-    </section>
+    <p class="p_white">
+        Chez So Booth Paris, nous comprenons l'importance de chaque détail. 
+        C'est pourquoi nous offrons un service de location de photobooth flexible, clé en main et étendu, 
+        couvrant toute l'Île-de-France et au-delà, garantissant que votre événement, grand ou petit, sera mémorable. 
+    </p>
+    <p class="p_white">
+        Nos photobooths, faciles à utiliser et entièrement personnalisables, sont parfaits pour tous types d'occasions : mariages, anniversaires, 
+        cérémonies ou bar mitzvah. 
+    </p>
+    <p class="p_white">
+        Vous nommez l'événement, nous y ajoutons la vie !
+    </p>
+    <p class="p_white">
+        Avec notre support client très réactif, organiser la location de votre photobooth est aussi simple que de dire "cheese".
+    </p>
+</section>
 
-    <!-- Savoir Faire NEW TEL -->
-    <section class="section_with_padding_x">
-        <div class="cards_grid justify-center items-center">
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
-                alt="Réactivité"
-                title="Réactivité" 
-                text="Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
-                    l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
-                    événements de dernières minutes.">
-            </card-icone>
+<!-- Savoir Faire -->
+<section class="section_base pt-16 bg-color-dark gap-y-20">
+    <!-- Réactivité -->
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
+        alt="Réactivité"
+        title="Réactivité" 
+        text="Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
+        l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
+        événements de dernières minutes.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/lampe.png') }}"
-                alt="Services Personnalisés"
-                title="Services Personnalisés" 
-                text="Bénéficiez de notre expérience pour avoir 
-                des conseils personnalisés sur l’emplacement
-                idéal du photobooth pour faire les plus belles photos.">
-            </card-icone>
+    <!-- Services Personnalisés -->
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/lampe.png') }}"
+        alt="Services Personnalisés"
+        title="Services Personnalisés" 
+        text="Bénéficiez de notre expérience pour avoir 
+        des conseils personnalisés sur l’emplacement
+        idéal du photobooth pour faire les plus belles photos.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/flex.png') }}"
-                alt="Flexibilité"
-                title="Flexibilité" 
-                text="Vous avez la possibilité de choisir les
-                horaires qui vous conviennent le mieux, 
-                quelque soit le jour de l'événement.">
-            </card-icone>
+    <!-- Flexibilité -->
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/flex.png') }}"
+        alt="Flexibilité"
+        title="Flexibilité" 
+        text="Vous avez la possibilité de choisir les
+        horaires qui vous conviennent le mieux, 
+        quelque soit le jour de l'événement.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/transparence.png') }}"
-                alt="Transparence"
-                title="Transparence" 
-                text="Notre politique est basée sur la transparence totale avec une tarification claire et
-                sans surprises. Louer un photobooth en toute tranquillité avec notre livraison gratuite dans toute
-                l'Île-de-France : votre satisfaction garantie, sans frais supplémentaires.">
-            </card-icone>
+    <!-- Transparence -->
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/transparence.png') }}"
+        alt="Transparence"
+        title="Transparence" 
+        text="Notre politique est basée sur la transparence totale avec une tarification claire et
+        sans surprises. Louer un photobooth en toute tranquillité avec notre livraison gratuite dans toute
+        l'Île-de-France : votre satisfaction garantie, sans frais supplémentaires.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
-                alt="Réactivité"
-                title="Réactivité" 
-                text="Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
-                    l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
-                    événements de dernières minutes.">
-            </card-icone>
+    <!-- Confort clé en main -->
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/confort.png') }}"
+        alt="Confort clé en main"
+        title="Confort clé en main" 
+        text="Vous bénéficiez d’une solution clé en main, 
+        en bénéficiant d'un service complet sans avoir 
+        à se soucier de l’aspect logistique.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
-                alt="Réactivité"
-                title="Réactivité" 
-                text="Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
-                    l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
-                    événements de dernières minutes.">
-            </card-icone>
-        </div>
-    </section>
+    <!-- Gain de temps -->
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/gain.png') }}"
+        alt="Gain de temps"
+        title="Gain de temps" 
+        text="Votre temps est limité et précieux. 
+        Faites confiance en notre service clé en main 
+        en évitant multiples déplacement pour 
+        récupérer/redonner le photomaton.">
+    </card-icone>
+</section>
 
-    <!-- Location Selfie Box : Cheeeese ! NEW TEL -->
-    <section class="section_with_padding_x">
-        <h2 class="title_base">Location Selfie Box : Cheeeese !</h2>
-        <p class="p_white">
-            Saisissez chaque instant magique avec notre borne photo innovante ! 
-            Fiez-vous à l'expertise de So Booth Paris, votre partenaire privilégié pour la location de photo booth,
-            et injectez une triple dose de sourire dans vos événements. 
-        </p>
-        <p class="p_white">
-            Optez pour notre photobooth à la pointe de la technologie, qui permet une impression immédiate en illimités
-            des clichés pour ancrer ces moments joyeux dans le temps. Et n'oubliez pas, avec So Booth Paris, même votre oncle qui ne sourit
-            jamais sur les photos finira par afficher son plus beau sourire... ou au moins, il essaiera !
-        </p>
-    </section>
+<!-- Location Selfie Box : Cheeeese ! -->
+<section class="section_base pt-16 bg-color-dark">
+    <h2 class="title_base">Location Selfie Box : Cheeeese !</h2>
+    <p class="p_white">
+        Saisissez chaque instant magique avec notre borne photo innovante ! 
+        Fiez-vous à l'expertise de So Booth Paris, votre partenaire privilégié pour la location de photo booth,
+        et injectez une triple dose de sourire dans vos événements. 
+    </p>
+    <p class="p_white">
+        Optez pour notre photobooth à la pointe de la technologie, qui permet une impression immédiate en illimités
+        des clichés pour ancrer ces moments joyeux dans le temps. Et n'oubliez pas, avec So Booth Paris, même votre oncle qui ne sourit
+        jamais sur les photos finira par afficher son plus beau sourire... ou au moins, il essaiera !
+    </p>
+</section>
 
-    <!-- La boite à Merveilles : Que Cache notre Photobooth   NEW TEL -->
-    <section class="section_with_padding_bot_and_x">
-        <div class="cards_grid justify-center items-center">
-            <img src="{{ asset('images/mobile/photobooth.png') }}" alt="Borne photobooth" />
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
-                alt="Réactivité"
-                title="Réactivité" 
-                text="Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
-                    l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
-                    événements de dernières minutes.">
-            </card-icone>
+<!-- Photobooth -->
+<section class="section_base py-16 bg-color-dark gap-y-20">
+    <img src="{{ asset('images/mobile/photobooth.png') }}" alt="Borne photobooth" />
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/tactile.png') }}"
+        alt="Écran Tactile"
+        title="Écran Tactile" 
+        text="Une interface ludique et intuitive qui guide vos invités à
+        travers l'expérience photobooth avec la facilité d'un glissement de doigt.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/lampe.png') }}"
-                alt="Services Personnalisés"
-                title="Services Personnalisés" 
-                text="Bénéficiez de notre expérience pour avoir 
-                des conseils personnalisés sur l’emplacement
-                idéal du photobooth pour faire les plus belles photos.">
-            </card-icone>
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/filtre.png') }}"
+        alt="Filtre Personnalisé"
+        title="Filtre Personnalisé" 
+        text="Customiser votre contour photo selon vos 
+        désirs pour que chaque cliché se transforme en véritables œuvres d'art.  ">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/flex.png') }}"
-                alt="Flexibilité"
-                title="Flexibilité" 
-                text="Vous avez la possibilité de choisir les
-                horaires qui vous conviennent le mieux, 
-                quelque soit le jour de l'événement.">
-            </card-icone>
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/galerie.png') }}"
+        alt="Galerie Web"
+        title="Galerie Web" 
+        text="La caverne d'Ali Baba numérique, 
+        où les rires et les sourires de votre 
+        soirée sont conservés pour l'éternité.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/transparence.png') }}"
-                alt="Transparence"
-                title="Transparence" 
-                text="Notre politique est basée sur la transparence totale avec une tarification claire et
-                sans surprises. Louer un photobooth en toute tranquillité avec notre livraison gratuite dans toute
-                l'Île-de-France : votre satisfaction garantie, sans frais supplémentaires.">
-            </card-icone>
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/flash.png') }}"
+        alt="Flash"
+        title="Flash" 
+        text="Souriez, vous êtes Flashé ! Capturez le bonheur plus vite que l'éclair.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
-                alt="Réactivité"
-                title="Réactivité" 
-                text="Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
-                    l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
-                    événements de dernières minutes.">
-            </card-icone>
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/photo.png') }}"
+        alt="Photo Haute Définition"
+        title="Photo Haute Définition" 
+        text="Les tirages photos sont tellement nettes, 
+        que vous pourriez  vous demander si vos invités n'ont pas été
+        secrètement recrutés par des agences de mannequins.">
+    </card-icone>
 
-            <card-icone
-                src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
-                alt="Réactivité"
-                title="Réactivité" 
-                text="Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
-                    l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
-                    événements de dernières minutes.">
-            </card-icone>
-        </div>
-    </section>
-</div>
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/impression.png') }}"
+        alt="Impression Instantanée Illimitée"
+        title="Impression Instantanée Illimitée" 
+        text="Imaginez une fête où les photos ne s'épuisent jamais,
+        comme une fontaine magique de souvenirs qui imprime à l’infini..">
+    </card-icone>
 
-<!-- Deuxième fond blanc avec image de fond filtre en 4 étapes -->
-<div class="px-6 bg-no-repeat bg-contain bg-right min-h-[800px] flex flex-col gap-y-12" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
-    <!-- Filtre 4 étapes -->
-    <div class="flex justify-start pt-8 text-center">
-        <h2 class="title_base max-w-40">
-            Votre filtre 
-            <span class="title_card"> personnalisé </span> en 4 étapes
-        </h2>
-    </div>
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/boomerang.png') }}"
+        alt="Mode Boomerang et GIFe"
+        title="Mode Boomerang et GIF" 
+        text="Pour ceux qui aiment voir leurs amis faire la même grimace, encore et encore.">
+    </card-icone>
+
+    <card-icone
+        src="{{ asset('images/icones/cards/mobile/email.png') }}"
+        alt="Partage par Email e"
+        title="Partage par Email " 
+        text="Vos souvenirs livrés plus vite qu'un éclair dans votre espace email.">
+    </card-icone>
+</section>
+
+<!-- Filtre 4 étapes -->
+<section class="section_base items-start justify-start gap-y-12 bg-no-repeat bg-contain bg-right min-h-[800px]" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
+    <h2 class="title_base max-w-40 pt-4">
+        Votre filtre 
+        <span class="title_card"> personnalisé </span> en 4 étapes
+    </h2>
 
     <div class="flex flex-col max-w-36">
-        <h3 class="font-coolvetica text-base text-custom-blue uppercase leading-3">Étape 1</h3>
+        <h3 class="font-sf-pro_display font-bold text-base text-custom-blue uppercase leading-3">Étape 1</h3>
         <h4 class="font-coolvetica text-sm text-custom-blue leading-6">Définir le format</h4>
         <p class="font-catamaran text-xs text-color-black leading-3">Choisir le format de votre cadre photo parmi ceux proposés.</p>
     </div>
 
     <div class="flex flex-col max-w-36">
-        <h3 class="font-coolvetica text-base text-color-blue-light uppercase leading-3">Étape 2</h3>
+        <h3 class="font-sf-pro_display font-bold text-base text-color-blue-light uppercase leading-3">Étape 2</h3>
         <h4 class="font-coolvetica text-sm text-color-blue-light leading-4">Personnalisation du filtre</h4>
         <p class="font-catamaran text-xs text-color-black leading-3">Personnaliser la couleur et le design de votre contour photo selon vos envies</p>
     </div>
 
     <div class="flex flex-col max-w-36">
-        <h3 class="font-coolvetica text-base text-color-purple uppercase leading-3">Étape 3</h3>
+        <h3 class="font-sf-pro_display font-bold text-base text-color-purple uppercase leading-3">Étape 3</h3>
         <h4 class="font-coolvetica text-sm text-color-purple leading-6">Customisation</h4>
         <p class="font-catamaran text-xs text-color-black leading-3">Envoyer les éléments du texte personnalisé pour la création du filtre.</p>
     </div>
 
     <div class="flex flex-col max-w-36">
-        <h3 class="font-coolvetica text-base text-color-blue-sky uppercase leading-3">Étape 4</h3>
+        <h3 class="font-sf-pro_display font-bold text-base text-color-blue-sky uppercase leading-3">Étape 4</h3>
         <h4 class="font-coolvetica text-sm text-color-blue-sky leading-6">Validation</h4>
         <p class="font-catamaran text-xs text-color-black leading-3">Votre filtre est prêt pour le jour J.</p>
     </div>
+</section>
 
-    
-</div>
-
-<div class="px-6">
-    <div class="flex flex-col items-center justify-center bg-color-dark text-white py-5 px-2 gap-y-6 border-8 border-color-blue-sky rounded-25">
-        <div class="flex flex-col items-center justify-center gap-4">
-            <div class="flex justify-evenly items-center">
-                <h3 class="text-xl text-center font-bold mr-1">Découvrez votre solution personnalisée</h3>
-                <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Étoiles brillantes" class=""/>
-            </div
-        </div>
-        <button class="button_base_shadow">Je fais ma demande</button>
+<!-- Découvrez votre solution personnalisée -->
+<section class="section_base">
+    <div class="flex flex-col items-center justify-center bg-color-dark text-white py-5 px-2 gap-y-6 border-8 border-color-blue-sky rounded-3xl">
+        <h3 class="relative text-xl text-center font-sf-pro-display">
+            Découvrez votre solution personnalisée
+            <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Étoiles brillantes" class="absolute right-0 bottom-0"/>
+        </h3>
+        <button class="button_base">Je fais ma demande</button>
     </div>
-</div>
+</section>
+
+<!-- Cadres photos NEW -->
+<section class="section_base mt-16 gap-y-12">
+    <h2 class="font-sf-pro-display text-center text-title_mobile text-color-blue-sky">
+        Des formats de cadre photo 
+        <span class="title_card"> variés </span>
+    </h2>
+    <img src="{{ asset('images/cadres/mobile/1.png') }}" alt="Bandelette" class="shadow-2xl">
+    <img src="{{ asset('images/cadres/mobile/2.png') }}" alt="Bandelette" class="shadow-2xl">
+    <img src="{{ asset('images/cadres/mobile/3.png') }}" alt="Bandelette" class="shadow-2xl">
+    <img src="{{ asset('images/cadres/mobile/4.png') }}" alt="Bandelette" class="shadow-2xl">
+    <img src="{{ asset('images/cadres/mobile/5.png') }}" alt="Bandelette" class="shadow-2xl">
+
+    <button class="font-coolvetica bg-color-blue-sky px-2.5 py-1 text-white rounded-md text-xl">Estimer mon prix</button>
+</section>
+
+<!-- L'art de personnaliser votre photomaton -->
+<section class="section_base mt-16">
+    <h2 class="title_base">L’art de Personnaliser votre Photomaton</h2>
+    <div class="flex">
+        <img src="{{ asset('images/cadres/mobile/6.png') }}" alt="Baguette magique" class="shadow-2xl rotate-[-12deg] z-10"/>
+        <img src="{{ asset('images/cadres/mobile/7.png') }}" alt="Baguette magique" class="shadow-2xl -translate-y-2 -rotate-[2deg] z-0"/>
+        <img src="{{ asset('images/cadres/mobile/8.png') }}" alt="Baguette magique" class="shadow-2xl -translate-y-4 rotate-[5deg] z-20"/>
+    </div>
+    <p class="p_base">
+        Qui a dit que les cadres étaient réservés aux musées ?
+        Avec nos contours photo personnalisés, chaque photo
+        devient une œuvre d'art... où vous êtes la star ! 
+    </p>
+    <p class="p_base">
+        Chez So Booth Paris, vous avez la possibilité entre choisir un filtre dans une base de donnée
+        comprenant plus de 500 filtres ou bien nous vous laissons le luxe
+        de pouvoir réaliser un filtre 100% sur-mesure en fonction de vos besoins. 
+    </p>
+    <p class="p_base">
+        Votre histoire mérite son propre cadre, et nous sommes là pour le dessiner...
+        avec un peu de paillettes ! 
+        Vos évènements ne méritent-ils pas ce petit plus qui les rend éternels ?
+    </p>
+</section>
+
+<!-- GIF -->
+<section class="section_base mt-16">
+    <h2 class="title_base">Notre gamme de toiles de fond qualitatif</h2>
+    <p class="p_base">
+        Nous avons une vaste sélection de toiles de fond pour convenir à tous les styles d’évènements.
+        Du bois vintage à l’art déco crème en passant par les décors florales, nous avons tout !
+    </p>
+    <p class="p_base">
+        Avec des dimensions généreuses de 2m40 par 2m40, nos backdrops créent 
+        un espace captivant qui invite à l'immersion.
+        Que ce soit pour un mariage, un anniversaire, ou un évènement professionnel,
+        ils offrent un arrière-plan idéal qui sublime chaque photo et chaque instant.
+    </p>
+    <p class="p_base">
+        Chacun de nos toiles de fond sont fabriqués à partir de matériaux qualitatif, 
+        garantissant un rendu visuel époustouflant.
+        La richesse des textures et la précision des détails feront de chaque photo une œuvre d'art.
+    </p>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/gif.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+</section>
+
+<!-- Vidéos -->
+<section class="section_base mt-16">
+    <h2 class="title_base">360 Vidéo Booth : Soyez la Star à 360°</h2>
+    <p class="p_base">
+        Le photobooth 360 réinvente l'éclat de chaque fête. 
+        Imaginez-vous au centre d'une tornade de joie, où chaque éclat de rire et mouvement est capté sous une pluie d'angles.
+        Ici, pas besoin d'être un acrobate pour faire le show : notre caméra tourne autour de vous,
+        faisant de chaque geste une scène digne d'un film d'action, mais avec plus de paillettes et moins d'explosions.
+        Notre setup complet, doté d'une cabine géante, crée un univers où chaque vidéo est un chef-d'œuvre lumineux.
+        Soyez prêts à devenir la star virale, sous un ciel de LEDs, où la qualité rencontre le spectacle pour une expérience inoubliable.
+    </p>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/1.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/2.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/3.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/4.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</section>
+
+<!-- Réservez votre expérience 360° dès maintenant -->
+<section class="section_base mt-16 py-16 bg-color-dark">
+    <h2 class="title_base text-white">Réservez votre expérience 360° dès maintenant</h2>
+    <p class="p_white">
+        Ne ratez pas l'opportunité de rendre votre fête inoubliable avec la dernière des animations tendances du moment.
+        Réservez dès maintenant et préparez-vous à revivre vos moments joyeux encore et encore. 
+    </p>
+    <img src="{{ asset('images/mobile/360.png') }}" alt="Baguette magique" />
+    <div class="flex items-center justify-evenly w-full">
+        <button class="button_base">En savoir +</button>
+        <button class="button_base">Faire un devis</button>
+    </div>
+</section>
+
+<!-- Filtre personnalisé -->
+<section class="section_base mt-16">
+    <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/filtres/mobile/4.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/filtres/mobile/5.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/filtres/mobile/6.png') }}" alt="Baguette magique" />
+</section>
+
+<!-- Miroir Magique pour Mariages et Anniversaires -->
+<section class="section_base mt-16 pt-16 bg-color-dark">
+    <h2 class="title_base text-white">Miroir Magique pour Mariages et Anniversaires </h2>
+    <p class="p_white">
+        Découvrez le Miroir Magique, l'invité surprise qui va pimenter vos mariages et anniversaires !
+        Plus qu'un simple photobooth, c'est le photographe de soirée dont vous ne saviez pas que vous aviez besoin,
+        alliant style élégant et technologie avant-gardiste avec son écran miroir de 43 pouces.
+        Souriez, posez, et laissez le Miroir Magique capturer vos moments les plus fous avec une touche d'humour.  
+    </p>
+
+    <img src="{{ asset('images/mobile/mirroir.png') }}" alt="Baguette magique" />
+
+    <div class="flex items-center justify-evenly w-full">
+        <button class="button_base">En savoir +</button>
+        <button class="button_base">Faire un devis</button>
+    </div>
+</section>
+
+<!-- Options -->
+<section class="section_base py-16 bg-color-dark">
+    <img src="{{ asset('images/cards/options/mobile/1.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/options/mobile/2.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/options/mobile/3.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/options/mobile/4.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/options/mobile/5.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/options/mobile/6.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/options/mobile/7.png') }}" alt="Baguette magique" />
+    <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Baguette magique" />
+</section>
+
+<!-- Evenements -->
+<section class="section_base mt-16">
+    <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
+        <img src="{{ asset('images/evenements/mobile/1.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-white text-xl">Photobooth Mariage</h3>
+        <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+    </div>
+    <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
+        <img src="{{ asset('images/evenements/mobile/2.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-white text-xl">Photobooth Anniversaire</h3>
+        <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+    </div>
+</section>
+
+<!-- Comment louer un photobooth -->
+<section class="section_base mt-16 py-16 bg-color-dark">
+    <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Baguette magique" />
+    <h2 class="title_base text-white uppercase font-arimo font-bold text-3xl">Comment louer un photobooth ?</h2>
+    <div class="relative">
+        <img src="{{ asset('images/cards/etapes/mobile/1.png') }}" alt="Baguette magique" class="relative z-10" />
+        <img src="{{ asset('images/cards/etapes/fond/mobile/1.png') }}" alt="Baguette magique" class="absolute -left-1/4 top-3/4"/>
+    </div>
+
+    <div class="relative">
+        <img src="{{ asset('images/cards/etapes/mobile/2.png') }}" alt="Baguette magique" class="relative z-10" />
+        <img src="{{ asset('images/cards/etapes/fond/mobile/2.png') }}" alt="Baguette magique" class="absolute -right-1/4 top-3/4"/>
+    </div>
+
+    <div class="relative">
+        <img src="{{ asset('images/cards/etapes/mobile/3.png') }}" alt="Baguette magique" class="relative z-10" />
+        <img src="{{ asset('images/cards/etapes/fond/mobile/3.png') }}" alt="Baguette magique" class="absolute -left-1/4 top-3/4"/>
+    </div>
+
+    <div class="relative">
+        <img src="{{ asset('images/cards/etapes/mobile/4.png') }}" alt="Baguette magique" class="relative z-10" />
+        <img src="{{ asset('images/cards/etapes/fond/mobile/4.png') }}" alt="Baguette magique" class="absolute -right-1/4 top-3/4"/>
+    </div>
+
+    <div class="relative">
+        <img src="{{ asset('images/cards/etapes/mobile/5.png') }}" alt="Baguette magique" class="relative z-10" />
+        <img src="{{ asset('images/cards/etapes/fond/mobile/5.png') }}" alt="Baguette magique" class="absolute -left-1/4 top-3/4"/>
+    </div>
+
+    <button class="button_base">Je fais ma demande</button>
+</section>
+
+<!-- Zoom sur le photobooth -->
+<section class="section_base mt-16">
+    <img src="{{ asset('images/icones/loupe/mobile.png') }}" alt="Baguette magique" />
+    <h2 class="title_base text-black font-league-spartan uppercase text-4xl font-bold">Zoom sur le photobooth</h2>
+    <p class="p_base">
+        Un photobooth est une borne selfie interactive conçue pour capturer des moments amusants et mémorables lors d'événements tels que les mariages,
+        anniversaires, fêtes d'entreprise, et bien d'autres occasions.
+        Le photo box permet de prendre des photos, des gifs et des boomerangs lors d’un événement,
+        et de les imprimer et les partager au format numérique.
+    </p>
+
+    <div class="flex flex-col items-center gap-y-4">
+        <img src="{{ asset('images/icones/zoom/mobile/1.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-xl font-canva-sans font-bold">Installation</h3>
+        <p class="p_base">
+            L'installation du photobooth est rapide et gérée entièrement par le technicien. 
+            Selon les conditions, cela peut prendre de 30 minutes à 1 heure. 
+            L'équipe technique s'occupe de tout, depuis le montage jusqu'aux réglages finaux, 
+            garantissant ainsi que l'appareil soit opérationnel bien avant l'arrivée de vos invités.
+        </p>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-4">
+        <img src="{{ asset('images/icones/zoom/mobile/2.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-xl font-canva-sans font-bold">Gestion sur Place</h3>
+        <p class="p_base">
+            Toutes nos formules comprennent un animateur qui reste sur place pour s'assurer du bon fonctionnement de l'appareil,
+            aider les invités à utiliser le photobooth, 
+            et veiller à ce que tout le monde profite de l'expérience au maximum.
+        </p>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-4">
+        <img src="{{ asset('images/icones/zoom/mobile/3.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-xl font-canva-sans font-bold">Espace</h3>
+        <p class="p_base">
+            Un espace d'environ 3 mètres carrés est nécessaire pour l’installation de l'équipement,
+            mais aussi pour assurer une circulation aisée pour vos invités.
+            Pour les configurations plus élaborées ou les accessoires supplémentaires,
+            un peu plus d'espace peut être nécessaire.
+        </p>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-4">
+        <img src="{{ asset('images/icones/zoom/mobile/4.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-xl font-canva-sans font-bold">Expérience sur-mesure</h3>
+        <p class="p_base">
+            On s'engage à offrir une expérience de qualité et personnalisée, 
+            garantissant que chaque moment capturé reflète la joie et l'unicité de votre célébration. 
+            Pour toute demande spéciale, veuillez nous contacter directement.
+        </p>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-4">
+        <img src="{{ asset('images/icones/zoom/mobile/5.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-xl font-canva-sans font-bold">Facilité d’utilisation</h3>
+        <p class="p_base">
+            Conçus pour être accessibles à tous, nos photo box disposent d'interfaces utilisateur intuitives.
+            Les écrans tactiles facilitent la prise de photos, le choix des filtres, et l'impression ou le partage des clichés.
+            Aucune compétence technique n'est nécessaire, permettant ainsi à chaque invité, quel que soit son âge,
+            de profiter pleinement de l'expérience sans aucune aide.
+        </p>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-4">
+        <img src="{{ asset('images/icones/zoom/mobile/6.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-xl font-canva-sans font-bold">Fiabilité</h3>
+        <p class="p_base">
+            La sécurité de vos données et la fiabilité de nos équipements sont primordiales. 
+            Nos photobooth sont régulièrement maintenus et mis à jour pour assurer un fonctionnement
+            sans faille tout au long de votre évènement. 
+        </p>
+    </div>
+
+    <button class="button_base">Je fais ma demande</button>
+</section>
+
+<avis></avis>
+
+<!-- Stats -->
+<section class="section_base p-0">
+    <div class="bg-color-blue-sky py-8">
+        <h2 class="title_base font-league-spartan text-white text-3xl uppercase">Le photobooth en quelques chiffres</h2>
+    </div>
+
+    <div class="flex flex-col items-center justify-center gap-y-4">
+        <img src="{{ asset('images/icones/stats/mobile/1.png') }}" alt="Baguette magique" />
+        <h3 class="title_base font-league-spartan text-xl">Évènements Servis</h3>
+        <p class="p_base font-anton text-6xl text-color-dark text-left">+100</p>
+    </div>
+
+    <div class="flex flex-col items-center justify-center gap-y-4">
+        <img src="{{ asset('images/icones/stats/mobile/2.png') }}" alt="Baguette magique" />
+        <h3 class="title_base font-league-spartan text-xl">Photo Capturé</h3>
+        <p class="p_base font-anton text-6xl text-color-dark">13 500</p>
+    </div>
+
+    <div class="flex flex-col items-center justify-center gap-y-4">
+        <img src="{{ asset('images/icones/stats/mobile/3.png') }}" alt="Baguette magique" />
+        <h3 class="title_base font-league-spartan text-xl">Nombre de sourire</h3>
+        <p class="p_base font-anton text-6xl text-color-dark">40 500</p>
+    </div>
+
+    <div class="flex flex-col items-center justify-center gap-y-14 bg-color-dark px-6 py-16">
+        <div class="flex flex-col items-center justify-center gap-y-4">
+            <h3 class="title_base text-white uppercase">Mariages</h3>
+            <div class="relative w-52 h-52">
+                <svg class="w-full h-full transform -rotate-90">
+                    <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#d3d3d3" fill="none"></circle>
+                    <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#00AC9F" fill="none" class="progress-circle" data-percentage="70" stroke-linecap="round"></circle>
+                </svg>
+                <div class="font-agrandir absolute inset-0 flex items-center justify-center text-6xl font-bold text-white">70%</div>
+            </div>
+            <p class="p_white text-center">
+                70% des mariages incluent désormais une forme d'animation intéractive,
+                le photobooth étant l'option la plus populaire.
+            </p>
+        </div>
+
+        <div class="flex flex-col items-center justify-center gap-y-4">
+            <h3 class="title_base text-white uppercase">Utilisation</h3>
+            <div class="relative w-52 h-52">
+                <svg class="w-full h-full transform -rotate-90">
+                    <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#f1f1f1" fill="none"></circle>
+                    <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#00AC9F" fill="none" class="progress-circle" data-percentage="80" stroke-linecap="round"></circle>
+                </svg>
+                <div class="font-agrandir absolute inset-0 flex items-center justify-center text-6xl font-bold text-white">80%</div>
+            </div>
+            <p class="p_white text-center">
+                80% des invités intéragissent au moins 
+                une fois avec le photobooth pendant l’évènement.
+            </p>
+        </div>
+
+        <div class="flex flex-col items-center justify-center gap-y-4">
+            <h3 class="title_base text-white uppercase">Photobooth personnalisé</h3>
+            <div class="relative w-52 h-52">
+                <svg class="w-full h-full transform -rotate-90">
+                    <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#f1f1f1" fill="none"></circle>
+                    <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#00AC9F" fill="none" class="progress-circle" data-percentage="90" stroke-linecap="round"></circle>
+                </svg>
+                <div class="font-agrandir absolute inset-0 flex items-center justify-center text-6xl font-bold text-white">90%</div>
+            </div>
+            <p class="p_white text-center">
+                90% des mariés qui ont opté pour un photobooth personnalisé estiment
+                que cela a ajouté une touche unique à leur réception.
+            </p>
+        </div>
+
+        <button class="button_base">Je fais ma demande</button>
+    </div>
+
+</section>
+
+<!-- Tableau -->
+<section class="section_base pt-16">
+    <h2 class="title_base uppercase">Quelle est la meilleure borne ?</h2>
+    <p class="p_base">
+        Nous sommes fiers d’avoir à disposition 3 types de bornes photo et vidéo,
+        chacune conçue pour capturer vos moments les plus précieux de manière unique et innovante.
+        Face à cette diversité, choisir l'option idéale pour votre évènement peut s'avérer complexe.
+        C'est pourquoi nous avons préparé un tableau comparatif détaillé, qui vous guidera dans votre 
+        décision en mettant en lumière les caractéristiques spécifiques de chaque borne. 
+    </p>
+
+    <img src="{{ asset('images/mobile/tableau.png') }}" alt="Baguette magique" />
+
+    <button class="button_base">Je fais mon choix</button>
+</section>
+
+<!-- Les Avantages de louer un Photobooth pour votre soirée -->
+<section class="section_base px-6 mt-16 pt-16 bg-color-dark">
+    <div class="flex flex-col items-center justify-center p-6 gap-y-6 border-4 border-white rounded-3xl">
+        <img src="{{ asset('images/icones/confetis/mobile.png') }}" alt="Baguette magique" />
+        
+        <h2 class="title_base">Les Avantages de louer un Photobooth pour votre soirée</h2>
+        
+        <p class="p_white">
+            Pensez à un photobooth comme à un super-héros de la fête, capable de sauver même les événements
+            les plus timides d'un destin d'oubli. Cet invité de choix catapulte votre fête
+            dans une dimension où le rire est roi et chaque photo, un trésor de moments hilarants. 
+        </p>
+
+        <p class="p_white">
+            Avec un photobooth, l'ambiance monte en flèche : adieu les discussions 
+            coin-cuisine et bonjour les séances photo dignes d'un tapis rouge.
+            Le photobooth agit tel un aimant à bonnes ondes, attirant même les plus réservés dans son orbite de fun.
+        </p>
+
+        <button class="button_base">Faire un devis</button>
+    </div>
+</section>
+
+<!-- Bornes -->
+<section class="section_base py-16 bg-color-dark">
+    <h2 class="title_base leading-7">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
+
+    <div class="flex flex-col gap-y-14">
+        <div class="flex flex-col">
+            <div class="relative w-full h-auto">
+                <img src="{{ asset('images/cards/bornes/base/mobile/1.png') }}" alt="Photobooth">
+                <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
+                    En savoir +
+                </button>
+            </div>
+        </div>
+    
+        <div class="flex flex-col">
+            <div class="relative w-full h-auto">
+                <img src="{{ asset('images/cards/bornes/base/mobile/2.png') }}" alt="Photobooth">
+                <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
+                    En savoir +
+                </button>
+            </div>
+        </div>
+    
+        <div class="flex flex-col">
+            <div class="relative w-full h-auto">
+                <img src="{{ asset('images/cards/bornes/base/mobile/3.png') }}" alt="Photobooth">
+                <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
+                    En savoir +
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <button class="button_base">Choisir ma borne</button>
+</section>
+
+<faq></faq>
+
+<section class="section_base">
+    <div class="flex flex-col items-center justify-center bg-color-dark text-white py-5 px-2 gap-y-6 border-8 border-color-blue-sky rounded-3xl">
+        <h3 class="text-xl text-center font-sf-pro-display">
+            Réserver maintenant pour garantir votre date !
+        </h3>
+        <button class="button_base">Faire un devis</button>
+    </div>
+</section>
+
+<section class="section_base mt-16">
+    <img src="{{ asset('images/icones/star/mobile.png') }}" alt="Baguette magique" />
+    <h2 class="title_base">Votre Devis Photobooth Sans Frais Cachés </h2>
+    <p class="p_base">
+        Notre engagement envers la transparence des prix incarne notre dévouement à offrir un service exceptionnel et fiable.
+        En choisissant notre entreprise, vous bénéficiez d'une clarté absolue :
+        le devis fourni détaille chaque aspect de votre service sans frais cachés 
+        ni additions inattendues. Nous valorisons la confiance et la satisfaction 
+        de nos clients, garantissant une expérience sans équivoque où l'intégrité
+         de notre tarification reflète notre promesse de qualité et de professionnalisme. 
+    </p>
+    <button class="button_base">Je passe à l'action</button>
+</section>
+
+<section class="section_base mt-16 py-16 bg-color-dark border border-t-4 border-color-blue-sky ">
+    <h2 class="title_base underline">Contactez-nous pour toute demande particulière</h2>
+    <p class="p_white">
+        Votre événement est unique, et votre expérience de photomaton devrait l'être aussi.
+        Partagez votre vision, votre thème et la personnalité de vos invités.
+        Nous concevrons des filtres sur-mesure  qui font écho à l'ambiance de votre événement.
+        Pensez à des accessoires thématiques pour une fête rugissante des années 20, ou à des hashtags
+        personnalisés pour le lancement d'une marque. Nous veillerons à ce que votre photomaton s'intègre
+        parfaitement à votre événement, dépassant les attentes et suscitant un véritable plaisir. 
+        Vos invités ne partiront pas seulement avec des photos, ils partiront avec des histoires gravées en pixels.
+    </p>
+
+    <div class="flex justify-center items-center gap-x-2">
+        <img class="w-7 h-7" src="{{ asset('images/icones/phone/mobile.png') }}" alt="Baguette magique" />
+        <p class="font-sf-pro-display text-xl text-white">07 84 86 71 81</p>
+    </div>
+
+    <div class="flex justify-center items-center gap-x-2">
+        <img class="w-7 h-7" src="{{ asset('images/icones/mail/mobile.png') }}" alt="Baguette magique" />
+        <p class="font-sf-pro-display text-xl text-white">contact@soboothparis.com</p>
+    </div>
+</section>
+
+<section class="bg-color-black section_base py-16 px-0">
+    <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
+    <button class="button_rainbow max-w-full relative">
+        <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
+        Faire un devis gratuitement
+    </button>
+    
+        
+</section>
 
 <!-- PRECEDENT CODE
     <section class="px-6 flex flex-col justify-center items-center pt-12">
@@ -619,9 +1026,9 @@
     </section>
 -->
 
-<!-- Page 3 -->
+<!-- Page 3 OLD -->
+<!--
 <section class="h-[800px] bg-no-repeat bg-contain bg-center flex flex-col items-center justify-start" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
-    <!-- Filtre 4 étapes -->
     <div class="flex justify-start my-14 px-2 w-full sm:w-11/12">
         <h2 class=" text-2xl sm:text-3xl font-bold text-color-blue-sky">
             Votre filtre 
@@ -679,14 +1086,14 @@
     >
     </card-border>
 </section>
-
+-->
+<!--
 <section class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-y-12 mt-12">
     <h2 class="text-2xl sm:text-3xl font-bold text-color-blue-sky text-center">
       Des formats de cadre photos
       <span class="bg-color-dark rounded p-1"> variés </span>
     </h2>
     
-    <!-- Cadres -->
     <div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 lg:gap-16 justify-items-center items-center mx-4 mb-16">
         <div class="flex flex-col items-center justify-start h-full">
             <h4 class="font-catamaran text-custom-blue font-semibold">Bandelette</h4>
@@ -802,7 +1209,8 @@
         </div>
     </div>
 </section>
-
+-->
+<!--
 <section class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-y-12 mt-12">
     <dynamic-title title="360 Vidéo Booth : Soyez la Star à 360°"></dynamic-title>
     <p class="font-sf-pro text-center text-sm sm:text-base md:text-lg lg:text-xl text-color-black leading-relaxed">
@@ -814,7 +1222,6 @@
         le spectacle pour une expérience inoubliable.
     </p>
 
-    <!-- VIDEOS -->
     <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 w-full">
         <div class="w-full h-[40rem]">
           <video autoplay muted loop class="rounded-30 w-full h-full object-cover">
@@ -838,12 +1245,12 @@
         </div>
       </div>
 </section>
-
+-->
 <!-- Page 4 -->
+<!--
 <section class="w-full h-[500px] bg-no-repeat bg-cover bg-center mt-12" style="background-image: url('{{ asset('images/accueil/banniere_360.png') }}');">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center h-full">
         
-        <!-- Réservez votre expérience 360° dès maintenant -->
         <div class="flex flex-col items-start  sm:w-3/5 gap-y-8">
             <h2 class="text-center font-sf-pro-display text-white text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold">
                 Réservez votre expérience 360° dès maintenant
@@ -868,8 +1275,9 @@
         
     </div>
 </section>
-
+-->
 <!-- Caroussel > xl -->
+<!--
 <section class="container mx-auto px-4 sm:px-6 lg:px-8 flex gap-y-12 mt-12 hidden lg:block">
     <div class="flex">
         <div class="fleche-gauche flex justify-center items-center cursor-pointer">
@@ -907,8 +1315,10 @@
         </div>
     </div>
 </section>
+-->
 
 <!-- Caroussel < xl -->
+<!--
 <section class="container mx-auto px-4 sm:px-6 lg:px-8 flex gap-y-12 mt-12 block lg:hidden">
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         <div class="flex justify-center items-center cursor-pointer">
@@ -936,8 +1346,9 @@
         </div>
     </div>
 </section>
-
+-->
 <!-- Page 5 -->
+<!--
 <section class="bg-color-dark">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col mt-12 pt-12">
         <h2 class="text-center font-sf-pro-display text-white text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold">
@@ -1001,8 +1412,9 @@
         </div>
     </div>
 </section>
-
+-->
 <!-- Evenements -->
+<!--
 <section class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col mt-12">
     
     <div class="flex flex-col lg:flex-row justify-center gap-8 mb-24">
@@ -1029,8 +1441,9 @@
     </div>
 
 </section>
-
+-->
 <!-- Page 6 -->
+<!--
 <div class="bg-color-dark py-12 space-y-12">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col lg:flex-row justify-center items-center gap-12">
@@ -1111,8 +1524,9 @@
         <button-mid text="Je fais ma demande" :big="true" :shadow="true"></button-mid>
     </div>
 </div>
-
+-->
 <!-- Page 7 -->
+<!--
 <div class="container mx-auto px-4 sm:px-6 lg:px-8 mt-12 flex flex-col gap-y-16">
     <div class="flex flex-col lg:flex-row justify-center items-center">
         <img src="{{ asset('images/accueil/zoom_1.png') }}" alt="Icone Loupe" class="scale-250 sm:scale-400 w-32 h-32">
@@ -1231,8 +1645,9 @@
 <div class="container mx-auto px-4 sm:px-6 lg:px-8 mb-12 flex justify-end">
     <button-mid text="Faire un devis" :shadow="true"></button-mid>
 </div>
-
+-->
 <!-- Page 8 -->
+<!--
 <section class="w-full flex flex-col">
     <div class="flex justify-center items-center bg-color-blue-sky p-24">
         <h2 class="uppercase font-league-spartan text-white font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-center">Le photobooth en quelques chiffres</h2>
@@ -1258,7 +1673,6 @@
         </div>
     </div>
 
-    <!-- Stats -->
     <div class="bg-color-dark flex flex-col justify-center items-center gap-y-12 py-12"> 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-5">
 
@@ -1303,8 +1717,9 @@
     </div>
 
 </section>
-
+-->
 <!-- Page 9 -->
+<!--
 <section class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-12 justify-center items-center my-24">
     <h2 class="text-center font-league-spartan uppercase font-bold text-color-blue-sky text-3xl sm:text-4xl md:text-5xl lg:text-6xl">Quelle est la meilleure borne ?</h2>
     
@@ -1321,8 +1736,9 @@
     <button-mid text="Je fais mon choix" :shadow="true" :big="true"></button-mid>
 
 </section>
-
+-->
 <!-- Page 10 -->
+<!--
 <section class="bg-color-dark">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
         <div class="flex flex-col lg:flex-row justify-center rounded-30 border-4 border-white my-12 py-14 px-12 gap-8">
@@ -1353,7 +1769,6 @@
                 
             </div>
         </div>
-        <!-- Bornes --> 
         <div class="flex flex-col justify-center items-center gap-10 mt-20 pb-24">
             <dynamic-title title="Budget Photobooth : Capturez la Magie Sans Casser la Tirelire !"></dynamic-title>
 
@@ -1383,9 +1798,11 @@
         </div>
     </div>
 </section>
-
+-->
+<!--
 <faq></faq>
-
+-->
+<!--
 <section class="flex justify-center flex-col container mx-auto px-4 sm:px-6 lg:px-8">
     <card-border
         title="Réserver maitenant pour garantir votre date !"
@@ -1457,5 +1874,5 @@
                 ></button-rainbow>
     </div>
 </div>
-
+-->
 @endsection

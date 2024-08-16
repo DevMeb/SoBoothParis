@@ -76,6 +76,8 @@ app.mount("#app");
 
 
 document.addEventListener("DOMContentLoaded", function() {
+
+  /* Caroussel */
     const slides = document.querySelectorAll(".slide");
     const dotsContainer = document.querySelector(".dots");
   
@@ -114,6 +116,7 @@ document.addEventListener("DOMContentLoaded", function() {
     document.querySelector(".next")?.addEventListener("click", () => {
       goToSlide(currentSlide + 1);
     });
+  /* Caroussel */
 
 
     //Caroussel Accueil
@@ -153,12 +156,13 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     // Ajouter les écouteurs d'événements pour les flèches
-    document.querySelector('.fleche-gauche').addEventListener('click', nextVignette);
-    document.querySelector('.fleche-droite').addEventListener('click', prevVignette);
+    document.querySelector('.fleche-gauche')?.addEventListener('click', nextVignette);
+    document.querySelector('.fleche-droite')?.addEventListener('click', prevVignette);
 
     //Circles stats
 
     function updateProgressCircles() {
+      console.log('ICI MEC')
       const circles = document.querySelectorAll('.progress-circle');
       circles.forEach(circle => {
           const percentage = circle.getAttribute('data-percentage');
