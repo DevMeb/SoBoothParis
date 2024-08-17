@@ -52,7 +52,6 @@
 
         <div class="relative flex h-24 items-center justify-between">
 
-          <!--
           <div class="absolute inset-y-0 right-0 flex items-center sm:hidden">
             <DisclosureButton class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
               <span class="absolute -inset-0.5" />
@@ -61,12 +60,11 @@
               <XMarkIcon v-else class="block h-6 w-6" aria-hidden="true" />
             </DisclosureButton>
           </div>
-        -->
 
           <div class="flex flex-1 items-center justify-between"> <!-- Remove because logo too big sm:items-stretch -->
             <div class="flex flex-shrink-0 items-center gap-x-8">
               <img class="" src="/public/images/logos/white/mobile/big.png" alt="Icone SoBoothParis" />
-              <button class="font-coolvetica rounded-md text-white bg-color-blue-sky px-2.5 py-1 text-xl shadow-bottom">Faire un devis</button>
+              <button class="sm:hidden font-coolvetica rounded-md text-white bg-color-blue-sky px-2.5 py-1 text-xl shadow-bottom">Faire un devis</button>
             </div>
             
             <div class="hidden sm:ml-6 sm:block">
@@ -109,12 +107,6 @@
               </div>
             </div>
 
-            <DisclosureButton class="inline-flex items-center justify-center rounded-md p-2 text-white focus:bg-color-blue-sky focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
-              <span class="absolute -inset-0.5" />
-              <span class="sr-only">Open main menu</span>
-              <Bars3Icon v-if="!open" class="block h-6 w-6" aria-hidden="true" />
-              <XMarkIcon v-else class="block h-6 w-6" aria-hidden="true" />
-            </DisclosureButton>
           </div>
           
         </div>

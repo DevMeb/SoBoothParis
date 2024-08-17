@@ -148,3 +148,180 @@ main {
     text-xl max-w-[150px] bg-gradient-to-r from-color-start-rainbow to-color-end-rainbow
   }
 }
+
+:root {
+  --slider-duration: 26s;
+  --slider-ease: ease-in-out;
+  --slider-border-color: #00AC9F;
+  --slider-border-width: 8px;
+}
+
+.slider {
+  height: 100%;
+}
+
+.slider-1 {
+  margin: 50px auto;
+  overflow: hidden;
+  border: var(--slider-border-width) solid var(--slider-border-color);
+  width: 100%; /* Le slider prend toute la largeur disponible */
+  max-width: 1200px; /* Limite la largeur maximale sur les grands écrans */
+  height: 60vh; /* Utilisation de l'unité vh pour rendre la hauteur relative à la hauteur de l'écran */
+  border-radius: 10px;
+}
+
+.slider-1 .slider {
+  display: flex;
+  animation: slider-1 var(--slider-duration) infinite var(--slider-ease);
+  animation-play-state: running;
+  will-change: transform;
+}
+
+.slider-1:hover .slider {
+  animation-play-state: paused;
+}
+
+.slider-1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Assure que les images remplissent correctement le conteneur */
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+
+/* Keyframes for slider with 13 slides, evenly distributed */
+@keyframes slider-1 {
+  0% {
+    transform: translateX(0);
+  }
+  7.6923% {
+    transform: translateX(-100%);
+  }
+  15.3846% {
+    transform: translateX(-200%);
+  }
+  23.0769% {
+    transform: translateX(-300%);
+  }
+  30.7692% {
+    transform: translateX(-400%);
+  }
+  38.4615% {
+    transform: translateX(-500%);
+  }
+  46.1538% {
+    transform: translateX(-600%);
+  }
+  53.8461% {
+    transform: translateX(-700%);
+  }
+  61.5384% {
+    transform: translateX(-800%);
+  }
+  69.2307% {
+    transform: translateX(-900%);
+  }
+  76.923% {
+    transform: translateX(-1000%);
+  }
+  84.6153% {
+    transform: translateX(-1100%);
+  }
+  92.3076% {
+    transform: translateX(-1200%);
+  }
+  100% {
+    transform: translateX(-1300%);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .slider-1 {
+    height: 50vh; /* Réduire la hauteur sur les tablettes */
+  }
+}
+
+@media (max-width: 768px) {
+  .slider-1 {
+    height: 40vh; /* Réduire encore la hauteur sur les petits écrans */
+    border-width: 4px; /* Réduire la taille de la bordure sur les petits écrans */
+  }
+}
+
+@media (max-width: 480px) {
+  .slider-1 {
+    height: 35vh; /* Hauteur encore réduite pour les très petits écrans */
+  }
+}
+
+
+/*
+
+.slider-1 {
+  margin: 100px auto;
+  overflow: hidden;
+  border: 1px solid black
+}
+
+.slider-1 .slider {
+  display: flex;
+  animation: slider-1 12s infinite ease-in-out
+}
+
+.slider-1 p {
+  background: red;
+  flex-shrink: 0;
+  padding: 72px 0;
+  width: 100%;
+  text-align: center;
+  color: #f1f1f1;
+  font-size: 45px;
+}
+
+@keyframes slider-1 {
+  0%,
+  5% {
+    transform: translateX(0);
+  }
+  10%,
+  15% {
+    transform: translateX(-100%);
+  }
+  20%,
+  25% {
+    transform: translateX(-200%);
+  }
+  30%,
+  35% {
+    transform: translateX(-300%);
+  }
+  40%,
+  45% {
+    transform: translateX(-400%);
+  }
+  50%,
+  55% {
+    transform: translateX(-400%);
+  }
+  60%,
+  65% {
+    transform: translateX(-500%);
+  }
+  70%,
+  75% {
+    transform: translateX(-600%);
+  }
+  80%,
+  85% {
+    transform: translateX(-700%);
+  }
+  90%,
+  95% {
+    transform: translateX(-800%);
+  }
+  100% {
+    transform: translateX(-900%);
+  }
+}
+*/

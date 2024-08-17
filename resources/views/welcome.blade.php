@@ -13,6 +13,18 @@
         alt="Location Photobooth"
     />
 
+    <picture>
+        <!-- Image pour les écrans supérieurs (tablettes, desktop, etc.) -->
+        <source srcset="{{ asset('images/accueil/bannieres/pc.jpg') }}" media="(min-width: 640px)">
+        
+        <!-- Image pour les écrans mobiles -->
+        <img
+          class="pt-8"
+          src="{{ asset('images/accueil/bannieres/mobile.png') }}"
+          alt="Location Photobooth"
+        />
+    </picture>
+
     <h1 class="title_base">Location de Photobooth</h1>
     <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
     <p class="p_base">
@@ -38,9 +50,12 @@
 <section class="section_base mt-16">
     <h2 class="title_base leading-7">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
 
-    <card-image src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth"></card-image>
-    <card-image src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Miroir Magique"></card-image>
-    <card-image src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth"></card-image>
+    <div class="flex flex-col gap-12 md:flex-row">
+        <card-image src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth"></card-image>
+        <card-image src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Miroir Magique"></card-image>
+        <card-image src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth"></card-image>
+    </div>
+    
 </section>
 
 <!-- Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende ! -->
@@ -581,6 +596,27 @@
 </section>
 
 <avis></avis>
+
+<section class="px-6">
+    <div class="slider-container slider-1">
+        <div class="slider">
+            <img src="{{ asset('images/caroussel/1.jpg') }}" alt="Image 1" class="">
+            <img src="{{ asset('images/caroussel/2.jpg') }}" alt="Image 2" class="">
+            <img src="{{ asset('images/caroussel/3.jpg') }}" alt="Image 3" class="">
+            <img src="{{ asset('images/caroussel/4.jpg') }}" alt="Image 4" class="">
+            <img src="{{ asset('images/caroussel/5.jpg') }}" alt="Image 5" class="">
+            <img src="{{ asset('images/caroussel/6.jpg') }}" alt="Image 6" class="">
+            <img src="{{ asset('images/caroussel/7.jpg') }}" alt="Image 7" class="">
+            <img src="{{ asset('images/caroussel/8.jpg') }}" alt="Image 8" class="">
+            <img src="{{ asset('images/caroussel/9.jpg') }}" alt="Image 9" class="">
+            <img src="{{ asset('images/caroussel/12.jpg') }}" alt="Image 10" class="">
+            <img src="{{ asset('images/caroussel/13.jpg') }}" alt="Image 11" class="">
+            <img src="{{ asset('images/caroussel/14.jpg') }}" alt="Image 12" class="">
+            <img src="{{ asset('images/caroussel/15.png') }}" alt="Image 13" class="">
+            <img src="{{ asset('images/caroussel/1.jpg') }}" alt="Image 1" class="">
+        </div>
+    </div>
+</section>
 
 <!-- Stats -->
 <section class="section_base p-0">
