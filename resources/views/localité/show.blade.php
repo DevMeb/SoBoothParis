@@ -4,8 +4,156 @@
 
 @section('content')
 
+<section class="section_base">
+    <img
+        class="pt-8"
+        src="{{ asset('images/accueil/bannieres/mobile.png') }}"
+        alt="Location Photobooth"
+    />
+    <h1 class="title_base">{{ $localité->title1 }}</h1>
+
+    <div class="flex flex-col gap-y-14">
+        <div class="flex flex-col">
+            <div class="relative w-full h-auto">
+                <img src="{{ asset('images/cards/bornes/base/mobile/1.png') }}" alt="Photobooth">
+                <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
+                    En savoir +
+                </button>
+            </div>
+        </div>
+    
+        <div class="flex flex-col">
+            <div class="relative w-full h-auto">
+                <img src="{{ asset('images/cards/bornes/base/mobile/2.png') }}" alt="Photobooth">
+                <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
+                    En savoir +
+                </button>
+            </div>
+        </div>
+    
+        <div class="flex flex-col">
+            <div class="relative w-full h-auto">
+                <img src="{{ asset('images/cards/bornes/base/mobile/3.png') }}" alt="Photobooth">
+                <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
+                    En savoir +
+                </button>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<section class="section_base mt-16 py-16 bg-color-dark">
+    <button class="button_base">Faire un devis</button>
+
+    <h2 class="title_base">{{ $localité->title2 }}</h2>
+    <p class="p_white">{{ $localité->text1 }}</p>
+    <p class="p_white">{{ $localité->text2 }}</p>
+    <p class="p_white">{{ $localité->text3 }}</p>
+
+    <button class="button_base">Estimer mon prix</button>
+
+    <div class="slider-container slider-1">
+        <div class="slider">
+            <img src="{{ asset('images/caroussel/1.jpg') }}" alt="Image 1" class="">
+            <img src="{{ asset('images/caroussel/2.jpg') }}" alt="Image 2" class="">
+            <img src="{{ asset('images/caroussel/3.jpg') }}" alt="Image 3" class="">
+            <img src="{{ asset('images/caroussel/4.jpg') }}" alt="Image 4" class="">
+            <img src="{{ asset('images/caroussel/5.jpg') }}" alt="Image 5" class="">
+            <img src="{{ asset('images/caroussel/6.jpg') }}" alt="Image 6" class="">
+            <img src="{{ asset('images/caroussel/7.jpg') }}" alt="Image 7" class="">
+            <img src="{{ asset('images/caroussel/8.jpg') }}" alt="Image 8" class="">
+            <img src="{{ asset('images/caroussel/9.jpg') }}" alt="Image 9" class="">
+            <img src="{{ asset('images/caroussel/12.jpg') }}" alt="Image 10" class="">
+            <img src="{{ asset('images/caroussel/13.jpg') }}" alt="Image 11" class="">
+            <img src="{{ asset('images/caroussel/14.jpg') }}" alt="Image 12" class="">
+            <img src="{{ asset('images/caroussel/15.png') }}" alt="Image 13" class="">
+            <img src="{{ asset('images/caroussel/1.jpg') }}" alt="Image 1" class="">
+        </div>
+    </div>
+
+    <div class="flex flex-col items-center justify-center p-6 gap-y-6 border-4 border-white rounded-3xl">
+        <img src="{{ asset('images/icones/confetis/mobile.png') }}" alt="Baguette magique" />
+        
+        <h2 class="title_base">Pourquoi choisir une borne photo pour vos événements ?</h2>
+        
+        <p class="p_white">
+            {{ $localité->text4 }}
+        </p>
+
+        <button class="button_base">Faire un devis</button>
+    </div>
+</section>
+
+<section class="section_base mt-16">
+    <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
+        <img src="{{ asset('images/evenements/mobile/1.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-white text-xl">Photobooth Mariage</h3>
+        <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+    </div>
+    <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
+        <img src="{{ asset('images/evenements/mobile/2.png') }}" alt="Baguette magique" />
+        <h3 class="title_base text-white text-xl">Photobooth Anniversaire</h3>
+        <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+    </div>
+</section>
+
+<section class="section_base mt-16">
+    <h2 class="title_base">{{ $localité->title3 }}</h2>
+    <p class="p_base">
+        So Booth Paris transforme chaque photobooth en œuvre d'art personnalisée ! Oubliez les filtres génériques et plongez dans un monde
+        où chaque photo devient un chef-d'œuvre unique. Chez nous, la personnalisation n’est pas qu’un effet de mode, c’est notre recette
+        secrète pour pimenter l'expérience ! Envie de cadres photo qui racontent une histoire, la vôtre ? Notre graphiste est à votre service,
+        prêt à transformer vos idées les plus folles en réalité. Et pour ceux qui aiment avoir l'embarras du choix, notre catalogue de designs
+        personnalisables est si vaste que même les plus indécis trouveront leur bonheur.
+    </p>
+
+    <div class="flex justify-center flex-wrap gap-4 md:gap-1">
+        <img src="{{ asset('images/rotate/2.png') }}" alt="Image 2" class="h-48 w-auto transform -rotate-2 shadow-custom md:h-72" />
+        <img src="{{ asset('images/rotate/5.jpg') }}" alt="Image 5" class="h-48 w-auto transform rotate-3 shadow-custom md:h-72" />
+        <img src="{{ asset('images/rotate/3.jpg') }}" alt="Image 3" class="h-48 w-auto transform -rotate-3 shadow-custom md:h-72" />
+        <img src="{{ asset('images/rotate/1.png') }}" alt="Image 1" class="h-48 w-auto transform rotate-2 shadow-custom md:h-72" />
+        <img src="{{ asset('images/rotate/4.jpg') }}" alt="Image 4" class="h-48 w-auto transform -rotate-2 shadow-custom md:h-72" />
+    </div>
+
+    <button class="button_base">Faire un devis</button>
+
+</section>
+
+<section class="section_base mt-16">
+    <h2 class="title_base">{{ $localité->title4 }}</h2>
+    <p class="p_base">
+        {{ $localité->text5 }}
+    </p>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/1.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/2.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/3.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <video class="" autoplay loop muted>
+        <source src="{{ asset('vidéos/mobile/4.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <button class="button_base">Estimer mon prix</button>
+
+</section>
+
+<avis></avis>
+
+<!--
 <div class="relative">
-    <!-- Contenu -->
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
         <img class="m-auto mt-12 mb-8 rounded-[30px] max-w-full h-auto" src="{{$localité->imagePath}}" alt="Image bannière">
 
@@ -32,7 +180,8 @@
             </li>
         </ul>
     </div>
-
+-->
+<!--
     <div class="bg-gradient-to-r from-color-start to-color-end pb-24">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
             <div class="relative mb-12 flex flex-col justify-center items-center gap-8">
@@ -120,7 +269,8 @@
             </div>
         </div>
     </div>
-
+-->
+<!--
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-[100]">
 
         <ul role="list" class="h-auto mt-20 grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-24 justify-center items-center">
@@ -172,7 +322,6 @@
             </div>
         </div>
 
-        <!-- VIDEOS -->
         <div class="flex flex-col sm:flex-row justify-around mb-12 gap-4">
             <div class="w-full sm:w-[250px] h-[400px]">
                 <video autoplay muted loop class="rounded-[25px] w-full h-full object-cover">
@@ -204,7 +353,7 @@
 </div>
 
 
-    <avis></avis>
+<avis></avis>
 </div>
-
+-->
 @endsection

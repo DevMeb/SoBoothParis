@@ -7,7 +7,8 @@
   const navigation = [
       { name: 'Tarifs', href: '/tarifs', routeName: 'tarif' },
       { name: 'Localité', href: '/localité', routeName: 'localité' },
-      { name: 'Blog', href: '/blog', routeName: 'blog' }
+      { name: 'Blog', href: '/blog', routeName: 'blog' },
+      { name: 'FAQ', href: '/faq', routeName: 'faq' }
   ]
 
   const navigationAdmin = [
@@ -87,7 +88,7 @@
                   </a>
   
                   <!-- Ajoute une classe supplémentaire spécifique à ce bouton -->
-                  <button type="button" class="specific-margin rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-sm">Faire un devis</button>
+                  <button type="button" class="button_base">Faire un devis</button>
   
                 </template>
                 <template v-else>

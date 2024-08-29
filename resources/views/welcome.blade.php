@@ -13,18 +13,6 @@
         alt="Location Photobooth"
     />
 
-    <picture>
-        <!-- Image pour les écrans supérieurs (tablettes, desktop, etc.) -->
-        <source srcset="{{ asset('images/accueil/bannieres/pc.jpg') }}" media="(min-width: 640px)">
-        
-        <!-- Image pour les écrans mobiles -->
-        <img
-          class="pt-8"
-          src="{{ asset('images/accueil/bannieres/mobile.png') }}"
-          alt="Location Photobooth"
-        />
-    </picture>
-
     <h1 class="title_base">Location de Photobooth</h1>
     <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
     <p class="p_base">
@@ -51,7 +39,21 @@
     <h2 class="title_base leading-7">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
 
     <div class="flex flex-col gap-12 md:flex-row">
-        <card-image src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth"></card-image>
+        <div class="flex flex-col gap-y-6">
+            <div class="relative inline-block">
+                <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 
+                            flex gap-1 items-center justify-center border-4 border-color-blue-sky rounded-lg font-arimo font-bold bg-white px-6">
+                    <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Recommandé" class="w-8" />
+                    Recommandé
+                </div>
+            </div>
+            <div class="div_card_button">
+                <button class="card_button">
+                    Voir la borne >
+                </button>
+            </div>
+        </div>
         <card-image src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Miroir Magique"></card-image>
         <card-image src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth"></card-image>
     </div>
@@ -597,6 +599,7 @@
 
 <avis></avis>
 
+<!-- Slider -->
 <section class="px-6">
     <div class="slider-container slider-1">
         <div class="slider">
