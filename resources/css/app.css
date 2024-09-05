@@ -85,12 +85,20 @@ main {
   
   /* Sections */
   .section_base {
-    @apply flex flex-col items-center justify-center px-sm gap-y-sm_mobile pt-top;
+    @apply flex flex-col items-center justify-center 
+    px-sm gap-y-sm pt-section_mobile
+    md:px-md md:gap-y-base md:pt-section_tablet;
+  }
+
+  .section_base_padding_bottom {
+    @apply section_base pb-section_mobile md:pb-section_tablet;
   }
 
   /* Titles */
   .title_base {
-    @apply font-sf-pro-display text-center text-title_mobile text-color-blue-sky;
+    @apply font-sf-pro-display text-center text-color-blue-sky
+    text-title_mobile
+    md:text-title_tablet;
   }
 
   .title_savoir_faire
@@ -104,7 +112,8 @@ main {
   
   /* Paragraphes */
   .p_base {
-    @apply font-coolvetica text-justify;
+    @apply font-coolvetica text-justify
+    md:text-p_tablet;
   }
 
   .p_white {
@@ -130,7 +139,10 @@ main {
   }
 
   .card_button {
-    @apply bg-gradient-to-r from-color-end to-color-start px-3 py-0.5 text-white rounded-md shadow_bottom;
+    @apply bg-gradient-to-r from-color-end to-color-start  text-white rounded-md shadow_bottom
+    px-3 py-0.5
+    md:py-2 
+    md:text-title_mobile;
   }
 
   /* Buttons */

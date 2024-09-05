@@ -1,6 +1,6 @@
 <template>
-  <div class="flex flex-col items-center gap-y-base_mobile">
-    <div class="flex flex-col items-center gap-y-xs_mobile">
+  <div class="flex flex-col items-center gap-y-base">
+    <div class="flex flex-col items-center gap-y-xs">
         <img :src="src" :alt="alt"/>
         <h3 class="title_savoir_faire">{{ title }}</h3>
     </div>

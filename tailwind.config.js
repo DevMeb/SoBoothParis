@@ -37,19 +37,23 @@ export default {
         'color-purple': '#AA2AAE',
       },
       fontSize: {
-        'title_mobile': '27px',
+        'title_mobile': '26.6666px',
+        'title_tablet': '33.3333px',
+        'p_tablet': '18.667px',
+        'icone_tablet': '22.6672px'
       },
       gap: {
-        'xs_mobile': '10px',
-        'sm_mobile': '30px',
-        'base_mobile': '40px',
-        'lg_mobile': '70px',
+        'xs': '10px',
+        'sm': '30px',
+        'base': '40px',
+        'lg': '70px',
       },
       padding: {
         'sm': '25px',
         'md': '50px',
         'lg': '120px',
-        'top': '70px'
+        'section_mobile': '70px',
+        'section_tablet': '80px',
       },
       margin: {
         'sm': '70px',
