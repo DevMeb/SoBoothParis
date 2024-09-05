@@ -43,8 +43,8 @@
             <div class="relative inline-block">
                 <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
                 <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 
-                            flex gap-1 items-center justify-center border-4 border-color-blue-sky rounded-lg font-arimo font-bold bg-white px-6">
-                    <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Recommandé" class="w-8" />
+                            flex gap-1 items-center justify-center border-4 border-color-blue-sky rounded-lg font-arimo font-bold bg-white py-0 px-7">
+                    <img src="{{ asset('images/icones/recommandation/mobile.png') }}" alt="Recommandé" />
                     Recommandé
                 </div>
             </div>
@@ -474,6 +474,8 @@
     <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Baguette magique" />
 </section>
 
+<img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-16" />
+
 <!-- Evenements -->
 <section class="section_base mt-16">
     <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
@@ -488,8 +490,10 @@
     </div>
 </section>
 
+<img src="{{ asset('images/vagues/bleu/haut/mobile.png') }}" alt="Vague bleu vers le haut" class="mt-16 -mb-16" />
+
 <!-- Comment louer un photobooth -->
-<section class="section_base mt-16 py-16 bg-color-dark">
+<section class="section_base py-16 bg-color-dark">
     <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Baguette magique" />
     <h2 class="title_base text-white uppercase font-arimo font-bold text-3xl">Comment louer un photobooth ?</h2>
     <div class="relative">
@@ -771,6 +775,8 @@
     <button class="button_base">Choisir ma borne</button>
 </section>
 
+<img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-16" />
+
 <faq></faq>
 
 <section class="section_base">
@@ -818,6 +824,8 @@
         <p class="font-sf-pro-display text-xl text-white">contact@soboothparis.com</p>
     </div>
 </section>
+
+<img src="{{ asset('images/vagues/noir/mobile.png') }}" alt="Vague noir vers le haut" class="mt-16 -mb-16" />
 
 <section class="bg-color-black section_base py-16 px-0">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
