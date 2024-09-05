@@ -85,7 +85,7 @@ main {
   
   /* Sections */
   .section_base {
-    @apply flex flex-col items-center justify-center px-6 gap-y-8;
+    @apply flex flex-col items-center justify-center px-sm gap-y-sm_mobile pt-top;
   }
 
   /* Titles */

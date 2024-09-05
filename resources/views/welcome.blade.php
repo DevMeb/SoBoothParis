@@ -7,11 +7,17 @@
 
 <!-- Location de Photobooth-->
 <section class="section_base">
-    <img
-        class="pt-8"
-        src="{{ asset('images/accueil/bannieres/mobile.png') }}"
-        alt="Location Photobooth"
-    />
+    <picture>
+        <!-- Image pour les écrans de 820px et plus -->
+        <source media="(min-width: 820px)" srcset="{{ asset('images/accueil/bannieres/tablet.png') }}">
+        
+        <!-- Image par défaut (pour les mobiles en dessous de 820px) -->
+        <img
+            src="{{ asset('images/accueil/bannieres/mobile.png') }}"
+            alt="Location Photobooth"
+        />
+    </picture>
+    
 
     <h1 class="title_base">Location de Photobooth</h1>
     <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
@@ -35,7 +41,7 @@
 </section>
 
 <!-- Catalogue de Bornes Photo : Des options pour chaque occasion ! -->
-<section class="section_base mt-16">
+<section class="section_base pb-top gap-y-14">
     <h2 class="title_base leading-7">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
 
     <div class="flex flex-col gap-12 md:flex-row">
@@ -61,7 +67,7 @@
 </section>
 
 <!-- Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende ! -->
-<section class="section_base mt-16 pt-16 bg-color-dark">
+<section class="section_base bg-color-dark">
     <h2 class="title_base leading-7">Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende !</h2>
     <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
     <p class="p_white">
@@ -81,7 +87,7 @@
 </section>
 
 <!-- Un Photobooth 100% Personnalisé -->
-<section class="section_base pt-16 bg-color-dark">
+<section class="section_base bg-color-dark">
     <h2 class="title_base">Un Photobooth 100% Personnalisé</h2>
 
     <p class="p_white">
@@ -110,7 +116,7 @@
 </section>
 
 <!-- IDF -->
-<section class="section_base pt-16 bg-color-dark">
+<section class="section_base bg-color-dark">
     <h2 class="title_base text-xl">Location photobooth en Île-de-France et dans les régions voisines</h2>
     
     <img src="{{ asset('images/accueil/idf/mobile.png') }}" alt="Baguette magique" class=""/>
@@ -133,7 +139,7 @@
 </section>
 
 <!-- Savoir Faire -->
-<section class="section_base pt-16 bg-color-dark gap-y-20">
+<section class="section_base bg-color-dark gap-y-lg_mobile">
     <!-- Réactivité -->
     <card-icone
         src="{{ asset('images/icones/cards/mobile/fusee.png') }}"
@@ -197,7 +203,7 @@
 </section>
 
 <!-- Location Selfie Box : Cheeeese ! -->
-<section class="section_base pt-16 bg-color-dark">
+<section class="section_base bg-color-dark">
     <h2 class="title_base">Location Selfie Box : Cheeeese !</h2>
     <p class="p_white">
         Saisissez chaque instant magique avec notre borne photo innovante ! 
@@ -212,7 +218,7 @@
 </section>
 
 <!-- Photobooth -->
-<section class="section_base py-16 bg-color-dark gap-y-20">
+<section class="section_base pb-top bg-color-dark gap-y-lg_mobile">
     <img src="{{ asset('images/mobile/photobooth.png') }}" alt="Borne photobooth" />
     <card-icone
         src="{{ asset('images/icones/cards/mobile/tactile.png') }}"
@@ -279,7 +285,7 @@
 </section>
 
 <!-- Filtre 4 étapes -->
-<section class="section_base items-start justify-start gap-y-12 bg-no-repeat bg-contain bg-right min-h-[800px]" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
+<section class="section_base pt-0 items-start justify-start gap-y-12 bg-no-repeat bg-contain bg-right min-h-[800px]" style="background-image: url('{{ asset('images/accueil/filtre_etapes.png') }}');">
     <h2 class="title_base max-w-40 pt-4">
         Votre filtre 
         <span class="title_card"> personnalisé </span> en 4 étapes
@@ -311,7 +317,7 @@
 </section>
 
 <!-- Découvrez votre solution personnalisée -->
-<section class="section_base">
+<section class="section_base pt-0">
     <div class="flex flex-col items-center justify-center bg-color-dark text-white py-5 px-2 gap-y-6 border-8 border-color-blue-sky rounded-3xl">
         <h3 class="relative text-xl text-center font-sf-pro-display">
             Découvrez votre solution personnalisée
@@ -322,7 +328,7 @@
 </section>
 
 <!-- Cadres photos NEW -->
-<section class="section_base mt-16 gap-y-12">
+<section class="section_base gap-y-sm_mobile">
     <h2 class="font-sf-pro-display text-center text-title_mobile text-color-blue-sky">
         Des formats de cadre photo 
         <span class="title_card"> variés </span>
@@ -337,7 +343,7 @@
 </section>
 
 <!-- L'art de personnaliser votre photomaton -->
-<section class="section_base mt-16">
+<section class="section_base">
     <h2 class="title_base">L’art de Personnaliser votre Photomaton</h2>
     <div class="flex">
         <img src="{{ asset('images/cadres/mobile/6.png') }}" alt="Baguette magique" class="shadow-2xl rotate-[-12deg] z-10"/>
@@ -362,7 +368,7 @@
 </section>
 
 <!-- GIF -->
-<section class="section_base mt-16">
+<section class="section_base">
     <h2 class="title_base">Notre gamme de toiles de fond qualitatif</h2>
     <p class="p_base">
         Nous avons une vaste sélection de toiles de fond pour convenir à tous les styles d’évènements.
@@ -388,7 +394,7 @@
 </section>
 
 <!-- Vidéos -->
-<section class="section_base mt-16">
+<section class="section_base pb-top">
     <h2 class="title_base">360 Vidéo Booth : Soyez la Star à 360°</h2>
     <p class="p_base">
         Le photobooth 360 réinvente l'éclat de chaque fête. 
@@ -421,7 +427,7 @@
 </section>
 
 <!-- Réservez votre expérience 360° dès maintenant -->
-<section class="section_base mt-16 py-16 bg-color-dark">
+<section class="section_base pb-top bg-color-dark">
     <h2 class="title_base text-white">Réservez votre expérience 360° dès maintenant</h2>
     <p class="p_white">
         Ne ratez pas l'opportunité de rendre votre fête inoubliable avec la dernière des animations tendances du moment.
@@ -435,7 +441,7 @@
 </section>
 
 <!-- Filtre personnalisé -->
-<section class="section_base mt-16">
+<section class="section_base pb-top">
     <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Baguette magique" />
     <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Baguette magique" />
     <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Baguette magique" />
@@ -445,7 +451,7 @@
 </section>
 
 <!-- Miroir Magique pour Mariages et Anniversaires -->
-<section class="section_base mt-16 pt-16 bg-color-dark">
+<section class="section_base bg-color-dark">
     <h2 class="title_base text-white">Miroir Magique pour Mariages et Anniversaires </h2>
     <p class="p_white">
         Découvrez le Miroir Magique, l'invité surprise qui va pimenter vos mariages et anniversaires !
@@ -463,7 +469,7 @@
 </section>
 
 <!-- Options -->
-<section class="section_base py-16 bg-color-dark">
+<section class="section_base pb-top bg-color-dark">
     <img src="{{ asset('images/cards/options/mobile/1.png') }}" alt="Baguette magique" />
     <img src="{{ asset('images/cards/options/mobile/2.png') }}" alt="Baguette magique" />
     <img src="{{ asset('images/cards/options/mobile/3.png') }}" alt="Baguette magique" />
@@ -474,10 +480,10 @@
     <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Baguette magique" />
 </section>
 
-<img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-16" />
+<img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-sm" />
 
 <!-- Evenements -->
-<section class="section_base mt-16">
+<section class="section_base">
     <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
         <img src="{{ asset('images/evenements/mobile/1.png') }}" alt="Baguette magique" />
         <h3 class="title_base text-white text-xl">Photobooth Mariage</h3>
@@ -490,10 +496,10 @@
     </div>
 </section>
 
-<img src="{{ asset('images/vagues/bleu/haut/mobile.png') }}" alt="Vague bleu vers le haut" class="mt-16 -mb-16" />
+<img src="{{ asset('images/vagues/bleu/haut/mobile.png') }}" alt="Vague bleu vers le haut" class="mt-16 -mb-sm" />
 
 <!-- Comment louer un photobooth -->
-<section class="section_base py-16 bg-color-dark">
+<section class="section_base pb-top bg-color-dark">
     <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Baguette magique" />
     <h2 class="title_base text-white uppercase font-arimo font-bold text-3xl">Comment louer un photobooth ?</h2>
     <div class="relative">
@@ -525,7 +531,7 @@
 </section>
 
 <!-- Zoom sur le photobooth -->
-<section class="section_base mt-16">
+<section class="section_base">
     <img src="{{ asset('images/icones/loupe/mobile.png') }}" alt="Baguette magique" />
     <h2 class="title_base text-black font-league-spartan uppercase text-4xl font-bold">Zoom sur le photobooth</h2>
     <p class="p_base">
@@ -701,7 +707,7 @@
 </section>
 
 <!-- Tableau -->
-<section class="section_base pt-16">
+<section class="section_base pb-top">
     <h2 class="title_base uppercase">Quelle est la meilleure borne ?</h2>
     <p class="p_base">
         Nous sommes fiers d’avoir à disposition 3 types de bornes photo et vidéo,
@@ -717,7 +723,7 @@
 </section>
 
 <!-- Les Avantages de louer un Photobooth pour votre soirée -->
-<section class="section_base px-6 mt-16 pt-16 bg-color-dark">
+<section class="section_base bg-color-dark">
     <div class="flex flex-col items-center justify-center p-6 gap-y-6 border-4 border-white rounded-3xl">
         <img src="{{ asset('images/icones/confetis/mobile.png') }}" alt="Baguette magique" />
         
@@ -740,7 +746,7 @@
 </section>
 
 <!-- Bornes -->
-<section class="section_base py-16 bg-color-dark">
+<section class="section_base bg-color-dark">
     <h2 class="title_base leading-7">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
 
     <div class="flex flex-col gap-y-14">
@@ -779,6 +785,7 @@
 
 <faq></faq>
 
+<!-- Réserver maintenant pour garantir votre date -->
 <section class="section_base">
     <div class="flex flex-col items-center justify-center bg-color-dark text-white py-5 px-2 gap-y-6 border-8 border-color-blue-sky rounded-3xl">
         <h3 class="text-xl text-center font-sf-pro-display">
@@ -788,9 +795,13 @@
     </div>
 </section>
 
-<section class="section_base mt-16">
-    <img src="{{ asset('images/icones/star/mobile.png') }}" alt="Baguette magique" />
-    <h2 class="title_base">Votre Devis Photobooth Sans Frais Cachés </h2>
+<!-- Votre devis photobooth sans frais cachés -->
+<section class="section_base pb-top">
+    <div class="flex flex-col justify-center items-center gap-y-xs_mobile">
+        <img src="{{ asset('images/icones/star/mobile.png') }}" alt="Baguette magique" />
+        <h2 class="title_base">Votre Devis Photobooth Sans Frais Cachés </h2>
+    </div>
+    
     <p class="p_base">
         Notre engagement envers la transparence des prix incarne notre dévouement à offrir un service exceptionnel et fiable.
         En choisissant notre entreprise, vous bénéficiez d'une clarté absolue :
@@ -802,7 +813,8 @@
     <button class="button_base">Je passe à l'action</button>
 </section>
 
-<section class="section_base mt-16 py-16 bg-color-dark border border-t-4 border-color-blue-sky ">
+<!-- Contactez-nous pour toute demande particulière -->
+<section class="section_base pb-top bg-color-dark border border-t-4 border-color-blue-sky">
     <h2 class="title_base underline">Contactez-nous pour toute demande particulière</h2>
     <p class="p_white">
         Votre événement est unique, et votre expérience de photomaton devrait l'être aussi.
@@ -827,7 +839,8 @@
 
 <img src="{{ asset('images/vagues/noir/mobile.png') }}" alt="Vague noir vers le haut" class="mt-16 -mb-16" />
 
-<section class="bg-color-black section_base py-16 px-0">
+<!-- Repartez avec des souvenirs -->
+<section class="section_base pb-top px-0 bg-color-black ">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
     <button class="button_rainbow max-w-full relative">
         <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>

@@ -49,11 +49,11 @@
 
 <template>
     <Disclosure as="nav" class="bg-gradient-to-r from-color-start to-color-end" v-slot="{ open }">
-      <div class="mx-auto w-full px-2 sm:px-6 lg:px-8">
+      <div class="mx-auto w-full px-2 md:px-6 lg:px-8">
 
         <div class="relative flex h-24 items-center justify-between">
 
-          <div class="absolute inset-y-0 right-0 flex items-center sm:hidden">
+          <div class="absolute inset-y-0 right-0 flex items-center md:hidden">
             <DisclosureButton class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
               <span class="absolute -inset-0.5" />
               <span class="sr-only">Open main menu</span>
@@ -65,10 +65,10 @@
           <div class="flex flex-1 items-center justify-between"> <!-- Remove because logo too big sm:items-stretch -->
             <div class="flex flex-shrink-0 items-center gap-x-8">
               <img class="" src="/public/images/logos/white/mobile/big.png" alt="Icone SoBoothParis" />
-              <button class="sm:hidden font-coolvetica rounded-md text-white bg-color-blue-sky px-2.5 py-1 text-xl shadow-bottom">Faire un devis</button>
+              <button class="md:hidden font-coolvetica rounded-md text-white bg-color-blue-sky px-2.5 py-1 text-xl shadow-bottom">Faire un devis</button>
             </div>
             
-            <div class="hidden sm:ml-6 sm:block">
+            <div class="hidden md:ml-6 md:block">
               <div class="flex space-x-2 items-center">
 
                 <template v-if="!user">
@@ -114,7 +114,7 @@
 
       </div>
   
-      <DisclosurePanel class="sm:hidden">
+      <DisclosurePanel class="md:hidden">
         <div class="space-y-1 px-2 pb-3 pt-2">
           <DropdownMobile name="Locations" :items="itemsLocations" :icons="iconsLocations" />
           <DropdownMobile name="Nos Bornes" :items="itemsBornes" :icons="iconsBornes" />

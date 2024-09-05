@@ -7,6 +7,9 @@ export default {
   ],
   theme: {
     extend: {
+      screens: {
+        'md': '820px',
+      },
       fontFamily: {
         'coolvetica': ['Coolvetica', 'sans-serif'],
         'raleway': ['Raleway', 'sans-serif'],
@@ -33,42 +36,23 @@ export default {
         'color-blue-light': '#0085FC',
         'color-purple': '#AA2AAE',
       },
-      backgroundPosition: {
-        'custom-x': '52.5% center',
-        'small-custom-x': '150px center'
-      },
-      scale: {
-        '225': 'scale(2.25)',
-      },
-      borderRadius: {
-        'button-tel': '0.75rem',
-        '25': '25px',
-        '30': '30px',
-        '50': '50px',
-        '60': '60px',
-        'xl': '1.25rem', 
-        'lg': '0.9375rem',
-        'md': '0.5rem', 
-      },
-      scale: {
-        '500': '5',
-        '400': '4',
-        '300': '3',
-        '275': '2.75',
-        '250': '2.5',
-        '200': '2',
-      },
       fontSize: {
         'title_mobile': '27px',
-        'text-mobile': '16px',
       },
-      spacing: {
+      gap: {
         'xs_mobile': '10px',
-        'xsm_mobile': '20px',
         'sm_mobile': '30px',
         'base_mobile': '40px',
-        'md_mobile': '50px',
         'lg_mobile': '70px',
+      },
+      padding: {
+        'sm': '25px',
+        'md': '50px',
+        'lg': '120px',
+        'top': '70px'
+      },
+      margin: {
+        'sm': '70px',
       }
     },
   },
