@@ -47,9 +47,7 @@
             <div class="relative inline-block">
                 <picture>
                     <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}" alt="Photobooth">
-                    
                     <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
-
                 </picture>
                 <div class="
                     absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 
@@ -57,7 +55,10 @@
                     md:text-icone_tablet
                     "
                 >
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/recommandation/tablet.png') }}">
                     <img src="{{ asset('images/icones/recommandation/mobile.png') }}" alt="Recommandé" />
+                </picture>
                     Recommandé
                 </div>
             </div>
@@ -70,10 +71,9 @@
         <div class="flex flex-col gap-y-6">
             <picture>
                 <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}" alt="Mirroir Magique">
-                
                 <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
-
-            </picture>            <div class="div_card_button">
+            </picture>            
+            <div class="div_card_button">
                 <button class="card_button">
                     Voir la borne >
                 </button>
@@ -83,9 +83,7 @@
         <div class="flex flex-col gap-y-6">
             <picture>
                 <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}" alt="360 Vidéo Booth">
-                
                 <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
-
             </picture>            
             <div class="div_card_button">
                 <button class="card_button">
@@ -702,7 +700,10 @@
     </picture>
 </section>
 
-<img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-sm w-full" />
+<picture>
+    <source media="(min-width: 820px)" srcset="{{ asset('images/vagues/bleu/bas/tablet.png') }}">
+    <img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-sm w-full" />
+</picture>
 
 <!-- Evenements -->
 <section class="section_base">
@@ -727,35 +728,72 @@
     
 </section>
 
-<img src="{{ asset('images/vagues/bleu/haut/mobile.png') }}" alt="Vague bleu vers le haut" class="mt-16 -mb-sm w-full" />
+<picture>
+    <source media="(min-width: 820px)" srcset="{{ asset('images/vagues/bleu/haut/tablet.png') }}">
+    <img src="{{ asset('images/vagues/bleu/haut/mobile.png') }}" alt="Vague bleu vers le haut" class="mt-16 -mb-sm w-full" />
+</picture>
 
 <!-- Comment louer un photobooth -->
-<section class="section_base_padding_bottom bg-color-dark">
-    <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Baguette magique" />
+<section class="relative section_base_padding_bottom bg-color-dark">
+    <picture>
+        <source media="(min-width: 820px)" srcset="{{ asset('images/icones/setting/tablet.png') }}">
+        <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Engrenage icone" />
+    </picture>
+
     <h2 class="title_base text-white uppercase font-arimo font-bold text-3xl">Comment louer un photobooth ?</h2>
-    <div class="relative">
-        <img src="{{ asset('images/cards/etapes/mobile/1.png') }}" alt="Baguette magique" class="relative z-10" />
-        <img src="{{ asset('images/cards/etapes/fond/mobile/1.png') }}" alt="Baguette magique" class="absolute -left-1/4 top-3/4"/>
+    <div class="relative md:w-3/4 flex justify-center items-center">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/1.png') }}">
+            <img src="{{ asset('images/cards/etapes/mobile/1.png') }}" alt="Étape 1" class="relative z-10" />
+        </picture>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/1.png') }}">
+            <img src="{{ asset('images/cards/etapes/fond/mobile/1.png') }}" alt="Étape 1 fond" class="absolute top-0 right-full" />
+        </picture>
     </div>
 
-    <div class="relative">
-        <img src="{{ asset('images/cards/etapes/mobile/2.png') }}" alt="Baguette magique" class="relative z-10" />
-        <img src="{{ asset('images/cards/etapes/fond/mobile/2.png') }}" alt="Baguette magique" class="absolute -right-1/4 top-3/4"/>
+    <div class="relative w-3/4 flex justify-center items-center">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/2.png') }}">
+            <img src="{{ asset('images/cards/etapes/mobile/2.png') }}" alt="Étape 2" class="relative z-10" />
+        </picture>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/2.png') }}">
+            <img src="{{ asset('images/cards/etapes/fond/mobile/2.png') }}" alt="Étape 2 fond" class="absolute bottom-0 left-full" />
+        </picture>
     </div>
 
-    <div class="relative">
-        <img src="{{ asset('images/cards/etapes/mobile/3.png') }}" alt="Baguette magique" class="relative z-10" />
-        <img src="{{ asset('images/cards/etapes/fond/mobile/3.png') }}" alt="Baguette magique" class="absolute -left-1/4 top-3/4"/>
+    <div class="relative w-full flex justify-center items-center">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/3.png') }}">
+            <img src="{{ asset('images/cards/etapes/mobile/3.png') }}" alt="Étape 3" class="relative z-10" />
+        </picture>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/3.png') }}">
+            <img src="{{ asset('images/cards/etapes/fond/mobile/3.png') }}" alt="Étape 3 fond" class="absolute top-0 right-full" />
+        </picture>
     </div>
 
-    <div class="relative">
-        <img src="{{ asset('images/cards/etapes/mobile/4.png') }}" alt="Baguette magique" class="relative z-10" />
-        <img src="{{ asset('images/cards/etapes/fond/mobile/4.png') }}" alt="Baguette magique" class="absolute -right-1/4 top-3/4"/>
+    <div class="relative w-3/4 flex justify-center items-center">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/4.png') }}">
+            <img src="{{ asset('images/cards/etapes/mobile/4.png') }}" alt="Étape 4" class="relative z-10" />
+        </picture>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/4.png') }}">
+            <img src="{{ asset('images/cards/etapes/fond/mobile/4.png') }}" alt="Étape 4 fond" class="absolute bottom-0 left-full" />
+        </picture>
     </div>
 
-    <div class="relative">
-        <img src="{{ asset('images/cards/etapes/mobile/5.png') }}" alt="Baguette magique" class="relative z-10" />
-        <img src="{{ asset('images/cards/etapes/fond/mobile/5.png') }}" alt="Baguette magique" class="absolute -left-1/4 top-3/4"/>
+    <div class="relative w-3/4 flex justify-center items-center">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/5.png') }}">
+            <img src="{{ asset('images/cards/etapes/mobile/5.png') }}" alt="Étape 5" class="relative z-10" />
+        </picture>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/5.png') }}">
+            <img src="{{ asset('images/cards/etapes/fond/mobile/5.png') }}" alt="Étape 5 fond" class="absolute top-0 right-full" />
+        </picture>
     </div>
 
     <button class="button_base">Je fais ma demande</button>
@@ -763,7 +801,10 @@
 
 <!-- Zoom sur le photobooth -->
 <section class="section_base">
-    <img src="{{ asset('images/icones/loupe/mobile.png') }}" alt="Baguette magique" />
+    <picture>
+        <source media="(min-width: 820px)" srcset="{{ asset('images/icones/loupe/mobile.png') }}">
+        <img src="{{ asset('images/icones/loupe/mobile.png') }}" alt="Loupe icone" />
+    </picture>
     <h2 class="title_base text-black font-league-spartan uppercase text-4xl font-bold">Zoom sur le photobooth</h2>
     <p class="p_base">
         Un photobooth est une borne selfie interactive conçue pour capturer des moments amusants et mémorables lors d'événements tels que les mariages,
@@ -772,8 +813,11 @@
         et de les imprimer et les partager au format numérique.
     </p>
 
-    <div class="flex flex-col items-center gap-y-4">
-        <img src="{{ asset('images/icones/zoom/mobile/1.png') }}" alt="Baguette magique" />
+    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/1.png') }}">
+            <img src="{{ asset('images/icones/zoom/mobile/1.png') }}" alt="Installation icone" />
+        </picture>
         <h3 class="title_base text-xl font-canva-sans font-bold">Installation</h3>
         <p class="p_base">
             L'installation du photobooth est rapide et gérée entièrement par le technicien. 
@@ -783,8 +827,11 @@
         </p>
     </div>
 
-    <div class="flex flex-col items-center gap-y-4">
-        <img src="{{ asset('images/icones/zoom/mobile/2.png') }}" alt="Baguette magique" />
+    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/2.png') }}">
+            <img src="{{ asset('images/icones/zoom/mobile/2.png') }}" alt="Gestion icone" />
+        </picture>        
         <h3 class="title_base text-xl font-canva-sans font-bold">Gestion sur Place</h3>
         <p class="p_base">
             Toutes nos formules comprennent un animateur qui reste sur place pour s'assurer du bon fonctionnement de l'appareil,
@@ -793,8 +840,11 @@
         </p>
     </div>
 
-    <div class="flex flex-col items-center gap-y-4">
-        <img src="{{ asset('images/icones/zoom/mobile/3.png') }}" alt="Baguette magique" />
+    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/3.png') }}">
+            <img src="{{ asset('images/icones/zoom/mobile/3.png') }}" alt="Espace icone" />
+        </picture>   
         <h3 class="title_base text-xl font-canva-sans font-bold">Espace</h3>
         <p class="p_base">
             Un espace d'environ 3 mètres carrés est nécessaire pour l’installation de l'équipement,
@@ -804,8 +854,11 @@
         </p>
     </div>
 
-    <div class="flex flex-col items-center gap-y-4">
-        <img src="{{ asset('images/icones/zoom/mobile/4.png') }}" alt="Baguette magique" />
+    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/4.png') }}">
+            <img src="{{ asset('images/icones/zoom/mobile/4.png') }}" alt="Expérience icone" />
+        </picture>
         <h3 class="title_base text-xl font-canva-sans font-bold">Expérience sur-mesure</h3>
         <p class="p_base">
             On s'engage à offrir une expérience de qualité et personnalisée, 
@@ -814,8 +867,11 @@
         </p>
     </div>
 
-    <div class="flex flex-col items-center gap-y-4">
-        <img src="{{ asset('images/icones/zoom/mobile/5.png') }}" alt="Baguette magique" />
+    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/5.png') }}">
+            <img src="{{ asset('images/icones/zoom/mobile/5.png') }}" alt="Facilité icone" />
+        </picture>
         <h3 class="title_base text-xl font-canva-sans font-bold">Facilité d’utilisation</h3>
         <p class="p_base">
             Conçus pour être accessibles à tous, nos photo box disposent d'interfaces utilisateur intuitives.
@@ -825,8 +881,11 @@
         </p>
     </div>
 
-    <div class="flex flex-col items-center gap-y-4">
-        <img src="{{ asset('images/icones/zoom/mobile/6.png') }}" alt="Baguette magique" />
+    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/6.png') }}">
+            <img src="{{ asset('images/icones/zoom/mobile/6.png') }}" alt="Fiabilité icone" />
+        </picture>
         <h3 class="title_base text-xl font-canva-sans font-bold">Fiabilité</h3>
         <p class="p_base">
             La sécurité de vos données et la fiabilité de nos équipements sont primordiales. 
@@ -864,31 +923,40 @@
 
 <!-- Stats -->
 <section class="section_base p-0">
-    <div class="bg-color-blue-sky py-8">
-        <h2 class="title_base font-league-spartan text-white text-3xl uppercase">Le photobooth en quelques chiffres</h2>
+    <div class="bg-color-blue-sky py-8 w-full">
+        <h2 class="title_base font-league-spartan text-white text-3xl md:text-title_tablet uppercase">Le photobooth en quelques chiffres</h2>
     </div>
 
     <div class="flex flex-col items-center justify-center gap-y-4">
-        <img src="{{ asset('images/icones/stats/mobile/1.png') }}" alt="Baguette magique" />
-        <h3 class="title_base font-league-spartan text-xl">Évènements Servis</h3>
-        <p class="p_base font-anton text-6xl text-color-dark text-left">+100</p>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/stats/tablet/1.png') }}">
+            <img src="{{ asset('images/icones/stats/mobile/1.png') }}" alt="Calendrier icone" />
+        </picture>
+        <h3 class="title_base font-league-spartan text-xl md:text-mid_tablet">Évènements Servis</h3>
+        <p class="p_base font-anton text-6xl text-color-dark text-left md:text-big_tablet">+100</p>
     </div>
 
     <div class="flex flex-col items-center justify-center gap-y-4">
-        <img src="{{ asset('images/icones/stats/mobile/2.png') }}" alt="Baguette magique" />
-        <h3 class="title_base font-league-spartan text-xl">Photo Capturé</h3>
-        <p class="p_base font-anton text-6xl text-color-dark">13 500</p>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/stats/tablet/2.png') }}">
+            <img src="{{ asset('images/icones/stats/mobile/2.png') }}" alt="Photo icone" />
+        </picture>        
+        <h3 class="title_base font-league-spartan text-xl md:text-mid_tablet">Photo Capturé</h3>
+        <p class="p_base font-anton text-6xl text-color-dark md:text-big_tablet">13 500</p>
     </div>
 
     <div class="flex flex-col items-center justify-center gap-y-4">
-        <img src="{{ asset('images/icones/stats/mobile/3.png') }}" alt="Baguette magique" />
-        <h3 class="title_base font-league-spartan text-xl">Nombre de sourire</h3>
-        <p class="p_base font-anton text-6xl text-color-dark">40 500</p>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/stats/tablet/3.png') }}">
+            <img src="{{ asset('images/icones/stats/mobile/3.png') }}" alt="Nombre icone" />
+        </picture>            
+        <h3 class="title_base font-league-spartan text-xl md:text-mid_tablet">Nombre de sourire</h3>
+        <p class="p_base font-anton text-6xl text-color-dark md:text-big_tablet">40 500</p>
     </div>
 
     <div class="flex flex-col items-center justify-center gap-y-14 bg-color-dark px-6 py-16">
         <div class="flex flex-col items-center justify-center gap-y-4">
-            <h3 class="title_base text-white uppercase">Mariages</h3>
+            <h3 class="title_base text-white uppercase md:text-mid_tablet">Mariages</h3>
             <div class="relative w-52 h-52">
                 <svg class="w-full h-full transform -rotate-90">
                     <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#d3d3d3" fill="none"></circle>
@@ -896,14 +964,14 @@
                 </svg>
                 <div class="font-agrandir absolute inset-0 flex items-center justify-center text-6xl font-bold text-white">70%</div>
             </div>
-            <p class="p_white text-center">
+            <p class="p_white text-center md:w-2/3">
                 70% des mariages incluent désormais une forme d'animation intéractive,
                 le photobooth étant l'option la plus populaire.
             </p>
         </div>
 
         <div class="flex flex-col items-center justify-center gap-y-4">
-            <h3 class="title_base text-white uppercase">Utilisation</h3>
+            <h3 class="title_base text-white uppercase  md:text-mid_tablet">Utilisation</h3>
             <div class="relative w-52 h-52">
                 <svg class="w-full h-full transform -rotate-90">
                     <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#f1f1f1" fill="none"></circle>
@@ -911,14 +979,14 @@
                 </svg>
                 <div class="font-agrandir absolute inset-0 flex items-center justify-center text-6xl font-bold text-white">80%</div>
             </div>
-            <p class="p_white text-center">
+            <p class="p_white text-center md:w-2/3">
                 80% des invités intéragissent au moins 
                 une fois avec le photobooth pendant l’évènement.
             </p>
         </div>
 
         <div class="flex flex-col items-center justify-center gap-y-4">
-            <h3 class="title_base text-white uppercase">Photobooth personnalisé</h3>
+            <h3 class="title_base text-white uppercase  md:text-mid_tablet">Photobooth personnalisé</h3>
             <div class="relative w-52 h-52">
                 <svg class="w-full h-full transform -rotate-90">
                     <circle cx="50%" cy="50%" r="45%" stroke-width="10%" stroke="#f1f1f1" fill="none"></circle>
@@ -926,7 +994,7 @@
                 </svg>
                 <div class="font-agrandir absolute inset-0 flex items-center justify-center text-6xl font-bold text-white">90%</div>
             </div>
-            <p class="p_white text-center">
+            <p class="p_white text-center md:w-2/3">
                 90% des mariés qui ont opté pour un photobooth personnalisé estiment
                 que cela a ajouté une touche unique à leur réception.
             </p>
@@ -948,7 +1016,10 @@
         décision en mettant en lumière les caractéristiques spécifiques de chaque borne. 
     </p>
 
-    <img src="{{ asset('images/mobile/tableau.png') }}" alt="Baguette magique" />
+    <picture>
+        <source media="(min-width: 820px)" srcset="{{ asset('images/tablet/tableau.png') }}">
+        <img src="{{ asset('images/mobile/tableau.png') }}" alt="Tableau" />
+    </picture>
 
     <button class="button_base">Je fais mon choix</button>
 </section>
@@ -956,7 +1027,11 @@
 <!-- Les Avantages de louer un Photobooth pour votre soirée -->
 <section class="section_base bg-color-dark">
     <div class="flex flex-col items-center justify-center p-6 gap-y-6 border-4 border-white rounded-3xl">
-        <img src="{{ asset('images/icones/confetis/mobile.png') }}" alt="Baguette magique" />
+
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/confetis/tablet.png') }}">
+            <img src="{{ asset('images/icones/confetis/mobile.png') }}" alt="Confettis icone" />
+        </picture>
         
         <h2 class="title_base">Les Avantages de louer un Photobooth pour votre soirée</h2>
         
@@ -977,13 +1052,16 @@
 </section>
 
 <!-- Bornes -->
-<section class="section_base bg-color-dark">
+<section class="section_base_padding_bottom bg-color-dark">
     <h2 class="title_base leading-7">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
 
     <div class="flex flex-col gap-y-14">
         <div class="flex flex-col">
             <div class="relative w-full h-auto">
-                <img src="{{ asset('images/cards/bornes/base/mobile/1.png') }}" alt="Photobooth">
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/base/tablet/1.png') }}">
+                    <img src="{{ asset('images/cards/bornes/base/mobile/1.png') }}" alt="Photobooth">
+                </picture>
                 <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
                     En savoir +
                 </button>
@@ -992,7 +1070,10 @@
     
         <div class="flex flex-col">
             <div class="relative w-full h-auto">
-                <img src="{{ asset('images/cards/bornes/base/mobile/2.png') }}" alt="Photobooth">
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/base/tablet/2.png') }}">
+                    <img src="{{ asset('images/cards/bornes/base/mobile/2.png') }}" alt="Mirroir magique">
+                </picture>
                 <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
                     En savoir +
                 </button>
@@ -1001,7 +1082,10 @@
     
         <div class="flex flex-col">
             <div class="relative w-full h-auto">
-                <img src="{{ asset('images/cards/bornes/base/mobile/3.png') }}" alt="Photobooth">
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/base/tablet/3.png') }}">
+                    <img src="{{ asset('images/cards/bornes/base/mobile/3.png') }}" alt="360 vidéo booth">
+                </picture>
                 <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
                     En savoir +
                 </button>
@@ -1012,13 +1096,16 @@
     <button class="button_base">Choisir ma borne</button>
 </section>
 
-<img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-16" />
+<picture>
+    <source media="(min-width: 820px)" srcset="{{ asset('images/vagues/bleu/bas/tablet.png') }}">
+    <img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-sm w-full" />
+</picture>
 
 <faq></faq>
 
 <!-- Réserver maintenant pour garantir votre date -->
 <section class="section_base">
-    <div class="flex flex-col items-center justify-center bg-color-dark text-white py-5 px-2 gap-y-6 border-8 border-color-blue-sky rounded-3xl">
+    <div class="flex flex-col items-center justify-center bg-color-dark text-white py-6 px-8 md:px-16 gap-y-6 border-8 border-color-blue-sky rounded-3xl">
         <h3 class="text-xl text-center font-sf-pro-display">
             Réserver maintenant pour garantir votre date !
         </h3>
@@ -1029,7 +1116,10 @@
 <!-- Votre devis photobooth sans frais cachés -->
 <section class="section_base_padding_bottom">
     <div class="flex flex-col justify-center items-center gap-y-xs_mobile">
-        <img src="{{ asset('images/icones/star/mobile.png') }}" alt="Baguette magique" />
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/star/tablet.png') }}">
+            <img src="{{ asset('images/icones/star/mobile.png') }}" alt="Icone validation" />
+        </picture>
         <h2 class="title_base">Votre Devis Photobooth Sans Frais Cachés </h2>
     </div>
     
@@ -1058,23 +1148,35 @@
     </p>
 
     <div class="flex justify-center items-center gap-x-2">
-        <img class="w-7 h-7" src="{{ asset('images/icones/phone/mobile.png') }}" alt="Baguette magique" />
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/phone/tablet.png') }}">
+            <img class="w-7 h-7" src="{{ asset('images/icones/phone/mobile.png') }}" alt="Icone mobile" />
+        </picture>
         <p class="font-sf-pro-display text-xl text-white">07 84 86 71 81</p>
     </div>
 
     <div class="flex justify-center items-center gap-x-2">
-        <img class="w-7 h-7" src="{{ asset('images/icones/mail/mobile.png') }}" alt="Baguette magique" />
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/mail/tablet.png') }}">
+            <img class="w-7 h-7" src="{{ asset('images/icones/mail/mobile.png') }}" alt="Icone mail" />
+        </picture>
         <p class="font-sf-pro-display text-xl text-white">contact@soboothparis.com</p>
     </div>
 </section>
 
-<img src="{{ asset('images/vagues/noir/mobile.png') }}" alt="Vague noir vers le haut" class="mt-16 -mb-16" />
+<picture>
+    <source media="(min-width: 820px)" srcset="{{ asset('images/vagues/noir/tablet.png') }}">
+    <img src="{{ asset('images/vagues/noir/mobile.png') }}" alt="Vague noir vers le haut" class="mt-16 -mb-16" />
+</picture>
 
 <!-- Repartez avec des souvenirs -->
 <section class="section_base_padding_bottom px-0 bg-color-black ">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
     <button class="button_rainbow max-w-full relative">
-        <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
+        <picture>
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/magiciens/tablet.png') }}">
+            <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Icone magicien" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
+        </picture>
         Faire un devis gratuitement
     </button>
     

@@ -39,6 +39,8 @@ export default {
       fontSize: {
         'title_mobile': '26.6666px',
         'title_tablet': '33.3333px',
+        'big_tablet': '66.667px',
+        'mid_tablet': '22.667px',
         'p_tablet': '18.667px',
         'icone_tablet': '22.6672px'
       },
