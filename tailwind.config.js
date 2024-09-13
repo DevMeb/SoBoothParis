@@ -9,6 +9,7 @@ export default {
     extend: {
       screens: {
         'md': '820px',
+        'lg': '1440px'
       },
       fontFamily: {
         'coolvetica': ['Coolvetica', 'sans-serif'],
@@ -39,16 +40,22 @@ export default {
       fontSize: {
         'title_mobile': '26.6666px',
         'title_tablet': '33.3333px',
+        'title_pc': '40px',
         'big_tablet': '66.667px',
         'mid_tablet': '22.667px',
         'p_tablet': '18.667px',
+        'p_pc': '21.333px',
         'icone_tablet': '22.6672px'
       },
       gap: {
         'xs': '10px',
+        'pc_xs': '15px',
         'sm': '30px',
         'base': '40px',
+        'pc': '45px',
+        'pc_lg': '55px',
         'lg': '70px',
+        'xl': '100px',
       },
       padding: {
         'sm': '25px',
@@ -56,6 +63,7 @@ export default {
         'lg': '120px',
         'section_mobile': '70px',
         'section_tablet': '80px',
+        'section_pc': '100px'
       },
       margin: {
         'sm': '70px',

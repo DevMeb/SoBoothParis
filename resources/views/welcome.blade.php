@@ -8,12 +8,10 @@
 <!-- Location de Photobooth-->
 <section class="section_base">
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/accueil/bannieres/pc.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/accueil/bannieres/tablet.png') }}">
         
-        <img
-            src="{{ asset('images/accueil/bannieres/mobile.png') }}"
-            alt="Location Photobooth"
-        />
+        <img src="{{ asset('images/accueil/bannieres/mobile.png') }}" alt="Location Photobooth bannière"/>
     </picture>
     
 
@@ -42,23 +40,28 @@
 <section class="section_base_padding_bottom gap-y-14">
     <h2 class="title_base leading-7 md:leading-0">Catalogue de Bornes Photo : Des options pour chaque occasion !</h2>
 
-    <div class="flex flex-col gap-12">
+    <div class="flex flex-col gap-12 lg:flex-row">
         <div class="flex flex-col gap-y-6">
-            <div class="relative inline-block">
+            <div class="relative">
                 <picture>
-                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}" alt="Photobooth">
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/1.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}">
                     <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
                 </picture>
                 <div class="
-                    absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 
-                    flex gap-1 items-center justify-center border-4 border-color-blue-sky rounded-lg font-arimo font-bold bg-white py-0 px-7
+                    absolute top-0 left-1/2 right-0 -translate-x-1/2 -translate-y-1/2
+                    flex items-center justify-center
+                    border-4 md:border-8
+                    border-color-blue-sky rounded-xl font-arimo font-bold bg-white
                     md:text-icone_tablet
-                    "
-                >
-                <picture>
-                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/recommandation/tablet.png') }}">
-                    <img src="{{ asset('images/icones/recommandation/mobile.png') }}" alt="Recommandé" />
-                </picture>
+                    w-3/4
+                    pr-2 md:px-0
+                ">
+                    <picture>
+                        <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/recommandation/pc.png') }}">
+                        <source media="(min-width: 820px)" srcset="{{ asset('images/icones/recommandation/tablet.png') }}">
+                        <img src="{{ asset('images/icones/recommandation/mobile.png') }}" alt="Recommandé" />
+                    </picture>
                     Recommandé
                 </div>
             </div>
@@ -68,9 +71,11 @@
                 </button>
             </div>
         </div>
+        
         <div class="flex flex-col gap-y-6">
             <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}" alt="Mirroir Magique">
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/2.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}">
                 <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
             </picture>            
             <div class="div_card_button">
@@ -82,7 +87,8 @@
 
         <div class="flex flex-col gap-y-6">
             <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}" alt="360 Vidéo Booth">
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/3.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}">
                 <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
             </picture>            
             <div class="div_card_button">
@@ -97,7 +103,7 @@
 
 <!-- Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende ! -->
 <section class="section_base bg-color-dark">
-    <h2 class="title_base leading-7">Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende !</h2>
+    <h2 class="title_base">Pourquoi Louer un Photobooth ? Transformez Votre Soirée en Légende !</h2>
     <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
     <p class="p_white">
         Envie de marquer les esprits ? La location d'un photobooth catapulte votre événement de "sympa" à "spectaculaire" !
@@ -137,10 +143,10 @@
     </p>
 
     
-    <button 
-        class="button_rainbow relative">
+    <button class="button_rainbow relative">
         <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/magiciens/tablet.png') }}" alt="Baguette magique" class="absolute -top-1/2 -left-1/2 -translate-x-1/2">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/magiciens/pc.png') }}">
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/magiciens/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute -top-1/2 -left-1/2"/>
         </picture>
         Faire un devis gratuitement
@@ -151,132 +157,145 @@
 <section class="section_base bg-color-dark">
     <h2 class="title_base text-xl md:text-title_tablet">Location photobooth en Île-de-France et dans les régions voisines</h2>
     
-    <picture>
-        <source media="(min-width: 820px)" srcset="{{ asset('images/accueil/idf/tablet.png') }}" alt="Idf">
-        <img src="{{ asset('images/accueil/idf/mobile.png') }}" alt="Idf"/>
-    </picture>
-
-    <p class="p_white">
-        Chez So Booth Paris, nous comprenons l'importance de chaque détail. 
-        C'est pourquoi nous offrons un service de location de photobooth flexible, clé en main et étendu, 
-        couvrant toute l'Île-de-France et au-delà, garantissant que votre événement, grand ou petit, sera mémorable. 
-    </p>
-    <p class="p_white">
-        Nos photobooths, faciles à utiliser et entièrement personnalisables, sont parfaits pour tous types d'occasions : mariages, anniversaires, 
-        cérémonies ou bar mitzvah. 
-    </p>
-    <p class="p_white mr-auto">
-        Vous nommez l'événement, nous y ajoutons la vie !
-    </p>
-    <p class="p_white">
-        Avec notre support client très réactif, organiser la location de votre photobooth est aussi simple que de dire "cheese".
-    </p>
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-8">
+        <picture class="flex justify-center items-center lg:w-1/2">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/accueil/idf/pc.png') }}">
+            <source media="(min-width: 820px)" srcset="{{ asset('images/accueil/idf/tablet.png') }}">
+            <img src="{{ asset('images/accueil/idf/mobile.png') }}" alt="Idf image"/>
+        </picture>
+        
+        <div class="flex flex-col gap-y-7 justify-center items-start lg:w-2/3">
+            <p class="p_white">
+                À la recherche d'une idée brillante pour animer votre prochain
+                événement en Île-de-France ou dans ses régions avoisinantes ? 
+            </p>
+            <p class="p_white">
+                Chez So Booth Paris, nous comprenons l'importance de chaque détail. 
+                C'est pourquoi nous offrons un service de location de photobooth flexible, clé en main et étendu, 
+                couvrant toute l'Île-de-France et au-delà, garantissant que votre événement, grand ou petit, sera mémorable. 
+            </p>
+            <p class="p_white">
+                Nos photobooths, faciles à utiliser et entièrement personnalisables, sont parfaits pour tous types d'occasions : mariages, anniversaires, 
+                cérémonies ou bar mitzvah. 
+            </p>
+            <p class="p_white">
+                Vous nommez l'événement, nous y ajoutons la vie !
+            </p>
+            <p class="p_white">
+                Avec notre support client très réactif, organiser la location de votre photobooth est aussi simple que de dire "cheese".
+            </p>
+        </div>      
+    </div>
+    
 </section>
 
 <!-- Savoir Faire -->
 <section class="section_base bg-color-dark gap-y-lg_mobile">
-    <!-- Réactivité -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/fusee.png') }}" alt="Réactivité">
-                <img src="{{ asset('images/icones/cards/mobile/fusee.png') }}" alt="Réactivité" />
-            </picture>
-            <h3 class="title_savoir_faire">Réactivité</h3>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-sm md:gap-base lg:gap-xl">
+        <!-- Réactivité -->
+        <div class="flex flex-col items-center gap-y-base lg:gap-y-pc_lg">
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/fusee.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/fusee.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/fusee.png') }}" alt="Réactivité" />
+                </picture>
+                <h3 class="title_savoir_faire">Réactivité</h3>
+            </div>
+            
+            <p class="p_savoir_faire">
+                Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
+                l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
+                événements de dernières minutes.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            Nous garantissons une réponse rapide aux diverses demandes des clients, dans toute
-            l'Île-de-France, en moins de 24H. Contactez-nous par téléphone pour les
-            événements de dernières minutes.
-        </p>
-    </div>
 
-
-    <!-- Services Personnalisés -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/lampe.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/lampe.png') }}" alt="Services Personnalisés" />
-            </picture>
-            <h3 class="title_savoir_faire">Services Personnalisés</h3>
+        <!-- Services Personnalisés -->
+        <div class="flex flex-col items-center gap-y-base lg:gap-y-pc_lg">
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/lampe.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/lampe.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/lampe.png') }}" alt="Services Personnalisés" />
+                </picture>
+                <h3 class="title_savoir_faire">Services Personnalisés</h3>
+            </div>
+            
+            <p class="p_savoir_faire">
+                Bénéficiez de notre expérience pour avoir 
+                des conseils personnalisés sur l’emplacement
+                idéal du photobooth pour faire les plus belles photos.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            Bénéficiez de notre expérience pour avoir 
-            des conseils personnalisés sur l’emplacement
-            idéal du photobooth pour faire les plus belles photos.
-        </p>
-    </div>
 
-    <!-- Flexibilité -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/flex.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/flex.png') }}" alt="Flexibilité" />
-            </picture>
-            <h3 class="title_savoir_faire">Flexibilité</h3>
+        <!-- Flexibilité -->
+        <div class="flex flex-col items-center gap-y-base lg:gap-y-pc_lg">
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/flex.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/flex.png') }}" alt="Flexibilité" />
+                </picture>
+                <h3 class="title_savoir_faire">Flexibilité</h3>
+            </div>
+            
+            <p class="p_savoir_faire">
+                Vous avez la possibilité de choisir les
+                horaires qui vous conviennent le mieux, 
+                quelque soit le jour de l'événement.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            Vous avez la possibilité de choisir les
-            horaires qui vous conviennent le mieux, 
-            quelque soit le jour de l'événement.
-        </p>
-    </div>
 
-    <!-- Transparence -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/transparence.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/transparence.png') }}" alt="Transparence" />
-            </picture>
-            <h3 class="title_savoir_faire">Transparence</h3>
+        <!-- Transparence -->
+        <div class="flex flex-col items-center gap-y-base lg:gap-y-pc_lg">
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/transparence.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/transparence.png') }}" alt="Transparence" />
+                </picture>
+                <h3 class="title_savoir_faire">Transparence</h3>
+            </div>
+            
+            <p class="p_savoir_faire">
+                Notre politique est basée sur la transparence totale avec une tarification claire et
+                sans surprises. Louer un photobooth en toute tranquillité avec notre livraison gratuite dans toute
+                l'Île-de-France : votre satisfaction garantie, sans frais supplémentaires.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            Notre politique est basée sur la transparence totale avec une tarification claire et
-            sans surprises. Louer un photobooth en toute tranquillité avec notre livraison gratuite dans toute
-            l'Île-de-France : votre satisfaction garantie, sans frais supplémentaires.
-        </p>
-    </div>
 
-    <!-- Confort clé en main -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/confort.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/confort.png') }}" alt="Confort clé en main" />
-            </picture>
-            <h3 class="title_savoir_faire">Confort clé en main</h3>
+        <!-- Confort clé en main -->
+        <div class="flex flex-col items-center gap-y-base lg:gap-y-pc_lg">
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/confort.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/confort.png') }}" alt="Confort clé en main" />
+                </picture>
+                <h3 class="title_savoir_faire">Confort clé en main</h3>
+            </div>
+            
+            <p class="p_savoir_faire">
+                Vous bénéficiez d’une solution clé en main, 
+                en bénéficiant d'un service complet sans avoir 
+                à se soucier de l’aspect logistique.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            Vous bénéficiez d’une solution clé en main, 
-            en bénéficiant d'un service complet sans avoir 
-            à se soucier de l’aspect logistique.
-        </p>
-    </div>
 
-    <!-- Gain de temps -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/gain.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/gain.png') }}" alt="Gain de temps" />
-            </picture>
-            <h3 class="title_savoir_faire">Gain de temps</h3>
+        <!-- Gain de temps -->
+        <div class="flex flex-col items-center gap-y-base lg:gap-y-pc_lg">
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/gain.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/gain.png') }}" alt="Gain de temps" />
+                </picture>
+                <h3 class="title_savoir_faire">Gain de temps</h3>
+            </div>
+            
+            <p class="p_savoir_faire">
+                Votre temps est limité et précieux. 
+                Faites confiance en notre service clé en main 
+                en évitant multiples déplacement pour 
+                récupérer/redonner le photomaton.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            Votre temps est limité et précieux. 
-            Faites confiance en notre service clé en main 
-            en évitant multiples déplacement pour 
-            récupérer/redonner le photomaton.
-        </p>
     </div>
 </section>
 

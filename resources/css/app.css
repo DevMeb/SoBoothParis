@@ -87,23 +87,29 @@ main {
   .section_base {
     @apply flex flex-col items-center justify-center 
     px-sm gap-y-sm pt-section_mobile
-    md:px-md md:gap-y-base md:pt-section_tablet;
+    md:px-md md:gap-y-base md:pt-section_tablet
+    lg:px-lg lg:gap-y-pc lg:pt-section_pc;
   }
 
   .section_base_padding_bottom {
-    @apply section_base pb-section_mobile md:pb-section_tablet;
+    @apply section_base 
+    pb-section_mobile 
+    md:pb-section_tablet
+    lg:pb-section_pc;
   }
 
   /* Titles */
   .title_base {
     @apply font-sf-pro-display text-center text-color-blue-sky
     text-title_mobile
-    md:text-title_tablet;
+    md:text-title_tablet
+    lg:text-title_pc;
   }
 
   .title_savoir_faire
   {
-    @apply font-coolvetica text-white text-xl;
+    @apply font-coolvetica text-white 
+    text-xl md:text-2xl lg:text-3xl;
   }
 
   .title_card {
@@ -113,7 +119,8 @@ main {
   /* Paragraphes */
   .p_base {
     @apply font-coolvetica text-justify
-    md:text-p_tablet;
+    md:text-p_tablet
+    lg:text-p_pc;
   }
 
   .p_white {
@@ -121,7 +128,7 @@ main {
   }
 
   .p_savoir_faire {
-    @apply font-catamaran text-white text-center font-bold text-lg leading-6;
+    @apply font-catamaran text-white text-center font-bold text-lg md:text-xl leading-6;
   }
 
   /* Shadow */
@@ -147,7 +154,10 @@ main {
 
   /* Buttons */
   .button_base {
-    @apply font-coolvetica bg-color-blue-sky px-2.5 py-1 text-white rounded-md text-xl;
+    @apply font-coolvetica bg-color-blue-sky text-white rounded-md 
+    px-2.5 py-1 text-xl 
+    md:px-3 md:py-2 md:text-2xl
+    lg:px-3.5 lg:py-3 lg:text-3xl;
   }
 
   .button_base_shadow {
@@ -155,9 +165,13 @@ main {
   }
 
   .button_rainbow {
-    @apply mt-8 p-2 shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] 
+    @apply mt-8 shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] 
     font-coolvetica rounded-md text-white bg-color-blue-sky 
-    text-xl max-w-[150px] bg-gradient-to-r from-color-start-rainbow to-color-end-rainbow
+    bg-gradient-to-r from-color-start-rainbow to-color-end-rainbow
+    px-2.5 py-1 text-xl 
+    md:px-3 md:py-2 md:text-2xl
+    lg:px-3.5 lg:py-3 lg:text-3xl
+    max-w-[150px] md:max-w-[200px] lg:max-w-full;
   }
 }
 
