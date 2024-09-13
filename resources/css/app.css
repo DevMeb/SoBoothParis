@@ -154,10 +154,10 @@ main {
 
   /* Buttons */
   .button_base {
-    @apply font-coolvetica bg-color-blue-sky text-white rounded-md 
-    px-2.5 py-1 text-xl 
-    md:px-3 md:py-2 md:text-2xl
-    lg:px-3.5 lg:py-3 lg:text-3xl;
+    @apply font-coolvetica bg-color-blue-sky text-white  
+    px-2.5 py-1 text-xl rounded-lg
+    md:px-3 md:py-2 md:text-2xl md:rounded-xl
+    lg:px-3.5 lg:py-2.5 lg:text-3xl lg:rounded-2xl;
   }
 
   .button_base_shadow {

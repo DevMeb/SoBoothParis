@@ -316,146 +316,148 @@
 
 <!-- Photobooth -->
 <section class="section_base_padding_bottom bg-color-dark gap-y-lg_mobile">
-    <picture>
-        <source media="(min-width: 820px)" srcset="{{ asset('images/tablet/photobooth.png') }}">
-        <img src="{{ asset('images/mobile/photobooth.png') }}" alt="Borne photobooth" />
-    </picture>
-
-    <!-- Écran tactile -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Colonne 2 (Image principale en première position sur petits/moyens écrans) -->
+        <div class="flex justify-center items-center lg:order-2">
             <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/tactile.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/tactile.png') }}" alt="Écran Tactile" />
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/pc/photobooth.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/tablet/photobooth.png') }}">
+                <img src="{{ asset('images/mobile/photobooth.png') }}" alt="Borne photobooth" />
             </picture>
-            <h3 class="title_savoir_faire">Écran Tactile</h3>
         </div>
-        
-        <p class="p_savoir_faire">
-            Une interface ludique et intuitive qui guide vos invités à
-            travers l'expérience photobooth avec la facilité d'un glissement de doigt.
-        </p>
-    </div>
-
-    <!-- Filtre Personnalisé -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/filtre.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/filtre.png') }}" alt="Filtre Personnalisé" />
-            </picture>
-            <h3 class="title_savoir_faire">Filtre Personnalisé</h3>
+    
+        <!-- Colonne 1 (4 premiers éléments) -->
+        <div class="flex flex-col gap-y-base lg:gap-y-pc_lg lg:order-1">
+            <!-- Écran tactile -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/tactile.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/tactile.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/tactile.png') }}" alt="Écran tactile" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Écran Tactile</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                Une interface ludique et intuitive qui guide vos invités à travers l'expérience
+                photobooth avec la facilité d'un glissement de doigt.
+            </p>
+    
+            <!-- Filtre personnalisé -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/filtre.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/filtre.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/filtre.png') }}" alt="Filtre personnalisé" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Filtre personnalisé</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                Customiser votre contour photo selon vos désirs 
+                pour que chaque cliché se transforme en véritables œuvres d'art.  
+            </p>
+    
+            <!-- Galerie web -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/galerie.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/galerie.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/galerie.png') }}" alt="Galerie web" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Galerie web</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                La caverne d'Ali Baba numérique, 
+                où les rires et les sourires de votre soirée
+                sont conservés pour l'éternité.
+            </p>
+    
+            <!-- Flash -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/flash.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/flash.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/flash.png') }}" alt="Flash" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Flash</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                Souriez, vous êtes Flashé ! Capturez le bonheur plus vite que l'éclair.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            Customiser votre contour photo selon vos 
-            désirs pour que chaque cliché se transforme en véritables œuvres d'art.
-        </p>
-    </div>
-
-    <!-- Galerie Web -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/galerie.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/galerie.png') }}" alt="Galerie Web" />
-            </picture>
-            <h3 class="title_savoir_faire">Galerie Web</h3>
+    
+        <!-- Colonne 3 (4 derniers éléments) -->
+        <div class="flex flex-col gap-y-base lg:gap-y-pc_lg lg:order-3">
+            <!-- Photo Haute Définition -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/photo.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/photo.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/photo.png') }}" alt="Photo Haute Définition" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Photo Haute Définition</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                Les tirages photos sont tellement nettes, que vous pourriez 
+                vous demander si vos invités n'ont pas été secrètement recrutés
+                par des agences de mannequins.
+            </p>
+    
+            <!-- Impression Instantanée Illimitée -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/impression.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/impression.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/impression.png') }}" alt="Impression Instantanée Illimitée" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Impression Instantanée Illimitée</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                Imaginez une fête où les photos ne s'épuisent jamais, 
+                comme une fontaine magique de souvenirs qui imprime à l’infini.
+            </p>
+    
+            <!-- Mode Boomerang et GIF -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/boomerang.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/boomerang.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/boomerang.png') }}" alt="Mode Boomerang et GIF" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Mode Boomerang et GIF</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                Pour ceux qui aiment voir leurs amis faire la même grimace, encore et encore.
+            </p>
+    
+            <!-- Partage par Email -->
+            <div class="flex flex-col items-center gap-y-xs lg:gap-y-pc_xs">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/cards/pc/email.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/email.png') }}">
+                    <img src="{{ asset('images/icones/cards/mobile/email.png') }}" alt="Partage par Email" />
+                </picture>
+                <h3 class="title_savoir_faire lg:text-xl">Partage par Email</h3>
+            </div>
+            <p class="p_savoir_faire lg:text-base">
+                Vos souvenirs livrés plus vite qu'un éclair dans votre espace email.
+            </p>
         </div>
-        
-        <p class="p_savoir_faire">
-            La caverne d'Ali Baba numérique, 
-            où les rires et les sourires de votre 
-            soirée sont conservés pour l'éternité.
-        </p>
     </div>
-
-    <!-- Flash -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/flash.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/flash.png') }}" alt="Flash" />
-            </picture>
-            <h3 class="title_savoir_faire">Flash</h3>
-        </div>
-        
-        <p class="p_savoir_faire">
-            Souriez, vous êtes Flashé ! Capturez le bonheur plus vite que l'éclair.
-        </p>
-    </div>
-
-    <!-- Photo Haute Définition -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/photo.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/photo.png') }}" alt="Photo Haute Définition" />
-            </picture>
-            <h3 class="title_savoir_faire">Photo Haute Définition</h3>
-        </div>
-        
-        <p class="p_savoir_faire">
-            Les tirages photos sont tellement nettes, 
-            que vous pourriez  vous demander si vos invités n'ont pas été
-            secrètement recrutés par des agences de mannequins.
-        </p>
-    </div>
-
-    <!-- Impression Instantanée Illimitée -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/impression.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/impression.png') }}" alt="Impression Instantanée Illimitée" />
-            </picture>
-            <h3 class="title_savoir_faire">Impression Instantanée Illimitée</h3>
-        </div>
-        
-        <p class="p_savoir_faire">
-            Imaginez une fête où les photos ne s'épuisent jamais,
-            comme une fontaine magique de souvenirs qui imprime à l’infini..
-        </p>
-    </div>
-
-    <!-- Mode Boomerang et GIF -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/boomerang.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/boomerang.png') }}" alt="Mode Boomerang et GIF" />
-            </picture>
-            <h3 class="title_savoir_faire">Mode Boomerang et GIF</h3>
-        </div>
-        
-        <p class="p_savoir_faire">
-            Pour ceux qui aiment voir leurs amis faire la même grimace, encore et encore.
-        </p>
-    </div>
-
-    <!-- Partage par Email -->
-    <div class="flex flex-col items-center gap-y-base">
-        <div class="flex flex-col items-center gap-y-xs">
-            <picture>
-                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/cards/tablet/email.png') }}">
-                <img src="{{ asset('images/icones/cards/mobile/email.png') }}" alt="Partage par Email" />
-            </picture>
-            <h3 class="title_savoir_faire">Partage par Email</h3>
-        </div>
-        
-        <p class="p_savoir_faire">
-            Vos souvenirs livrés plus vite qu'un éclair dans votre espace email.
-        </p>
-    </div>
+    
 </section>
 
 <!-- Filtre 4 étapes -->
 <section class="section_base pt-0 relative">
-    <h2 class="title_base max-w-40 md:max-w-sm absolute top-0 left-0 ml-8 md:ml-16">
+    <h2 class="title_base absolute top-0 left-0 
+                pl-8 pt-4 max-w-52
+                md:pl-20 md:pt-20 md:max-w-[480px]
+                lg:pl-32 lg:pt-12 lg:max-w-[570px]"
+    >
         Votre filtre 
         <span class="title_card"> personnalisé </span> en 4 étapes
     </h2>
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/pc/filtre.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/tablet/filtre.png') }}">
         <img src="{{ asset('images/mobile/filtre.png') }}" alt="Filtre 4 étape"/>
     </picture>
@@ -464,14 +466,20 @@
 
 <!-- Découvrez votre solution personnalisée -->
 <section class="section_base pt-0">
-    <div class="flex flex-col items-center justify-center bg-color-dark text-white py-6 px-8 md:px-16 gap-y-6 border-4 border-color-blue-sky rounded-3xl">
-        <h3 class="relative text-xl text-center font-sf-pro-display">
-            Découvrez votre solution <br> personnalisée
+    <div class="flex flex-col items-center justify-center bg-color-dark text-white gap-y-6 border-color-blue-sky 
+                py-6 px-8 border-4 rounded-3xl
+                md:py-8 md:px-16
+                lg:px-2 lg:py-12 lg:border-8
+                w-full md:w-2/3 "
+    >
+        <h3 class="relative text-center font-sf-pro-display
+                text-xl md:text-mid_tablet lg:text-title_tablet       
+        ">
+            Découvrez votre solution personnalisée
             <picture>
                 <source media="(min-width: 820px)" srcset="{{ asset('images/icones/brillante/tablet.png') }}">
-                <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Étoiles brillantes" class="absolute right-0 bottom-0"/>
+                <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Étoiles brillantes" class="absolute right-0 bottom-0 lg:translate-x-full"/>
             </picture>
-            <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Étoiles brillantes" class="absolute right-0 bottom-0"/>
         </h3>
         <button class="button_base">Je fais ma demande</button>
     </div>
