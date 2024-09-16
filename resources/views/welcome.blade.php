@@ -190,7 +190,7 @@
 </section>
 
 <!-- Savoir Faire -->
-<section class="section_base bg-color-dark gap-y-lg_mobile">
+<section class="section_base bg-color-dark gap-y-lg">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-sm md:gap-base lg:gap-xl">
         <!-- Réactivité -->
         <div class="flex flex-col items-center gap-y-base lg:gap-y-pc_lg">
@@ -315,7 +315,7 @@
 </section>
 
 <!-- Photobooth -->
-<section class="section_base_padding_bottom bg-color-dark gap-y-lg_mobile">
+<section class="section_base_padding_bottom bg-color-dark gap-y-lg">
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <!-- Colonne 2 (Image principale en première position sur petits/moyens écrans) -->
         <div class="flex justify-center items-center lg:order-2">
@@ -477,6 +477,7 @@
         ">
             Découvrez votre solution personnalisée
             <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/brillante/pc.png') }}">
                 <source media="(min-width: 820px)" srcset="{{ asset('images/icones/brillante/tablet.png') }}">
                 <img src="{{ asset('images/icones/brillante/mobile.png') }}" alt="Étoiles brillantes" class="absolute right-0 bottom-0 lg:translate-x-full"/>
             </picture>
@@ -486,95 +487,125 @@
 </section>
 
 <!-- Cadres photos NEW -->
-<section class="section_base gap-y-sm_mobile">
-    <h2 class="font-sf-pro-display text-center text-title_mobile text-color-blue-sky">
+<section class="section_base gap-y-sm">
+    <h2 class="font-sf-pro-display text-center text-title_mobile md:text-title_tablet lg:text-title_pc text-color-blue-sky">
         Des formats de cadre photo 
         <span class="title_card"> variés </span>
     </h2>
-    <div class="flex flex-col justify-center items-center gap-lg">
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/1.png') }}">
-            <img src="{{ asset('images/cadres/mobile/1.png') }}" alt="Cadre 1" class="shadow-2xl"/>
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/2.png') }}">
-            <img src="{{ asset('images/cadres/mobile/2.png') }}" alt="Cadre 2" class="shadow-2xl0"/>
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/3.png') }}">
-            <img src="{{ asset('images/cadres/mobile/3.png') }}" alt="Cadre 3" class="shadow-2xl"/>
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/4.png') }}">
-            <img src="{{ asset('images/cadres/mobile/4.png') }}" alt="Cadre 4" class="shadow-2xl"/>
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/5.png') }}">
-            <img src="{{ asset('images/cadres/mobile/5.png') }}" alt="Cadre 5" class="shadow-2xl"/>
-        </picture>
-    </div>
-    
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-lg">
+        <div class="flex justify-center items-center">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/1.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/1.png') }}">
+                <img src="{{ asset('images/cadres/mobile/1.png') }}" alt="Cadre 1" class="shadow-2xl"/>
+            </picture>
+        </div>
+        
+        <div class="flex flex-col justify-center lg:justify-between items-center gap-4">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/2.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/2.png') }}">
+                <img src="{{ asset('images/cadres/mobile/2.png') }}" alt="Cadre 2" class="shadow-2xl"/>
+            </picture>
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/3.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/3.png') }}">
+                <img src="{{ asset('images/cadres/mobile/3.png') }}" alt="Cadre 3" class="shadow-2xl"/>
+            </picture>
+        </div>
+        
+        <div class="flex justify-center items-center">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/4.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/4.png') }}">
+                <img src="{{ asset('images/cadres/mobile/4.png') }}" alt="Cadre 4" class="shadow-2xl"/>
+            </picture>
+        </div>
+        
+        <div class="flex justify-center items-center">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/5.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/5.png') }}">
+                <img src="{{ asset('images/cadres/mobile/5.png') }}" alt="Cadre 5" class="shadow-2xl"/>
+            </picture>
+        </div>
+    </div>  
 
-    <button class="font-coolvetica bg-color-blue-sky px-2.5 py-1 text-white rounded-md text-xl">Estimer mon prix</button>
+    <button class="button_base">Estimer mon prix</button>
 </section>
 
 <!-- L'art de personnaliser votre photomaton -->
 <section class="section_base">
     <h2 class="title_base">L’art de Personnaliser votre Photomaton</h2>
-    <div class="flex">
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/6.png') }}">
-            <img src="{{ asset('images/cadres/mobile/6.png') }}" alt="Cadre 6" class="shadow-2xl rotate-[-12deg] z-10"/>
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/7.png') }}">
-            <img src="{{ asset('images/cadres/mobile/7.png') }}" alt="Cadre 7" class="shadow-2xl -translate-y-2 -rotate-[2deg] z-0"/>
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/8.png') }}">
-            <img src="{{ asset('images/cadres/mobile/8.png') }}" alt="Cadre 8" class="shadow-2xl -translate-y-4 rotate-[5deg] z-20"/>
-        </picture>
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-8">
+        <div class="flex">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/6.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/6.png') }}">
+                <img src="{{ asset('images/cadres/mobile/6.png') }}" alt="Cadre 6" class="shadow-2xl rotate-[-12deg] z-10"/>
+            </picture>
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/7.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/7.png') }}">
+                <img src="{{ asset('images/cadres/mobile/7.png') }}" alt="Cadre 7" class="shadow-2xl -translate-y-2 -rotate-[2deg] z-0"/>
+            </picture>
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cadres/pc/8.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cadres/tablet/8.png') }}">
+                <img src="{{ asset('images/cadres/mobile/8.png') }}" alt="Cadre 8" class="shadow-2xl -translate-y-4 rotate-[5deg] z-20"/>
+            </picture>
+        </div>
+        
+        <div class="flex flex-col gap-y-7 justify-center items-start lg:w-2/3">
+            <p class="p_base">
+                Qui a dit que les cadres étaient réservés aux musées ?
+                Avec nos contours photo personnalisés, chaque photo
+                devient une œuvre d'art... où vous êtes la star ! 
+            </p>
+            <p class="p_base">
+                Chez So Booth Paris, vous avez la possibilité entre choisir un filtre dans une base de donnée
+                comprenant plus de 500 filtres ou bien nous vous laissons le luxe
+                de pouvoir réaliser un filtre 100% sur-mesure en fonction de vos besoins. 
+            </p>
+            <p class="p_base">
+                Votre histoire mérite son propre cadre, et nous sommes là pour le dessiner...
+                avec un peu de paillettes ! 
+                Vos évènements ne méritent-ils pas ce petit plus qui les rend éternels ?
+            </p>
+        </div>
     </div>
-    <p class="p_base">
-        Qui a dit que les cadres étaient réservés aux musées ?
-        Avec nos contours photo personnalisés, chaque photo
-        devient une œuvre d'art... où vous êtes la star ! 
-    </p>
-    <p class="p_base">
-        Chez So Booth Paris, vous avez la possibilité entre choisir un filtre dans une base de donnée
-        comprenant plus de 500 filtres ou bien nous vous laissons le luxe
-        de pouvoir réaliser un filtre 100% sur-mesure en fonction de vos besoins. 
-    </p>
-    <p class="p_base">
-        Votre histoire mérite son propre cadre, et nous sommes là pour le dessiner...
-        avec un peu de paillettes ! 
-        Vos évènements ne méritent-ils pas ce petit plus qui les rend éternels ?
-    </p>
+    
 </section>
 
 <!-- GIF -->
 <section class="section_base">
     <h2 class="title_base">Notre gamme de toiles de fond qualitatif</h2>
-    <p class="p_base">
-        Nous avons une vaste sélection de toiles de fond pour convenir à tous les styles d’évènements.
-        Du bois vintage à l’art déco crème en passant par les décors florales, nous avons tout !
-    </p>
-    <p class="p_base">
-        Avec des dimensions généreuses de 2m40 par 2m40, nos backdrops créent 
-        un espace captivant qui invite à l'immersion.
-        Que ce soit pour un mariage, un anniversaire, ou un évènement professionnel,
-        ils offrent un arrière-plan idéal qui sublime chaque photo et chaque instant.
-    </p>
-    <p class="p_base">
-        Chacun de nos toiles de fond sont fabriqués à partir de matériaux qualitatif, 
-        garantissant un rendu visuel époustouflant.
-        La richesse des textures et la précision des détails feront de chaque photo une œuvre d'art.
-    </p>
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-8">
+        <div class="flex flex-col gap-y-7 justify-center items-start lg:w-2/3">
+            <p class="p_base">
+                Nous avons une vaste sélection de toiles de fond pour convenir à tous les styles d’évènements.
+                Du bois vintage à l’art déco crème en passant par les décors florales, nous avons tout !
+            </p>
+            <p class="p_base">
+                Avec des dimensions généreuses de 2m40 par 2m40, nos backdrops créent 
+                un espace captivant qui invite à l'immersion.
+                Que ce soit pour un mariage, un anniversaire, ou un évènement professionnel,
+                ils offrent un arrière-plan idéal qui sublime chaque photo et chaque instant.
+            </p>
+            <p class="p_base">
+                Chacun de nos toiles de fond sont fabriqués à partir de matériaux qualitatif, 
+                garantissant un rendu visuel époustouflant.
+                La richesse des textures et la précision des détails feront de chaque photo une œuvre d'art.
+            </p>
+        </div>
 
-    <video class="md:w-[400px] md:h-[416.5px]" autoplay loop muted>
-        <source src="{{ asset('videos/mobile/gif.mp4') }}" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/gif.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/gif.mp4') }}" type="video/mp4">
+            <source src="{{ asset('videos/mobile/gif.mp4') }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
 </section>
 
 <!-- Vidéos -->
@@ -589,23 +620,31 @@
         Soyez prêts à devenir la star virale, sous un ciel de LEDs, où la qualité rencontre le spectacle pour une expérience inoubliable.
     </p>
 
-    <div class="flex flex-col jusitfy-center items-center gap-lg">
-        <video class="md:w-[300px] md:h-[530px]" autoplay loop muted>
+    <div class="flex flex-col lg:flex-row jusitfy-center items-center gap-lg">
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/1.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/1.mp4') }}" type="video/mp4">
             <source src="{{ asset('videos/mobile/1.mp4') }}" type="video/mp4">
             Your browser does not support the video tag.
         </video>
     
-        <video class="md:w-[300px] md:h-[530px]" autoplay loop muted>
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/2.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/2.mp4') }}" type="video/mp4">
             <source src="{{ asset('videos/mobile/2.mp4') }}" type="video/mp4">
             Your browser does not support the video tag.
         </video>
     
-        <video class="md:w-[300px] md:h-[530px]" autoplay loop muted>
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/3.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/3.mp4') }}" type="video/mp4">
             <source src="{{ asset('videos/mobile/3.mp4') }}" type="video/mp4">
             Your browser does not support the video tag.
         </video>
     
-        <video class="md:w-[300px] md:h-[530px]" autoplay loop muted>
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/4.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/4.mp4') }}" type="video/mp4">
             <source src="{{ asset('videos/mobile/4.mp4') }}" type="video/mp4">
             Your browser does not support the video tag.
         </video>
@@ -614,24 +653,26 @@
 </section>
 
 <!-- Réservez votre expérience 360° dès maintenant -->
-<section class="section_base_padding_bottom bg-color-dark">
+<section class="section_base_padding_bottom bg-color-dark lg:relative lg:items-start">
     <h2 class="title_base text-white">Réservez votre expérience 360° dès maintenant</h2>
-    <p class="p_white">
+    <p class="p_white lg:w-2/3">
         Ne ratez pas l'opportunité de rendre votre fête inoubliable avec la dernière des animations tendances du moment.
         Réservez dès maintenant et préparez-vous à revivre vos moments joyeux encore et encore. 
     </p>
-    <picture>
+    
+    <picture class="lg:absolute lg:right-0 lg:h-full">
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/pc/360.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/tablet/360.png') }}">
-        <img src="{{ asset('images/mobile/360.png') }}" alt="360"/>
+        <img src="{{ asset('images/mobile/360.png') }}" class="lg:h-full" alt="360"/>
     </picture>
-    <div class="flex items-center justify-evenly w-full">
+    <div class="flex items-center justify-evenly w-full lg:w-2/3">
         <button class="button_base">En savoir +</button>
         <button class="button_base">Faire un devis</button>
     </div>
 </section>
 
-<!-- Filtre personnalisé -->
-<section class="section_base_padding_bottom grid grid-cols-1 gap-lg md:grid-cols-2">
+<!-- Filtre personnalisé SM & MD -->
+<section class="section_base_padding_bottom grid grid-cols-1 gap-lg md:grid-cols-2 block lg:hidden">
     <picture>
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/filtres/tablet/1.png') }}">
         <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Filtre personnalisé" class="mx-auto" />
@@ -663,80 +704,141 @@
     </picture>
 </section>
 
+<!-- Filtre personnalisé LG -->
+<section class="section_base_padding_bottom pt-0 -mt-12 hidden lg:block relative z-[1]">
+    <div class="flex justify-center items-center gap-x-4">
+        <div class="fleche-gauche cursor-pointer">
+            <img src="{{ asset('images/cards/filtres/pc/fleche_gauche.png') }}" alt="Flèche gauche">
+        </div>
+    
+        <div class="flex space-x-4" id="carousel">
+            <div id="1" class="vignette cursor-pointer">
+                <img src="{{ asset('images/cards/filtres/pc/1.png') }}" alt="Filtre Personnalisé">
+            </div>
+    
+            <div id="2" class="vignette cursor-pointer">
+                <img src="{{ asset('images/cards/filtres/pc/2.png') }}" alt="Slowmotion">
+            </div>
+    
+            <div id="3" class="vignette cursor-pointer">
+                <img src="{{ asset('images/cards/filtres/pc/3.png') }}" alt="Galerie Web">
+            </div>
+    
+            <div id="4" class="vignette cursor-pointer">
+                <img src="{{ asset('images/cards/filtres/pc/4.png') }}" alt="Partage des vidéos">
+            </div>
+    
+            <div id="5" class="vignette hidden cursor-pointer">
+                <img src="{{ asset('images/cards/filtres/pc/5.png') }}" alt="Éclairage LED">
+            </div>
+    
+            <div id="6" class="vignette hidden cursor-pointer">
+                <img src="{{ asset('images/cards/filtres/pc/6.png') }}" alt="Vidéo Haute Définition">
+            </div>
+        </div>
+    
+        <div class="fleche-droite cursor-pointer">
+            <img src="{{ asset('images/cards/filtres/pc/fleche_droite.png') }}" alt="Flèche gauche">
+        </div>
+    </div>
+    <div class="flex justify-center items-center pt-8">
+        <img src="{{ asset('images/cards/filtres/pc/main.png') }}" alt="Main">
+    </div>
+
+</section>
+
 <!-- Miroir Magique pour Mariages et Anniversaires -->
 <section class="section_base bg-color-dark">
-    <h2 class="title_base text-white">Miroir Magique pour Mariages et Anniversaires </h2>
-    <p class="p_white">
-        Découvrez le Miroir Magique, l'invité surprise qui va pimenter vos mariages et anniversaires !
-        Plus qu'un simple photobooth, c'est le photographe de soirée dont vous ne saviez pas que vous aviez besoin,
-        alliant style élégant et technologie avant-gardiste avec son écran miroir de 43 pouces.
-        Souriez, posez, et laissez le Miroir Magique capturer vos moments les plus fous avec une touche d'humour.  
-    </p>
+    <h2 class="title_base text-white">Miroir Magique pour Mariages et Anniversaires</h2>
 
-    <picture>
-        <source media="(min-width: 820px)" srcset="{{ asset('images/tablet/mirroir.png') }}">
-        <img src="{{ asset('images/mobile/mirroir.png') }}" alt="Baguette magique" />    
-    </picture>
-    
-    <div class="flex items-center justify-evenly w-full">
-        <button class="button_base">En savoir +</button>
-        <button class="button_base">Faire un devis</button>
+    <div class="flex flex-col items-center lg:flex-row gap-y-sm md:gap-y-base lg:gap-y-pc">
+        <div class="lg:w-1/2 lg:order-1">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/pc/miroir.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/tablet/miroir.png') }}">
+                <img src="{{ asset('images/mobile/miroir.png') }}" alt="Miroir" />    
+            </picture>
+        </div>
+
+        <div class="lg:w-1/2 lg:order-2 flex flex-col justify-between gap-y-sm md:gap-y-base lg:gap-y-pc">
+            <p class="p_white">
+                Découvrez le Miroir Magique, l'invité surprise qui va pimenter vos mariages et anniversaires !
+                Plus qu'un simple photobooth, c'est le photographe de soirée dont vous ne saviez pas que vous aviez besoin,
+                alliant style élégant et technologie avant-gardiste avec son écran miroir de 43 pouces.
+                Souriez, posez, et laissez le Miroir Magique capturer vos moments les plus fous avec une touche d'humour.  
+            </p>
+            
+            <div class="flex items-center justify-evenly w-full">
+                <button class="button_base">En savoir +</button>
+                <button class="button_base">Faire un devis</button>
+            </div>
+        </div>
     </div>
 </section>
 
 <!-- Options -->
-<section class="section_base_padding_bottom grid grid-cols-1 gap-lg md:grid-cols-2 bg-color-dark">
+<section class="section_base_padding_bottom grid grid-cols-1 gap-lg md:grid-cols-2 lg:grid-cols-4 bg-color-dark">
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/1.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/1.png') }}">
         <img src="{{ asset('images/cards/options/mobile/1.png') }}" alt="Photo haute définition" class="mx-auto" />
     </picture>
 
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/2.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/2.png') }}">
         <img src="{{ asset('images/cards/options/mobile/2.png') }}" alt="Flash professionel" class="mx-auto" />
     </picture>
 
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/3.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/3.png') }}">
         <img src="{{ asset('images/cards/options/mobile/3.png') }}" alt="Filtre personnalisé" class="mx-auto" />
     </picture>
 
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/4.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/4.png') }}">
         <img src="{{ asset('images/cards/options/mobile/4.png') }}" alt="Galerie web" class="mx-auto" />
     </picture>
 
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/5.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/5.png') }}">
         <img src="{{ asset('images/cards/options/mobile/5.png') }}" alt="Impresion illimitées" class="mx-auto" />
     </picture>
 
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/6.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/6.png') }}">
         <img src="{{ asset('images/cards/options/mobile/6.png') }}" alt="Partage par email" class="mx-auto" />
     </picture>
 
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/7.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/7.png') }}">
         <img src="{{ asset('images/cards/options/mobile/7.png') }}" alt="Écran tactile large" class="mx-auto" />
     </picture>
 
     <picture>
+        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/8.png') }}">
         <source media="(min-width: 820px)" srcset="{{ asset('images/cards/options/tablet/8.png') }}">
         <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Mode boomerang/GIF" class="mx-auto" />
     </picture>
 </section>
 
 <picture>
+    <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/bleu/bas/pc.png') }}">
     <source media="(min-width: 820px)" srcset="{{ asset('images/vagues/bleu/bas/tablet.png') }}">
     <img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-sm w-full" />
 </picture>
 
 <!-- Evenements -->
 <section class="section_base">
-    <div class="grid grid-cols-1 gap-12 md:grid-cols-2">
+    <div class="grid grid-cols-1 gap-12 lg:gap-xl md:grid-cols-2">
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
             <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/1.png') }}">
                 <source media="(min-width: 820px)" srcset="{{ asset('images/evenements/tablet/1.png') }}">
                 <img src="{{ asset('images/evenements/mobile/1.png') }}" alt="Photobooth mariage" />
             </picture>
@@ -745,6 +847,7 @@
         </div>
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
             <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/2.png') }}">
                 <source media="(min-width: 820px)" srcset="{{ asset('images/evenements/tablet/2.png') }}">
                 <img src="{{ asset('images/evenements/mobile/2.png') }}" alt="Photobooth anniversaire" />
             </picture>
@@ -756,83 +859,104 @@
 </section>
 
 <picture>
+    <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/bleu/haut/pc.png') }}">
     <source media="(min-width: 820px)" srcset="{{ asset('images/vagues/bleu/haut/tablet.png') }}">
     <img src="{{ asset('images/vagues/bleu/haut/mobile.png') }}" alt="Vague bleu vers le haut" class="mt-16 -mb-sm w-full" />
 </picture>
 
 <!-- Comment louer un photobooth -->
 <section class="relative section_base_padding_bottom bg-color-dark">
-    <picture>
-        <source media="(min-width: 820px)" srcset="{{ asset('images/icones/setting/tablet.png') }}">
-        <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Engrenage icone" />
-    </picture>
 
-    <h2 class="title_base text-white uppercase font-arimo font-bold text-3xl">Comment louer un photobooth ?</h2>
-    <div class="relative md:w-3/4 flex justify-center items-center">
+    <div class="flex flex-col items-center justify-center lg:flex-row">
         <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/1.png') }}">
-            <img src="{{ asset('images/cards/etapes/mobile/1.png') }}" alt="Étape 1" class="relative z-10" />
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/setting/pc.png') }}">
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/setting/tablet.png') }}">
+            <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Engrenage icone" />
         </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/1.png') }}">
-            <img src="{{ asset('images/cards/etapes/fond/mobile/1.png') }}" alt="Étape 1 fond" class="absolute top-0 right-full" />
-        </picture>
+        
+        <h2 class="title_base text-white uppercase font-arimo font-bold">Comment louer un photobooth ?</h2>
     </div>
-
-    <div class="relative w-3/4 flex justify-center items-center">
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/2.png') }}">
-            <img src="{{ asset('images/cards/etapes/mobile/2.png') }}" alt="Étape 2" class="relative z-10" />
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/2.png') }}">
-            <img src="{{ asset('images/cards/etapes/fond/mobile/2.png') }}" alt="Étape 2 fond" class="absolute bottom-0 left-full" />
-        </picture>
+    
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-sm md:gap-base lg:gap-pc">
+        <div class="relative flex justify-center items-center">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/etapes/pc/1.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/1.png') }}">
+                <img src="{{ asset('images/cards/etapes/mobile/1.png') }}" alt="Étape 1" class="relative z-10" />
+            </picture>
+            <picture>
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/1.png') }}">
+                <img src="{{ asset('images/cards/etapes/fond/mobile/1.png') }}" alt="Étape 1 fond" class="absolute top-0 right-full" />
+            </picture>
+        </div>
+    
+        <div class="relative flex justify-center items-center">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/etapes/pc/2.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/2.png') }}">
+                <img src="{{ asset('images/cards/etapes/mobile/2.png') }}" alt="Étape 2" class="relative z-10" />
+            </picture>
+            <picture>
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/2.png') }}">
+                <img src="{{ asset('images/cards/etapes/fond/mobile/2.png') }}" alt="Étape 2 fond" class="absolute bottom-0 left-full" />
+            </picture>
+        </div>
+    
+        <div class="relative flex justify-center items-center">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/etapes/pc/3.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/3.png') }}">
+                <img src="{{ asset('images/cards/etapes/mobile/3.png') }}" alt="Étape 3" class="relative z-10" />
+            </picture>
+            <picture>
+                <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/3.png') }}">
+                <img src="{{ asset('images/cards/etapes/fond/mobile/3.png') }}" alt="Étape 3 fond" class="absolute top-0 right-full" />
+            </picture>
+        </div>
+    
+        <div class="lg:col-span-3 flex flex-col lg:flex-row justify-center items-center gap-sm md:gap-base lg:gap-pc">
+            <div class="relative flex justify-center items-center mb-4 lg:mb-0">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/etapes/pc/4.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/4.png') }}">
+                    <img src="{{ asset('images/cards/etapes/mobile/4.png') }}" alt="Étape 4" class="relative z-10" />
+                </picture>
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/4.png') }}">
+                    <img src="{{ asset('images/cards/etapes/fond/mobile/4.png') }}" alt="Étape 4 fond" class="absolute bottom-0 left-full" />
+                </picture>
+            </div>
+    
+            <div class="relative flex justify-center items-center">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/etapes/pc/5.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/5.png') }}">
+                    <img src="{{ asset('images/cards/etapes/mobile/5.png') }}" alt="Étape 5" class="relative z-10" />
+                </picture>
+                <picture>
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/5.png') }}">
+                    <img src="{{ asset('images/cards/etapes/fond/mobile/5.png') }}" alt="Étape 5 fond" class="absolute top-0 right-full" />
+                </picture>
+            </div>
+        </div>
     </div>
-
-    <div class="relative w-full flex justify-center items-center">
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/3.png') }}">
-            <img src="{{ asset('images/cards/etapes/mobile/3.png') }}" alt="Étape 3" class="relative z-10" />
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/3.png') }}">
-            <img src="{{ asset('images/cards/etapes/fond/mobile/3.png') }}" alt="Étape 3 fond" class="absolute top-0 right-full" />
-        </picture>
-    </div>
-
-    <div class="relative w-3/4 flex justify-center items-center">
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/4.png') }}">
-            <img src="{{ asset('images/cards/etapes/mobile/4.png') }}" alt="Étape 4" class="relative z-10" />
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/4.png') }}">
-            <img src="{{ asset('images/cards/etapes/fond/mobile/4.png') }}" alt="Étape 4 fond" class="absolute bottom-0 left-full" />
-        </picture>
-    </div>
-
-    <div class="relative w-3/4 flex justify-center items-center">
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/tablet/5.png') }}">
-            <img src="{{ asset('images/cards/etapes/mobile/5.png') }}" alt="Étape 5" class="relative z-10" />
-        </picture>
-        <picture>
-            <source media="(min-width: 820px)" srcset="{{ asset('images/cards/etapes/fond/tablet/5.png') }}">
-            <img src="{{ asset('images/cards/etapes/fond/mobile/5.png') }}" alt="Étape 5 fond" class="absolute top-0 right-full" />
-        </picture>
-    </div>
+    
+    
+    
 
     <button class="button_base">Je fais ma demande</button>
 </section>
 
 <!-- Zoom sur le photobooth -->
 <section class="section_base">
-    <picture>
-        <source media="(min-width: 820px)" srcset="{{ asset('images/icones/loupe/mobile.png') }}">
-        <img src="{{ asset('images/icones/loupe/mobile.png') }}" alt="Loupe icone" />
-    </picture>
-    <h2 class="title_base text-black font-league-spartan uppercase text-4xl font-bold">Zoom sur le photobooth</h2>
+    <div class="flex flex-col items-center justify-center lg:flex-row">
+        <picture>
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/loupe/pc.png') }}">
+            <source media="(min-width: 820px)" srcset="{{ asset('images/icones/loupe/mobile.png') }}">
+            <img src="{{ asset('images/icones/loupe/mobile.png') }}" alt="Loupe icone" />
+        </picture>
+        <h2 class="title_base text-black font-league-spartan uppercase font-bold">Zoom sur le photobooth</h2>
+    </div>
     <p class="p_base">
         Un photobooth est une borne selfie interactive conçue pour capturer des moments amusants et mémorables lors d'événements tels que les mariages,
         anniversaires, fêtes d'entreprise, et bien d'autres occasions.
@@ -840,87 +964,106 @@
         et de les imprimer et les partager au format numérique.
     </p>
 
-    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
-        <picture>
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-sm md:w-2/3 lg:w-full">
+        <picture class="flex-shrink-0">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/zoom/pc/1.png') }}">
             <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/1.png') }}">
             <img src="{{ asset('images/icones/zoom/mobile/1.png') }}" alt="Installation icone" />
         </picture>
-        <h3 class="title_base text-xl font-canva-sans font-bold">Installation</h3>
-        <p class="p_base">
-            L'installation du photobooth est rapide et gérée entièrement par le technicien. 
-            Selon les conditions, cela peut prendre de 30 minutes à 1 heure. 
-            L'équipe technique s'occupe de tout, depuis le montage jusqu'aux réglages finaux, 
-            garantissant ainsi que l'appareil soit opérationnel bien avant l'arrivée de vos invités.
-        </p>
+
+        <div class="flex flex-col items-center lg:items-start gap-pc_xs">
+            <h3 class="title_base text-xl lg:text-title_mobile font-canva-sans font-bold">Installation</h3>
+            <p class="p_base">
+                L'installation du photobooth est rapide et gérée entièrement par le technicien. 
+                Selon les conditions, cela peut prendre de 30 minutes à 1 heure. 
+                L'équipe technique s'occupe de tout, depuis le montage jusqu'aux réglages finaux, 
+                garantissant ainsi que l'appareil soit opérationnel bien avant l'arrivée de vos invités.
+            </p>
+        </div>
     </div>
 
-    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
-        <picture>
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-sm md:w-2/3 lg:w-full">
+        <picture class="flex-shrink-0">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/zoom/pc/2.png') }}">
             <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/2.png') }}">
             <img src="{{ asset('images/icones/zoom/mobile/2.png') }}" alt="Gestion icone" />
-        </picture>        
-        <h3 class="title_base text-xl font-canva-sans font-bold">Gestion sur Place</h3>
-        <p class="p_base">
-            Toutes nos formules comprennent un animateur qui reste sur place pour s'assurer du bon fonctionnement de l'appareil,
-            aider les invités à utiliser le photobooth, 
-            et veiller à ce que tout le monde profite de l'expérience au maximum.
-        </p>
+        </picture>
+        <div class="flex flex-col items-center lg:items-start gap-pc_xs">
+            <h3 class="title_base text-xl lg:text-title_mobile font-canva-sans font-bold">Gestion sur Place</h3>
+            <p class="p_base">
+                Toutes nos formules comprennent un animateur qui reste sur place pour s'assurer du bon fonctionnement de l'appareil,
+                aider les invités à utiliser le photobooth, 
+                et veiller à ce que tout le monde profite de l'expérience au maximum.
+            </p>
+        </div>
     </div>
-
-    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
-        <picture>
+    
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-sm md:w-2/3 lg:w-full">
+        <picture class="flex-shrink-0">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/zoom/pc/3.png') }}">
             <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/3.png') }}">
             <img src="{{ asset('images/icones/zoom/mobile/3.png') }}" alt="Espace icone" />
-        </picture>   
-        <h3 class="title_base text-xl font-canva-sans font-bold">Espace</h3>
-        <p class="p_base">
-            Un espace d'environ 3 mètres carrés est nécessaire pour l’installation de l'équipement,
-            mais aussi pour assurer une circulation aisée pour vos invités.
-            Pour les configurations plus élaborées ou les accessoires supplémentaires,
-            un peu plus d'espace peut être nécessaire.
-        </p>
+        </picture>
+        <div class="flex flex-col items-center lg:items-start gap-pc_xs">
+            <h3 class="title_base text-xl lg:text-title_mobile font-canva-sans font-bold">Espace</h3>
+            <p class="p_base">
+                Un espace d'environ 3 mètres carrés est nécessaire pour l’installation de l'équipement,
+                mais aussi pour assurer une circulation aisée pour vos invités.
+                Pour les configurations plus élaborées ou les accessoires supplémentaires,
+                un peu plus d'espace peut être nécessaire.
+            </p>
+        </div>
     </div>
-
-    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
-        <picture>
+    
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-sm md:w-2/3 lg:w-full">
+        <picture class="flex-shrink-0">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/zoom/pc/4.png') }}">
             <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/4.png') }}">
             <img src="{{ asset('images/icones/zoom/mobile/4.png') }}" alt="Expérience icone" />
         </picture>
-        <h3 class="title_base text-xl font-canva-sans font-bold">Expérience sur-mesure</h3>
-        <p class="p_base">
-            On s'engage à offrir une expérience de qualité et personnalisée, 
-            garantissant que chaque moment capturé reflète la joie et l'unicité de votre célébration. 
-            Pour toute demande spéciale, veuillez nous contacter directement.
-        </p>
+        <div class="flex flex-col items-center lg:items-start gap-pc_xs">
+            <h3 class="title_base text-xl lg:text-title_mobile font-canva-sans font-bold">Expérience sur-mesure</h3>
+            <p class="p_base">
+                On s'engage à offrir une expérience de qualité et personnalisée, 
+                garantissant que chaque moment capturé reflète la joie et l'unicité de votre célébration. 
+                Pour toute demande spéciale, veuillez nous contacter directement.
+            </p>
+        </div>
     </div>
-
-    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
-        <picture>
+    
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-sm md:w-2/3 lg:w-full">
+        <picture class="flex-shrink-0">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/zoom/pc/5.png') }}">
             <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/5.png') }}">
             <img src="{{ asset('images/icones/zoom/mobile/5.png') }}" alt="Facilité icone" />
         </picture>
-        <h3 class="title_base text-xl font-canva-sans font-bold">Facilité d’utilisation</h3>
-        <p class="p_base">
-            Conçus pour être accessibles à tous, nos photo box disposent d'interfaces utilisateur intuitives.
-            Les écrans tactiles facilitent la prise de photos, le choix des filtres, et l'impression ou le partage des clichés.
-            Aucune compétence technique n'est nécessaire, permettant ainsi à chaque invité, quel que soit son âge,
-            de profiter pleinement de l'expérience sans aucune aide.
-        </p>
+        <div class="flex flex-col items-center lg:items-start gap-pc_xs">
+            <h3 class="title_base text-xl lg:text-title_mobile font-canva-sans font-bold">Facilité d’utilisation</h3>
+            <p class="p_base">
+                Conçus pour être accessibles à tous, nos photo box disposent d'interfaces utilisateur intuitives.
+                Les écrans tactiles facilitent la prise de photos, le choix des filtres, et l'impression ou le partage des clichés.
+                Aucune compétence technique n'est nécessaire, permettant ainsi à chaque invité, quel que soit son âge,
+                de profiter pleinement de l'expérience sans aucune aide.
+            </p>
+        </div>
     </div>
-
-    <div class="flex flex-col items-center gap-y-4 md:w-2/3">
-        <picture>
+    
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-sm md:w-2/3 lg:w-full">
+        <picture class="flex-shrink-0">
+            <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/zoom/pc/6.png') }}">
             <source media="(min-width: 820px)" srcset="{{ asset('images/icones/zoom/tablet/6.png') }}">
             <img src="{{ asset('images/icones/zoom/mobile/6.png') }}" alt="Fiabilité icone" />
         </picture>
-        <h3 class="title_base text-xl font-canva-sans font-bold">Fiabilité</h3>
-        <p class="p_base">
-            La sécurité de vos données et la fiabilité de nos équipements sont primordiales. 
-            Nos photobooth sont régulièrement maintenus et mis à jour pour assurer un fonctionnement
-            sans faille tout au long de votre évènement. 
-        </p>
+        <div class="flex flex-col items-center lg:items-start gap-pc_xs">
+            <h3 class="title_base text-xl lg:text-title_mobile font-canva-sans font-bold">Fiabilité</h3>
+            <p class="p_base">
+                La sécurité de vos données et la fiabilité de nos équipements sont primordiales. 
+                Nos photobooth sont régulièrement maintenus et mis à jour pour assurer un fonctionnement
+                sans faille tout au long de votre évènement. 
+            </p>
+        </div>
     </div>
-
+    
     <button class="button_base">Je fais ma demande</button>
 </section>
 
