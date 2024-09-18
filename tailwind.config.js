@@ -42,6 +42,7 @@ export default {
         'title_tablet': '33.3333px',
         'title_pc': '40px',
         'big_tablet': '66.667px',
+        'big_pc': '53.333px',
         'mid_tablet': '22.667px',
         'p_tablet': '18.667px',
         'p_pc': '21.333px',
