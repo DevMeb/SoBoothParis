@@ -9,7 +9,7 @@ const props = defineProps(['routeLogin'])
       <slot name="alert"></slot>
 
       <div class="sm:mx-auto sm:w-full sm:max-w-sm">
-        <img class="mx-auto h-56 w-auto" src="/public/images/logo_black_big.png" alt="Your Company" />
+        <img class="mx-auto h-56 w-auto" src="/public/images/logos/black/pc/big.png" alt="Your Company" />
         <h2 class="mt-10 text-center text-2xl font-bold leading-9 tracking-tight text-gray-900">Connectez-vous à votre compte</h2>
       </div>
   

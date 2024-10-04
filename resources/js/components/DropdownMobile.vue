@@ -23,12 +23,12 @@ const getIcon = (iconName) => {
       <div>
         <MenuButton
         :class="[
-        isCurrent ? 'bg-gray-900 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white',
+        isCurrent ? 'bg-gray-900 text-white' : 'text-white hover:bg-color-blue-sky hover:text-white',
                 'flex items-center justify-between w-full block rounded-md px-3 py-2 text-base font-medium']"
         >
           {{ props.name }}
           <ChevronDownIcon
-            class="-mr-1 ml-2 h-5 w-5 text-violet-200 hover:text-violet-100"
+            class="-mr-1 ml-2 h-5 w-5 text-white hover:text-white"
             aria-hidden="true"
           />
         </MenuButton>
@@ -43,21 +43,22 @@ const getIcon = (iconName) => {
         leave-to-class="transform scale-95 opacity-0"
       >
         <MenuItems
-          class="w-full z-10 absolute mt-2 origin-top-right divide-y divide-gray-100 rounded-md bg-gray-800 shadow-lg ring-1 ring-black/5 focus:outline-none"
+          class="w-full z-10 absolute mt-2 origin-top-right divide-y divide-gray-100 rounded-md bg-gradient-to-r from-color-end to-color-start shadow-lg ring-1 ring-black/5 focus:outline-none"
         >
           <div class="px-1 py-1">
             <MenuItem v-for="(item, index) in items" :key="index" v-slot="{ active }">
-              <button
+              <a
+                :href="item.href"
                 :class="[
-                  active ? 'bg-gray-700 text-white' : 'text-gray-300',
-                  'group flex w-full items-center rounded-md px-2 py-2 text-sm',
+                  active ? 'bg-gray-700 text-white' : 'text-white',
+                  'group flex w-full items-center rounded-md px-2 py-2 text-sm font-semibold',
                 ]"
               >
                 <template v-if="icons && icons.length > index">
-                    <component :is="getIcon(icons[index])" class="mr-2 h-5 w-5 text-gray-300" aria-hidden="true" />
+                    <component :is="getIcon(icons[index])" class="mr-2 h-5 w-5 text-white" aria-hidden="true" />
                 </template>
-                {{ item }}
-              </button>
+                {{ item.name }}
+              </a>
             </MenuItem>
           </div>
         </MenuItems>

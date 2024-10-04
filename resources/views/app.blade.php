@@ -12,7 +12,7 @@
     </head>
     <body>
         <div id="app">
-            <header class="fixed top-0 z-[999] w-full">
+            <header class="fixed top-0 w-full z-50">
                 <Navbar current-route="{{ Route::currentRouteName() }}" :user="{{ Auth::user() }}">
                     <template v-slot:logout>
                         <form action="{{ route('logout') }}" method="POST">

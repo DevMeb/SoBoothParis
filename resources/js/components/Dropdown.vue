@@ -41,7 +41,8 @@ const getIcon = (iconName) => {
         >
           <div class="px-1 py-1">
             <MenuItem v-for="(item, index) in items" :key="index" v-slot="{ active }">
-              <button
+              <a
+              :href="item.href"
                 :class="[
                   active ? 'hover:bg-black/30' : '',
                   'text-white group flex w-full items-center rounded-md px-2 py-2 text-sm',
@@ -50,8 +51,8 @@ const getIcon = (iconName) => {
                 <template v-if="icons && icons.length > index">
                     <component :is="getIcon(icons[index])" class="mr-2 h-5 w-5" aria-hidden="true" />
                 </template>
-                {{ item }}
-              </button>
+                {{ item.name }}
+              </a>
             </MenuItem>
           </div>
         </MenuItems>

@@ -2,6 +2,28 @@ import "./bootstrap";
 
 import { createApp } from "vue";
 
+const app = createApp({});
+
+import * as imagesComponents from './components/images';
+import * as titlesComponents from './components/titles';
+import * as textsComponents from './components/textes';
+import * as buttonsComponents from './components/buttons';
+import * as cardsIcones from './components/cards';
+
+
+// Fonction pour enregistrer les composants globalement
+const registerComponents = (components) => {
+  Object.entries(components).forEach(([name, component]) => {
+    app.component(name, component);
+  });
+};
+
+registerComponents(imagesComponents);
+registerComponents(titlesComponents);
+registerComponents(textsComponents);
+registerComponents(buttonsComponents);
+registerComponents(cardsIcones);
+
 import Navbar from "@/Navbar.vue";
 import ImageHeader from "@/ImageHeader.vue";
 import ContentSection from "@/ContentSection.vue";
@@ -25,7 +47,7 @@ import SelectImage from '@/SelectImage.vue'
 
 import Avis from '@/Avis.vue'
 
-const app = createApp({});
+import Faq from '@/Faq.vue'
 
 app.component("navbar", Navbar);
 app.component("image-header", ImageHeader);
@@ -35,7 +57,6 @@ app.component("card-bornes", CardBornes);
 app.component("card-bornes2", CardBornes2);
 app.component("table-admin", TableAdmin);
 app.component("table-localité", TableLocalité);
-
 app.component("form-article", FormArticle);
 app.component("form-localité", FormLocalité);
 app.component("error-alert", ErrorAlert);
@@ -44,16 +65,19 @@ app.component("success-alert", SuccessAlert);
 app.component("confirmation-dialog", ConfirmationDialog);
 app.component("login", Login);
 app.component("list", List);
-
 app.component("avis", Avis);
-
+app.component("faq", Faq);
 app.component("select-image", SelectImage);
 
 
 app.mount("#app");
 
 /** Caroussel for locality **/
+
+
 document.addEventListener("DOMContentLoaded", function() {
+
+  /* Caroussel */
     const slides = document.querySelectorAll(".slide");
     const dotsContainer = document.querySelector(".dots");
   
@@ -92,6 +116,7 @@ document.addEventListener("DOMContentLoaded", function() {
     document.querySelector(".next")?.addEventListener("click", () => {
       goToSlide(currentSlide + 1);
     });
+  /* Caroussel */
 
 
     //Caroussel Accueil
@@ -114,7 +139,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
     function nextVignette() {
         // Trouve la dernière vignette cachée et la première vignette visible
-        let firstHiddenVignette = document.querySelector('.vignette.hidden');
+        const firstHiddenVignette = document.querySelector('.vignette.hidden');
         const visibleVignettes = document.querySelectorAll('.vignette:not(.hidden)');
 
         // Obtenir la dernière vignette visible
@@ -131,6 +156,27 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     // Ajouter les écouteurs d'événements pour les flèches
-    document.querySelector('.fleche-gauche').addEventListener('click', prevVignette);
-    document.querySelector('.fleche-droite').addEventListener('click', nextVignette);
+    document.querySelector('.fleche-gauche')?.addEventListener('click', nextVignette);
+    document.querySelector('.fleche-droite')?.addEventListener('click', prevVignette);
+
+    //Circles stats
+
+    function updateProgressCircles() {
+      console.log('ICI MEC')
+      const circles = document.querySelectorAll('.progress-circle');
+      circles.forEach(circle => {
+          const percentage = circle.getAttribute('data-percentage');
+          const radius = circle.r.baseVal.value;
+          const circumference = 2 * Math.PI * radius;
+  
+          circle.style.strokeDasharray = `${circumference} ${circumference}`;
+          circle.style.strokeDashoffset = `${circumference}`;
+  
+          const offset = circumference - (percentage / 100 * circumference);
+          circle.style.strokeDashoffset = offset;
+      });
+  }
+  
+  updateProgressCircles();
+  window.addEventListener('resize', updateProgressCircles);
 });

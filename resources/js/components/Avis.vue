@@ -43,6 +43,9 @@
           </div>
         </div>
       </div>
+      <div class="mx-auto text-center pt-8">
+        <button class="button_base">Faire un devis</button>
+      </div>
     </div>
   </template>
   

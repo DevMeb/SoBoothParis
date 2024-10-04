@@ -1,167 +1,353 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Canva+Sans:wght@400;700&display=swap');
+
+/* Tailwind Directives */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-.favicon {
-    height: 2rem; /* 2 REM pour une hauteur de 32 pixels */
-    width: auto; /* Laisser la largeur être ajustée automatiquement */
-}
-
-
-/* Wave card */
-
-#wave {
-  position: relative;
-  height: 70px;
-  width: 600px;
-  background: #e0efe3;
-}
-
-#wave:before {
-        content: "";
-        display: block;
-        position: absolute;
-        border-radius: 100% 50%;
-        width: 340px;
-    height: 80px;
-    background-color: white;
-    right: -5px;
-    top: 40px;
-}
-
-#wave:after {
-        content: "";
-        display: block;
-        position: absolute;
-        border-radius: 100% 50%;
-        width: 300px;
-    height: 70px;
-    background-color: #e0efe3;
-    left: 0;
-    top: 27px;
-}
-
-
-
-
-@media only screen and (min-width: 640px) and (max-width: 669px) {
-    .logo {
-      height: 2.125rem;
-    }
-
-  }
-
-  @media (max-width: 730px) {
-    /* Ajoutez vos styles spécifiques ici */
-    .dropdown {
-      /* Exemple de style pour la barre de navigation */
-      left: -50px;
-    }
-  }
-
-
-
-
-  /* caroussel */
-  /*
-  .carousel-container {
-    position: relative;
-    max-width: 100%; 
-    margin: auto;
-    overflow: hidden;
-  }
-  
-  .carousel-slide {
-    display: none;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover; 
-  }
-  
-  .carousel-slide.active {
-    display: block;
-  }
-  
-  
-*/
-
-.carousel {
-  position: relative;
-  overflow: hidden;
-  margin: 0 auto;
-}
-
-.slides {
-  display: flex;
-}
-
-.slide {
-  display: none;
-  flex: 0 0 100%;
-}
-
-.slide.active {
-  display: block;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-.dots {
-  text-align: center;
-}
-
-.dot {
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  background-color: #FFF;
-  border-radius: 50%;
-  margin: 0 5px;
-  cursor: pointer;
-}
-
-.dot.active {
-  background-color: #00AC9F;
-}
-
-html {
+main {
   overflow-x: hidden;
 }
+/* Local Font-Face Definitions */
+@font-face {
+  font-family: 'Agrandir';
+  src: url('../fonts/Agrandir/Agrandir.woff2') format('woff2'),
+       url('../fonts/Agrandir/Agrandir.woff') format('woff'),
+       url('../fonts/Agrandir/Agrandir.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
 
-html, body {
+
+@font-face {
+  font-family: 'Anton';
+  src: url('../fonts/Anton/Anton.woff2') format('woff2'),
+       url('../fonts/Anton/Anton.woff') format('woff'),
+       url('../fonts/Anton/Anton.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Catamaran';
+  src: url('../fonts/Catamaran/Catamaran.woff2') format('woff2'),
+       url('../fonts/Catamaran/Catamaran.woff') format('woff'),
+       url('../fonts/Catamaran/Catamaran.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Coolvetica';
+  src: url('../fonts/Coolvetica/Coolvetica.woff2') format('woff2'),
+       url('../fonts/Coolvetica/Coolvetica.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'HK Grotesk';
+  src: url('../fonts/HK_Grotesk/HK_Grotesk.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'League Spartan';
+  src: url('../fonts/League_Spartan/League_Spartan.woff2') format('woff2'),
+       url('../fonts/League_Spartan/League_Spartan.woff') format('woff'),
+       url('../fonts/League_Spartan/League_Spartan.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway/Raleway.woff2') format('woff2'),
+       url('../fonts/Raleway/Raleway.woff') format('woff'),
+       url('../fonts/Raleway/Raleway.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('../fonts/SF_Pro_Display/SF_Pro_Display.woff2') format('woff2'),
+       url('../fonts/SF_Pro_Display/SF_Pro_Display.woff') format('woff'),
+       url('../fonts/SF_Pro_Display/SF_Pro_Display.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@layer base {
+  
+  /* Sections */
+  .section_base {
+    @apply flex flex-col items-center justify-center 
+    px-sm gap-y-sm pt-section_mobile
+    md:px-md md:gap-y-base md:pt-section_tablet
+    lg:px-lg lg:gap-y-pc lg:pt-section_pc;
+  }
+
+  .section_base_padding_bottom {
+    @apply section_base 
+    pb-section_mobile 
+    md:pb-section_tablet
+    lg:pb-section_pc;
+  }
+
+  /* Titles */
+  .title_base {
+    @apply font-sf-pro-display text-center text-color-blue-sky
+    text-title_mobile
+    md:text-title_tablet
+    lg:text-title_pc;
+  }
+
+  .title_savoir_faire
+  {
+    @apply font-coolvetica text-white 
+    text-xl md:text-2xl lg:text-3xl;
+  }
+
+  .title_card {
+    @apply bg-color-dark rounded px-1 py-0;
+  }
+  
+  /* Paragraphes */
+  .p_base {
+    @apply font-coolvetica text-justify
+    md:text-p_tablet
+    lg:text-p_pc;
+  }
+
+  .p_white {
+    @apply p_base text-white;
+  }
+
+  .p_savoir_faire {
+    @apply font-catamaran text-white text-center font-bold text-lg md:text-xl leading-6;
+  }
+
+  /* Shadow */
+  .shadow_bottom {
+    box-shadow: 0 38px 29px -32px rgba(0, 0, 0, 50);
+  }
+
+  /* Cards */
+  .cards_grid {
+    @apply flex flex-col gap-y-9;
+  }
+
+  .div_card_button {
+    @apply flex justify-center font-coolvetica text-lg;
+  }
+
+  .card_button {
+    @apply bg-gradient-to-r from-color-end to-color-start  text-white rounded-md shadow_bottom
+    px-3 py-0.5
+    md:py-2 
+    md:text-title_mobile;
+  }
+
+  /* Buttons */
+  .button_base {
+    @apply font-coolvetica bg-color-blue-sky text-white  
+    px-2.5 py-1 text-xl rounded-lg
+    md:px-3 md:py-2 md:text-2xl md:rounded-xl
+    lg:px-3.5 lg:py-2.5 lg:text-3xl lg:rounded-2xl;
+  }
+
+  .button_base_shadow {
+    @apply button_base; 
+  }
+
+  .button_rainbow {
+    @apply mt-8 shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] 
+    font-coolvetica rounded-md text-white bg-color-blue-sky 
+    bg-gradient-to-r from-color-start-rainbow to-color-end-rainbow
+    px-2.5 py-1 text-xl 
+    md:px-3 md:py-2 md:text-2xl
+    lg:px-3.5 lg:py-3 lg:text-3xl
+    max-w-[150px] md:max-w-[200px] lg:max-w-full;
+  }
+}
+
+:root {
+  --slider-duration: 26s;
+  --slider-ease: ease-in-out;
+  --slider-border-color: #00AC9F;
+  --slider-border-width: 8px;
+}
+
+.slider {
   height: 100%;
-  margin: 0;
 }
 
-#app {
+.slider-1 {
+  margin: 50px auto;
+  overflow: hidden;
+  border: var(--slider-border-width) solid var(--slider-border-color);
+  width: 100%; /* Le slider prend toute la largeur disponible */
+  max-width: 1200px; /* Limite la largeur maximale sur les grands écrans */
+  height: 60vh; /* Utilisation de l'unité vh pour rendre la hauteur relative à la hauteur de l'écran */
+  border-radius: 10px;
+}
+
+.slider-1 .slider {
   display: flex;
-  flex-direction: column;
-  min-height: 100vh; /* Utilise vh pour être basé sur la hauteur de la fenêtre */
+  animation: slider-1 var(--slider-duration) infinite var(--slider-ease);
+  animation-play-state: running;
+  will-change: transform;
 }
 
-main {
-  flex: 1; /* Permet au main de se développer pour pousser le footer vers le bas */
+.slider-1:hover .slider {
+  animation-play-state: paused;
 }
 
-/* Crée une règle CSS plus spécifique pour outrepasser space-x-2 */
-.flex.space-x-2 .specific-margin {
-  margin-left: 5rem; /* Équivalent à ml-20 dans Tailwind */
+.slider-1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Assure que les images remplissent correctement le conteneur */
+  flex-grow: 1;
+  flex-shrink: 0;
 }
 
-.shadow-custom {
-  box-shadow: 1px 10px 28px 0px rgba(0,0,0,0.73);
-  -webkit-box-shadow: 1px 10px 28px 0px rgba(0,0,0,0.73);
-  -moz-box-shadow: 1px 10px 28px 0px rgba(0,0,0,0.73);
+/* Keyframes for slider with 13 slides, evenly distributed */
+@keyframes slider-1 {
+  0% {
+    transform: translateX(0);
+  }
+  7.6923% {
+    transform: translateX(-100%);
+  }
+  15.3846% {
+    transform: translateX(-200%);
+  }
+  23.0769% {
+    transform: translateX(-300%);
+  }
+  30.7692% {
+    transform: translateX(-400%);
+  }
+  38.4615% {
+    transform: translateX(-500%);
+  }
+  46.1538% {
+    transform: translateX(-600%);
+  }
+  53.8461% {
+    transform: translateX(-700%);
+  }
+  61.5384% {
+    transform: translateX(-800%);
+  }
+  69.2307% {
+    transform: translateX(-900%);
+  }
+  76.923% {
+    transform: translateX(-1000%);
+  }
+  84.6153% {
+    transform: translateX(-1100%);
+  }
+  92.3076% {
+    transform: translateX(-1200%);
+  }
+  100% {
+    transform: translateX(-1300%);
+  }
 }
 
-.arrow {
-  position: absolute;
-  width: 8rem;
-  height: 8rem;
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .slider-1 {
+    height: 50vh; /* Réduire la hauteur sur les tablettes */
+  }
 }
+
+@media (max-width: 768px) {
+  .slider-1 {
+    height: 40vh; /* Réduire encore la hauteur sur les petits écrans */
+    border-width: 4px; /* Réduire la taille de la bordure sur les petits écrans */
+  }
+}
+
+@media (max-width: 480px) {
+  .slider-1 {
+    height: 35vh; /* Hauteur encore réduite pour les très petits écrans */
+  }
+}
+
+
+/*
+
+.slider-1 {
+  margin: 100px auto;
+  overflow: hidden;
+  border: 1px solid black
+}
+
+.slider-1 .slider {
+  display: flex;
+  animation: slider-1 12s infinite ease-in-out
+}
+
+.slider-1 p {
+  background: red;
+  flex-shrink: 0;
+  padding: 72px 0;
+  width: 100%;
+  text-align: center;
+  color: #f1f1f1;
+  font-size: 45px;
+}
+
+@keyframes slider-1 {
+  0%,
+  5% {
+    transform: translateX(0);
+  }
+  10%,
+  15% {
+    transform: translateX(-100%);
+  }
+  20%,
+  25% {
+    transform: translateX(-200%);
+  }
+  30%,
+  35% {
+    transform: translateX(-300%);
+  }
+  40%,
+  45% {
+    transform: translateX(-400%);
+  }
+  50%,
+  55% {
+    transform: translateX(-400%);
+  }
+  60%,
+  65% {
+    transform: translateX(-500%);
+  }
+  70%,
+  75% {
+    transform: translateX(-600%);
+  }
+  80%,
+  85% {
+    transform: translateX(-700%);
+  }
+  90%,
+  95% {
+    transform: translateX(-800%);
+  }
+  100% {
+    transform: translateX(-900%);
+  }
+}
+*/
