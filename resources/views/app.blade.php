@@ -11,8 +11,8 @@
         <title>@yield('title')</title>
     </head>
     <body>
-        <div id="app">
-            <header class="fixed top-0 w-full z-50">
+        <div id="app" class="flex flex-col min-h-screen">
+            <header class="sticky top-0 z-50 w-full">
                 <Navbar current-route="{{ Route::currentRouteName() }}" :user="{{ Auth::user() }}">
                     <template v-slot:logout>
                         <form action="{{ route('logout') }}" method="POST">
@@ -24,7 +24,7 @@
                 </Navbar>
             </header>
 
-            <main class="mt-24">
+            <main class="flex-grow">
                 @yield('content')
             </main>
 

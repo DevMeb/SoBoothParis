@@ -9,6 +9,7 @@ import * as titlesComponents from './components/titles';
 import * as textsComponents from './components/textes';
 import * as buttonsComponents from './components/buttons';
 import * as cardsIcones from './components/cards';
+import * as devisComponents from './components/devis';
 
 
 // Fonction pour enregistrer les composants globalement
@@ -23,6 +24,7 @@ registerComponents(titlesComponents);
 registerComponents(textsComponents);
 registerComponents(buttonsComponents);
 registerComponents(cardsIcones);
+registerComponents(devisComponents);
 
 import Navbar from "@/Navbar.vue";
 import ImageHeader from "@/ImageHeader.vue";

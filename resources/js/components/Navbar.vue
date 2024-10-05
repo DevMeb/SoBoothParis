@@ -45,6 +45,8 @@
       'LightBulbIcon',
       'ArrowPathRoundedSquareIcon',
   ]
+
+  const devisRoute = 'devis'
 </script>
 
 <template>
@@ -87,9 +89,7 @@
                       {{ item.name }}
                   </a>
   
-                  <!-- Ajoute une classe supplémentaire spécifique à ce bouton -->
-                  <button type="button" class="button_base">Faire un devis</button>
-  
+                  <a :href="devisRoute" class="button_base">Faire un devis</a>  
                 </template>
                 <template v-else>
                   <a v-for="item in navigationAdmin" 

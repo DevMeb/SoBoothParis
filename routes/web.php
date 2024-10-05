@@ -6,6 +6,8 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
 use App\Models\Localité;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Mail;
+use App\Mail\TestMail;
 
 /*
 |--------------------------------------------------------------------------
@@ -17,6 +19,11 @@ use Illuminate\Support\Facades\Route;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
+
+Route::get('/send-test-email', function () {
+    Mail::to('test@example.com')->send(new TestMail());
+    return 'Email sent!';
+});
 
 Route::get('/', function () {
     return view('welcome');
@@ -30,7 +37,9 @@ Route::get('/tarifs', function () {
     return view('tarif');
 })->name('tarif');
 
-
+Route::get('/devis', function () {
+    return view('devis');
+})->name('devis');
 
 Route::prefix('localité')->name('localité.')->group(function () {
 

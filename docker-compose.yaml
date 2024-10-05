@@ -1,27 +1,34 @@
 version: '3.8'
 services:
-  db:
-    image: mysql:8.0
-    container_name: db
-    restart: always
-    environment:
-      MYSQL_ROOT_PASSWORD: secret
-      MYSQL_PASSWORD: hotel
+  # db:
+  #   image: mysql:8.0
+  #   container_name: db
+  #   restart: always
+  #   environment:
+  #     MYSQL_ROOT_PASSWORD: secret
+  #     MYSQL_PASSWORD: hotel
+  #   ports:
+  #     - "3306:3306"
+  #   volumes:
+  #     - ./api/sql:/docker-entrypoint-initdb.d
+  #     - dbdata:/var/lib/mysql
+
+  # phpmyadmin:
+  #   image: phpmyadmin/phpmyadmin
+  #   container_name: pma
+  #   depends_on:
+  #     - db
+  #   environment:
+  #     PMA_HOST: db
+  #     PMA_PORT: 3306
+  #   restart: always
+  #   ports:
+  #     - 8081:80
+
+  mailpit:
+    image: axllent/mailpit
+    container_name: mailpit
     ports:
-      - "3306:3306"
-    volumes:
-      - ./api/sql:/docker-entrypoint-initdb.d
-      - dbdata:/var/lib/mysql
-  phpmyadmin:
-    image: phpmyadmin/phpmyadmin
-    container_name: pma
-    depends_on:
-      - db
-    environment:
-      PMA_HOST: db
-      PMA_PORT: 3306
+      - "1025:1025"  # Port SMTP pour envoyer des mails
+      - "8025:8025"  # Port pour accéder à l'interface web de Mailpit
     restart: always
-    ports:
-      - 8081:80
-volumes:
-  dbdata:

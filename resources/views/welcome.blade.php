@@ -1,6 +1,6 @@
 @extends('app')
 
-@section('title', 'Page d\'accueil')
+@section('title', 'SoBoothParis - Location Photobooth')
 
 @section('content')
 <!-- Premier fond blanc -->
