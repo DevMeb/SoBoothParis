@@ -81,7 +81,9 @@
       <li><span class="label">Objectif de l'animation :</span> {{ $data['besoins']['objective'] }}</li>
       <li><span class="label">Budget :</span> {{ $data['besoins']['budget'] }} €</li>
       <li><span class="label">Format souhaité :</span> {{ $data['besoins']['format'] }}</li>
-      <li><span class="label">Demande particulière :</span> {{ $data['besoins']['specialRequest'] }}</li>
+      <li><span class="label">Demande particulière :</span>   
+        {{ isset($data['besoins']['specialRequest']) ? $data['besoins']['specialRequest'] : 'Aucune demande particulière' }}
+      </li>
     </ul>
 
     <p>Nous vous remercions pour votre demande. Notre équipe vous contactera prochainement pour en discuter plus en détail.</p>

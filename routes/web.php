@@ -4,10 +4,8 @@ use App\Http\Controllers\Admin\ArticleController;
 use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
-use App\Models\Localité;
 use Illuminate\Support\Facades\Route;
-use Illuminate\Support\Facades\Mail;
-use App\Mail\TestMail;
+use App\Services\JwtService;
 
 /*
 |--------------------------------------------------------------------------
@@ -19,11 +17,6 @@ use App\Mail\TestMail;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
-
-Route::get('/send-test-email', function () {
-    Mail::to('test@example.com')->send(new TestMail());
-    return 'Email sent!';
-});
 
 Route::get('/', function () {
     return view('welcome');
@@ -38,7 +31,9 @@ Route::get('/tarifs', function () {
 })->name('tarif');
 
 Route::get('/devis', function () {
-    return view('devis');
+    
+    $jwt = JwtService::generate();
+    return view('devis', compact(('jwt')));
 })->name('devis');
 
 Route::prefix('localité')->name('localité.')->group(function () {

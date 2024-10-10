@@ -164,7 +164,6 @@ document.addEventListener("DOMContentLoaded", function() {
     //Circles stats
 
     function updateProgressCircles() {
-      console.log('ICI MEC')
       const circles = document.querySelectorAll('.progress-circle');
       circles.forEach(circle => {
           const percentage = circle.getAttribute('data-percentage');

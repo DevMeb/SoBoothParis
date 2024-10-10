@@ -36,10 +36,12 @@ export default {
         'color-dark': '#00283d',
         'color-blue-light': '#0085FC',
         'color-purple': '#AA2AAE',
+        'color-white': '#f2f2f2',
       },
       fontSize: {
         'title_mobile': '26.6666px',
         'title_tablet': '33.3333px',
+        'xs_mobile': '13.3333px',
         'title_pc': '40px',
         'big_tablet': '66.667px',
         'big_pc': '53.333px',

@@ -3,5 +3,5 @@
 @section('title', 'SoBoothParis - Devis')
 
 @section('content')
-    <home-devis></home-devis>
+    <home-devis jwt-token="{{ $jwt }}"></home-devis>
 @endsection

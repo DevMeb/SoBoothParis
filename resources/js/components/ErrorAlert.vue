@@ -2,7 +2,6 @@
 import { XCircleIcon } from '@heroicons/vue/20/solid'
 
 const props = defineProps(['errors'])
-console.log(props.errors)
 </script>
 
 <template>

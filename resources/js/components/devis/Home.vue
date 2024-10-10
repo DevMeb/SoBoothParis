@@ -1,21 +1,35 @@
 <template>
-    <!-- Afficher le formulaire de choix d'événement -->
-    <FormulaireChoixEvenement v-if="step === 1" @choixEvenement="handleChoixEvenement" />
+  <!-- Choix de l'événement -->
+  <FormulaireChoixEvenement v-if="step === 1" @choixEvenement="handleChoixEvenement" />
 
-    <template v-if="isPro">
-        <!-- Scénario pour professionnel -->
-        <FormulaireInformation v-show="step === 2" @goToPrevious="goToPreviousStep" @goToNext="saveInformation" />
-
-        <FormulaireEvenement v-show="step === 3" @goToPrevious="goToPreviousStep" @goToNext="saveEventDetails" />
-
-        <FormulaireBesoin v-show="step === 4" @goToPrevious="goToPreviousStep" @sendMail="saveBesoinAndSendMail" />
-    </template>
+  <!-- Scénario pour professionnel -->
+  <template v-if="isPro">
     
-    <template v-if="isParticulier">
-        <h1>PARTICULIER</h1>
-        <!-- Scénario pour particulier -->
-        <!-- Composant Enfant pour particulier -->
-    </template>
+    <FormulaireInformation v-show="step === 2" :apiErrors="apiErrors" @goToNext="saveInformation" @goToPrevious="goToPreviousStep" />
+    
+    <FormulaireEvenement v-show="step === 3" :apiErrors="apiErrors" @goToNext="saveEventDetails" @goToPrevious="goToPreviousStep" />
+    
+    <div v-show="step === 4" >
+      <FormulaireBesoin
+        :apiErrors="apiErrors"
+        :information="information" 
+        :eventDetails="eventDetails" 
+        :jwtToken="jwtToken" 
+        @goToNext="goToNextStep" 
+        @goToPrevious="goToPreviousStep" 
+        @updateStep="handleUpdateStep"
+      />
+    </div>
+    
+
+    <RemerciementPro v-show="step === 5" />
+  </template>
+  
+  <template v-if="isParticulier">
+      <h1>PARTICULIER</h1>
+      <!-- Scénario pour particulier -->
+      <!-- Composant Enfant pour particulier -->
+  </template>
     
 </template>
 
@@ -24,77 +38,56 @@ import { ref } from 'vue';
 
 // Importer les composants enfants
 import FormulaireChoixEvenement from './FormulaireChoixEvenement.vue';
-import FormulaireInformation from './professionnel/FormulaireInformation.vue';
-import FormulaireEvenement from './professionnel/FormulaireEvenement.vue';
-import FormulaireBesoin from './professionnel/FormulaireBesoin.vue';
+import { FormulaireInformation, FormulaireEvenement, FormulaireBesoin, RemerciementPro } from './professionnel/index';
+
+const props = defineProps({
+  jwtToken: String,
+});
 
 // Gestion de l'étape actuelle
 const step = ref(1);
 const isPro = ref(false);
 const isParticulier = ref(false);
+const apiErrors = ref({});
 
 // Variables pour stocker les données du formulaire
 const information = ref({});
 const eventDetails = ref({});
-const besoins = ref({});
 
-// Fonction pour gérer le choix de l'événement
+
+const PROFESSIONNEL = 'Professionel';
+const PARTICULIER = 'Particulier';
+
 const handleChoixEvenement = (type) => {
-   if (type === 'Professionel') {
-    isPro.value = true;
-    isParticulier.value = false;
-  }
-
-  if (type === 'Particulier') {
-    isParticulier.value = true;
-    isPro.value = false;
-  }
+  isPro.value = type === PROFESSIONNEL;
+  isParticulier.value = type === PARTICULIER;
 
   goToNextStep();
 };
 
 const goToNextStep = () => {
-  step.value += 1;
+    step.value += 1;
 };
 
 const goToPreviousStep = () => {
-  step.value -= 1;
+    step.value -= 1;
 };
 
 // Sauvegarder les données d'information
 const saveInformation = (formData) => {
   information.value = formData;
-  console.log("FORM 1", information.value)
   goToNextStep();
 };
 
 // Sauvegarder les détails de l'événement
 const saveEventDetails = (formData) => {
   eventDetails.value = formData;
-  console.log("FORM 2", eventDetails.value)
-  step.value += 1; // Passer à l'étape suivante
+  goToNextStep();
 };
 
-const saveBesoinAndSendMail = async (formData) => {
-    besoins.value = formData;
-    console.log("FORM 3", eventDetails.value)
-
-    const allDataPro = {
-        information: information.value,
-        eventDetails: eventDetails.value,
-        besoins: besoins.value
-    };
-
-    console.log("ALL DATA PRO", allDataPro)
-
-    try {
-        await axios.post('/api/send-email', allDataPro); // Appel API pour envoyer l'email
-        console.log('Email envoyé avec succès');
-    } catch (error) {
-        console.error('Erreur lors de l\'envoi de l\'email:', error);
-    }
-
-}
-
-
+const handleUpdateStep = (newStep, errors) => {
+  step.value = newStep;
+  apiErrors.value = errors;
+  console.log('UPDATE STEP', apiErrors.value)
+};
 </script>

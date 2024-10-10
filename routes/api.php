@@ -20,4 +20,4 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });
 
-Route::post('/send-email', [MailController::class, 'sendMail']);
+Route::middleware('api.jwt')->post('/send-email', [MailController::class, 'sendMail']);
