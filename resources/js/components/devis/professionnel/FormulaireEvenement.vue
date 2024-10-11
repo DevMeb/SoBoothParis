@@ -1,8 +1,8 @@
 <template>
-  <section class="flex flex-col items-center justify-center w-full bg-color-dark px-8 py-12 lg:py-24">
+  <section class="flex flex-col items-center justify-center min-h-screen w-full bg-color-dark min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
     <h1 class="title_base whitespace-nowrap">Information sur l'évènement</h1>
 
-    <form class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full mt-4" @submit.prevent="submitForm">
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-sm md:gap-base lg:gap-pc w-full" @submit.prevent="submitForm">
       <!-- Première colonne : Lieu de l'événement -->
       <div class="w-full lg:w-5/6 mx-auto">
         <label for="eventLocation" class="p_white">Lieu de l'événement *</label>
@@ -11,9 +11,10 @@
             type="text"
             id="eventLocation"
             v-model="form.eventLocation"
+            placeholder="Exemple: Local, Salle, Chateau ..."
             :class="[
-              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset',
-              errors.eventLocation || apiErrors['eventDetails.eventLocation'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''
+              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic',
+              errors.eventLocation || apiErrors['eventDetails.eventLocation'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : ''
             ]"
           />
           <div v-if="errors.eventLocation || apiErrors['eventDetails.eventLocation']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
@@ -53,11 +54,23 @@
             type="text"
             id="address"
             v-model="form.address"
+            placeholder="Indiquez l'adresse complère du lieu"
+            @input="getAddressSuggestions"
             :class="[
-              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset',
-              errors.address || apiErrors['eventDetails.address'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''
+              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic',
+              errors.address || apiErrors['eventDetails.address'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : ''
             ]"
           />
+          <ul v-if="addressSuggestions.length > 0" class="absolute z-10 bg-white shadow-lg max-h-40 overflow-auto w-full mt-1 address-suggestions">
+            <li
+              v-for="(suggestion, index) in addressSuggestions"
+              :key="index"
+              @click="selectAddress(suggestion)"
+              class="p-2 cursor-pointer hover:bg-gray-200"
+            >
+              {{ suggestion.displayText }}
+            </li>
+          </ul>
           <div v-if="errors.address || apiErrors['eventDetails.address']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
             <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
           </div>
@@ -75,11 +88,23 @@
               type="text"
               id="city"
               v-model="form.city"
+              @input="getCitySuggestions"
+              placeholder="Indiquez la ville de votre événement"
               :class="[
-                'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset',
-                errors.city || apiErrors['eventDetails.city'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''
+                'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic',
+                errors.city || apiErrors['eventDetails.city'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : ''
               ]"
             />
+            <ul v-if="citySuggestions.length > 0" class="absolute z-10 bg-white shadow-lg max-h-40 overflow-auto w-full mt-1 city-suggestions">
+              <li
+                v-for="(suggestion, index) in citySuggestions"
+                :key="index"
+                @click="selectCity(suggestion)"
+                class="p-2 cursor-pointer hover:bg-gray-200"
+              >
+                {{ suggestion.displayText }}
+              </li>
+            </ul>
             <div v-if="errors.city || apiErrors['eventDetails.city']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
               <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
             </div>
@@ -95,16 +120,28 @@
               type="text"
               id="postalCode"
               v-model="form.postalCode"
+              @input="getPostalCodeSuggestions"
+              placeholder="Exemple: 75016"
               :class="[
-                'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset',
-                errors.postalCode || apiErrors['eventDetails.postalCode'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''
+                'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic',
+                errors.postalCode || apiErrors['eventDetails.postalCode'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : ''
               ]"
             />
+            <ul v-if="postalCodeSuggestions.length > 0" class="absolute z-10 bg-white shadow-lg max-h-40 overflow-auto w-full mt-1 postalcode-suggestions">
+              <li
+                v-for="(suggestion, index) in postalCodeSuggestions"
+                :key="index"
+                @click="selectPostalCode(suggestion)"
+                class="p-2 cursor-pointer hover:bg-gray-200"
+              >
+                {{ suggestion.displayText }}
+              </li>
+            </ul>
             <div v-if="errors.postalCode || apiErrors['eventDetails.postalCode']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
               <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
             </div>
           </div>
-          <p class="mt-2 p_white text-red-600" v-if="errors.postalCode">{{ errors.postalCode }}</p>
+          <p class="mt-2 p_white  text-red-600" v-if="errors.postalCode">{{ errors.postalCode }}</p>
           <p class="mt-2 p_white text-red-600" v-if="apiErrors['eventDetails.postalCode']">{{ apiErrors['eventDetails.postalCode'][0] }}</p>
         </div>
       </div>
@@ -117,9 +154,10 @@
             type="number"
             id="guestsNumber"
             v-model="form.guestsNumber"
+            placeholder="Indiquez le nombre d'invité approximatif"
             :class="[
-              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset',
-              errors.guestsNumber || apiErrors['eventDetails.guestsNumber'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''
+              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic',
+              errors.guestsNumber || apiErrors['eventDetails.guestsNumber'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : ''
             ]"
           />
           <div v-if="errors.guestsNumber || apiErrors['eventDetails.guestsNumber']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-7">
@@ -172,7 +210,7 @@
             id="startTime"
             v-model="form.startTime"
             :class="[
-              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset',
+              'mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset ',
               errors.startTime || apiErrors['eventDetails.startTime'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''
             ]"
           />
@@ -208,7 +246,7 @@
       <hr class="w-full border-t-2 border-white md:col-span-2">
 
       <!-- Bouton de soumission -->
-      <div class="md:col-span-2 flex justify-between mt-6">
+      <div class="md:col-span-2 flex justify-between">
         <button @click="$emit('goToPrevious')" type="button" class="button_base">
           < Retour
         </button>
@@ -222,7 +260,7 @@
 </template>
 
 <script setup>
-import { ref } from 'vue';
+import { ref, onMounted, onBeforeUnmount } from 'vue';
 import { defineEmits, defineProps } from 'vue';
 import { ExclamationCircleIcon } from '@heroicons/vue/20/solid';
 
@@ -242,6 +280,10 @@ const form = ref({
   startTime: '',
   endTime: ''
 });
+
+const addressSuggestions = ref([]);
+const citySuggestions = ref([]);
+const postalCodeSuggestions = ref([]);
 
 const errors = ref({});
 
@@ -303,4 +345,122 @@ const submitForm = () => {
     emit('goToNext', form.value);
   }
 };
+
+const getAddressSuggestions = async () => {
+  if (form.value.address.length > 3 || (form.value.city || form.value.postalCode)) {
+    try {
+      const response = await axios.get(`https://api-adresse.data.gouv.fr/search/?q=${form.value.address}&city=${form.value.city}&postcode=${form.value.postalCode}&type=housenumber&limit=5`);
+      
+      console.log(response)
+
+      addressSuggestions.value = response.data.features.map(feature => {
+        const properties = feature.properties;
+
+        return {
+          city: properties.city,
+          postalCode: properties.postcode,
+          street: `${properties.housenumber} ${properties.street}`,
+          displayText: `${properties.housenumber} ${properties.street}, ${properties.city}, ${properties.postcode}`
+        }
+      });
+
+    } catch (error) {
+      console.error('Erreur lors de la récupération des suggestions d\'adresse:', error);
+    }
+  } else {
+    addressSuggestions.value = [];
+  }
+};
+
+const selectAddress = (suggestion) => {
+  form.value.address = suggestion.street;
+  form.value.city = suggestion.city;
+  form.value.postalCode = suggestion.postalCode;
+  addressSuggestions.value = [];
+};
+
+// Fonction pour obtenir les suggestions de ville
+const getCitySuggestions = async () => {
+  if (form.value.city.length > 2) {
+    try {
+      const response = await axios.get(`https://geo.api.gouv.fr/communes?nom=${form.value.city}&fields=nom,codesPostaux&limit=5`);
+      citySuggestions.value = response.data.map(city => {
+        // S'assurer que le tableau codesPostaux existe et a au moins un élément
+        const postalCode = city.codesPostaux && city.codesPostaux.length > 0 ? city.codesPostaux[0] : '';
+        return {
+          nom: city.nom,
+          postalCode: postalCode,
+          displayText: `${city.nom}, ${postalCode}`,  // Construire le texte affiché
+          fullData: city,  // Stocker toutes les données au cas où on en aurait besoin
+        };
+      });
+    } catch (error) {
+      console.error('Erreur lors de la récupération des suggestions de ville:', error);
+    }
+  } else {
+    citySuggestions.value = [];
+  }
+};
+
+// Fonction pour sélectionner une ville
+const selectCity = (suggestion) => {
+  form.value.city = suggestion.nom;
+  form.value.postalCode = suggestion.postalCode; 
+  
+  citySuggestions.value = [];
+};
+
+
+// Fonction pour obtenir les suggestions de code postal
+const getPostalCodeSuggestions = async () => {
+  if (form.value.postalCode.length >= 1) {
+    try {
+      const response = await axios.get(`https://geo.api.gouv.fr/communes?codePostal=${form.value.postalCode}&fields=nom,codesPostaux&limit=5`);
+      console.log(response.data)
+      postalCodeSuggestions.value = response.data.map(commune => {
+        return {
+          city: commune.nom,
+          postalCode: commune.codesPostaux[0],
+          displayText: `${commune.nom} ${commune.codesPostaux[0]}`
+        };
+      });
+    } catch (error) {
+      console.error('Erreur lors de la récupération des codes postaux:', error);
+    }
+  } else {
+    postalCodeSuggestions.value = [];
+  }
+};
+
+// Fonction pour sélectionner un code postal
+const selectPostalCode = (suggestion) => {
+  form.value.postalCode = suggestion.postalCode;
+  form.value.city = suggestion.city;
+
+  // Réinitialiser les suggestions après sélection
+  postalCodeSuggestions.value = [];
+};
+
+// Fonction pour masquer les suggestions lorsqu'on clique en dehors
+const handleClickOutside = (event) => {
+  if (!event.target.closest('.address-suggestions')) {
+    addressSuggestions.value = [];
+  }
+  if (!event.target.closest('.city-suggestions')) {
+    citySuggestions.value = [];
+  }
+  if (!event.target.closest('.postalcode-suggestions')) {
+    postalCodeSuggestions.value = [];
+  }
+};
+
+// Ajouter l'écouteur d'événement lors du montage du composant
+onMounted(() => {
+  document.addEventListener('click', handleClickOutside);
+});
+
+// Retirer l'écouteur d'événement lorsque le composant est démonté
+onBeforeUnmount(() => {
+  document.removeEventListener('click', handleClickOutside);
+});
 </script>

@@ -1,5 +1,5 @@
 <template>
-  <section class="flex flex-col items-center justify-center w-full bg-color-dark px-8 py-12 lg:py-24">
+  <section class="flex flex-col items-center justify-center min-h-screen w-full bg-color-dark px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
 
     <div v-if="errorSendMail" class="w-full lg:w-1/2 rounded-md bg-red-50 p-4 mb-12">
       <div class="flex">
@@ -19,9 +19,9 @@
 
     <h1 class="title_base">Quels sont vos besoins pour cet événement ? Dites-nous tout !</h1>
 
-    <form class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full mt-4" @submit.prevent="submitForm">
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-sm md:gap-base lg:gap-pc w-full" @submit.prevent="submitForm">
       <!-- Prestation souhaitée (select) -->
-      <div class="w-full lg:w-5/6 mx-auto">
+      <div class="w-full lg:w-5/6 lg:ml-0 mx-auto">
         <label for="service" class="p_white">Prestation souhaitée *</label>
         <div class="relative">
           <select
@@ -44,7 +44,7 @@
       </div>
 
       <!-- Objectif de l'animation (select) -->
-      <div class="w-full lg:w-5/6 mx-auto">
+      <div class="w-full lg:w-5/6 lg:mr-0 mx-auto">
         <label for="objective" class="p_white">Objectif de l'animation *</label>
         <div class="relative">
           <select
@@ -73,15 +73,16 @@
       </div>
 
       <!-- Budget -->
-      <div class="w-full lg:w-5/6 mx-auto">
+      <div class="w-full lg:w-5/6 lg:ml-0 mx-auto">
         <label for="budget" class="p_white">Budget *</label>
         <div class="relative">
           <input
             type="number"
             v-model="formData.budget"
+            placeholder="Exemple: 1500 €"
             id="budget"
-            class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-            :class="errors.budget || apiErrors['besoins.budget'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''"
+            class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+            :class="errors.budget || apiErrors['besoins.budget'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : ''"
           />
           <div v-if="errors.budget || apiErrors['besoins.budget']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-7">
             <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -92,7 +93,7 @@
       </div>
 
       <!-- Format souhaité (select) -->
-      <div class="w-full lg:w-5/6 mx-auto">
+      <div class="w-full lg:w-5/6 lg:mr-0 mx-auto">
         <label for="format" class="p_white">Format souhaité *</label>
         <div class="relative">
           <select
@@ -114,15 +115,16 @@
       </div>
 
       <!-- Demande particulière (textarea) -->
-      <div class="w-full lg:px-8 mx-auto md:col-span-2">
+      <div class="w-full mx-auto md:col-span-2">
         <label for="specialRequest" class="p_white">Demande particulière</label>
         <div class="relative">
           <textarea
             id="specialRequest"
             v-model="formData.specialRequest"
+            placeholder="Exemple: Besoin de venir en avance afin de préparer les équipements"
             rows="5"
-            class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-            :class="errors.specialRequest || apiErrors['besoins.specialRequest'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : ''"
+            class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+            :class="errors.specialRequest || apiErrors['besoins.specialRequest'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : ''"
           ></textarea>
           <div v-if="errors.specialRequest || apiErrors['besoins.specialRequest']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
             <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -135,7 +137,7 @@
       <hr class="w-full border-t-2 border-white md:col-span-2">
 
       <!-- Bouton de soumission -->
-      <div class="md:col-span-2 flex justify-between mt-6">
+      <div class="md:col-span-2 flex justify-between">
         <button @click="$emit('goToPrevious')" type="button" class="button_base">
           < Retour
         </button>

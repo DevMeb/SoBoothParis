@@ -1,8 +1,8 @@
 <template>
-    <section class="flex flex-col items-center justify-center w-full bg-color-dark px-8 py-12 lg:py-24">
-      <h1 class="title_base whitespace-nowrap">Et si on discutait ensemble ?</h1>
+    <section class="flex flex-col items-center justify-center bg-color-dark w-full min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
+      <h1 class="title_base">Et si on discutait ?</h1>
   
-      <div class="flex flex-col my-12 px-1 md:px-4 lg:px-8 space-y-8 font-normal">
+      <div class="flex flex-col gap-y-sm md:gap-y-base lg:gap-y-pc font-normal">
         <p class="p_white">
           Vous cherchez une animation unique pour votre événement ? 
           Notre équipe d’experts est à votre disposition pour vous accompagner tout au long du projet !
@@ -13,17 +13,18 @@
         </p>
       </div>
   
-      <form class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full" @submit.prevent="submitForm">
+      <form class="grid grid-cols-1 md:grid-cols-2 gap-sm md:gap-base lg:gap-pc w-full" @submit.prevent="submitForm">
           <!-- Champ Prénom -->
-          <div class="w-full lg:w-5/6 mx-auto">
+          <div class="w-full mx-auto lg:w-5/6 lg:ml-0">
               <label for="firstName" class="p_white">Prénom *</label>
               <div class="relative">
                   <input
                       type="text"
                       id="firstName"
                       v-model="form.firstName"
-                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-                      :class="[errors.firstName || apiErrors['information.firstName'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : '']"
+                      placeholder="Indiquez votre nom complet"
+                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+                      :class="[errors.firstName || apiErrors['information.firstName'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                   />
                   <div v-if="errors.firstName || apiErrors['information.firstName']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                       <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -34,15 +35,16 @@
           </div>
       
           <!-- Champ Nom -->
-          <div class="w-full lg:w-5/6 mx-auto">
+          <div class="w-full lg:w-5/6 mx-auto lg:mr-0">
               <label for="lastName" class="p_white">Nom *</label>
               <div class="relative">
                   <input
                       type="text"
                       id="lastName"
                       v-model="form.lastName"
-                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-                      :class="[errors.lastName || apiErrors['information.lastName'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : '']"
+                      placeholder="Indiquez votre prénom"
+                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+                      :class="[errors.lastName || apiErrors['information.lastName'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                   />
                   <div v-if="errors.lastName || apiErrors['information.lastName']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                       <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -53,15 +55,16 @@
           </div>
       
           <!-- Champ Email -->
-          <div class="w-full lg:w-5/6 mx-auto">
+          <div class="w-full lg:w-5/6 mx-auto lg:ml-0">
               <label for="email" class="p_white">Email *</label>
               <div class="relative">
                   <input
                       type="email"
                       id="email"
                       v-model="form.email"
-                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-                      :class="[errors.email || apiErrors['information.email'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : '']"
+                      placeholder="Indiquez votre email"
+                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+                      :class="[errors.email || apiErrors['information.email'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                   />
                   <div v-if="errors.email || apiErrors['information.email']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                       <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -72,15 +75,16 @@
           </div>
       
           <!-- Champ Numéro de téléphone -->
-          <div class="w-full lg:w-5/6 mx-auto">
+          <div class="w-full lg:w-5/6 mx-auto lg:mr-0">
               <label for="phone" class="p_white">Numéro de téléphone *</label>
               <div class="relative">
                   <input
                       type="tel"
                       id="phone"
                       v-model="form.phone"
-                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-                      :class="[errors.phone || apiErrors['information.phone'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : '']"
+                      placeholder="Ajoutez votre numéro pour vous contacter"
+                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+                      :class="[errors.phone || apiErrors['information.phone'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                   />
                   <div v-if="errors.phone || apiErrors['information.phone']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                       <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -91,15 +95,16 @@
           </div>
       
           <!-- Champ Nom de l'établissement -->
-          <div class="w-full lg:w-5/6 mx-auto">
+          <div class="w-full lg:w-5/6 mx-auto lg:ml-0">
               <label for="institutionName" class="p_white">Nom de l'établissement *</label>
               <div class="relative">
                   <input
                       type="text"
                       id="institutionName"
                       v-model="form.institutionName"
-                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-                      :class="[errors.institutionName || apiErrors['information.institutionName'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : '']"
+                      placeholder="Indiquez le nom de votre entreprise"
+                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+                      :class="[errors.institutionName || apiErrors['information.institutionName'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                   />
                   <div v-if="errors.institutionName || apiErrors['information.institutionName']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                       <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -110,15 +115,16 @@
           </div>
       
           <!-- Champ Fonction -->
-          <div class="w-full lg:w-5/6 mx-auto">
+          <div class="w-full lg:w-5/6 mx-auto lg:mr-0">
               <label for="role" class="p_white whitespace-nowrap">Fonction au sein de l'établissement *</label>
               <div class="relative">
                   <input
                       type="text"
                       id="role"
                       v-model="form.role"
-                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset"
-                      :class="[errors.role || apiErrors['information.role'] ? 'ring-red-300 focus:ring-red-500 text-red-900' : '']"
+                      placeholder="Exemple: Directeur, RH ..."
+                      class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
+                      :class="[errors.role || apiErrors['information.role'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900  ' : '']"
                   />
                   <div v-if="errors.role || apiErrors['information.role']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                       <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
@@ -131,7 +137,7 @@
           <hr class="w-full border-t-2 border-white md:col-span-2">
       
           <!-- Bouton de soumission -->
-          <div class="md:col-span-2 flex justify-between mt-6">
+          <div class="md:col-span-2 flex justify-between">
               <button @click="$emit('goToPrevious')" type="button" class="button_base">
                   < Retour
               </button>

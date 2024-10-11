@@ -30,6 +30,7 @@
                 @yield('content')
             </main>
 
+            @if (Route::currentRouteName() !== 'devis')
             <footer>
                 <footer-component>
                     <template v-slot:social-icons>
@@ -75,7 +76,7 @@
                     </template>
                 </footer-component>
             </footer>
-            
+            @endif
         </div>
     </body>
 </html>

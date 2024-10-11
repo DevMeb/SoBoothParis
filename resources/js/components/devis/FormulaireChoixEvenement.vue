@@ -1,5 +1,5 @@
 <template>
-    <section class="flex flex-col items-center justify-center bg-color-dark w-full px-12 py-24 lg:p-48 gap-y-8">
+    <section class="flex flex-col items-center justify-center bg-color-dark w-full min-h-screen px-sm gap-y-sm md:px-md md:gap-y-base lg:px-lg lg:gap-y-pc">
         <h1 class="title_base text-white font-bold text-center">
             Veuillez choisir votre type d'évènement
         </h1>
