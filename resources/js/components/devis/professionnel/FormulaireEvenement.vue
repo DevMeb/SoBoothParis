@@ -410,7 +410,6 @@ const selectCity = (suggestion) => {
   citySuggestions.value = [];
 };
 
-
 // Fonction pour obtenir les suggestions de code postal
 const getPostalCodeSuggestions = async () => {
   if (form.value.postalCode.length >= 1) {

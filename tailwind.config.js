@@ -8,6 +8,7 @@ export default {
   theme: {
     extend: {
       screens: {
+        'nav-dropdown': '870px',
         'md': '820px',
         'lg': '1440px'
       },

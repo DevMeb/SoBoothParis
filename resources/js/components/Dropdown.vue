@@ -45,7 +45,7 @@ const getIcon = (iconName) => {
               :href="item.href"
                 :class="[
                   active ? 'hover:bg-black/30' : '',
-                  'text-white group flex w-full items-center rounded-md px-2 py-2 text-sm',
+                  'group flex w-full items-center rounded-md px-2 py-2 p_white',
                 ]"
               >
                 <template v-if="icons && icons.length > index">

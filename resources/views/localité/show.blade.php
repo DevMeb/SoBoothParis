@@ -4,18 +4,25 @@
 
 @section('content')
 
-<section class="section_base">
+<section class="section_base_padding_bottom">
     <img
-        class="pt-8"
-        src="{{ asset('images/accueil/bannieres/mobile.png') }}"
+        class="rounded-xl"
+        src="{{ Storage::url($localité->image) }}"
         alt="Location Photobooth"
     />
-    <h1 class="title_base">{{ $localité->title1 }}</h1>
+</section>
 
-    <div class="flex flex-col gap-y-14">
+<section class="section_base bg-color-dark z-[12]">
+    <h2 class="title_base leading-7">{{ $localité->title1 }}</h2>
+
+    <div class="flex flex-col lg:flex-row gap-20">
         <div class="flex flex-col">
             <div class="relative w-full h-auto">
-                <img src="{{ asset('images/cards/bornes/base/mobile/1.png') }}" alt="Photobooth">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/base/pc/1.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/base/tablet/1.png') }}">
+                    <img src="{{ asset('images/cards/bornes/base/mobile/1.png') }}" alt="Photobooth">
+                </picture>
                 <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
                     En savoir +
                 </button>
@@ -24,7 +31,11 @@
     
         <div class="flex flex-col">
             <div class="relative w-full h-auto">
-                <img src="{{ asset('images/cards/bornes/base/mobile/2.png') }}" alt="Photobooth">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/base/pc/2.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/base/tablet/2.png') }}">
+                    <img src="{{ asset('images/cards/bornes/base/mobile/2.png') }}" alt="Mirroir magique">
+                </picture>
                 <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
                     En savoir +
                 </button>
@@ -33,7 +44,11 @@
     
         <div class="flex flex-col">
             <div class="relative w-full h-auto">
-                <img src="{{ asset('images/cards/bornes/base/mobile/3.png') }}" alt="Photobooth">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/base/pc/3.png') }}">
+                    <source media="(min-width: 820px)" srcset="{{ asset('images/cards/bornes/base/tablet/3.png') }}">
+                    <img src="{{ asset('images/cards/bornes/base/mobile/3.png') }}" alt="360 vidéo booth">
+                </picture>
                 <button class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white text-black button_base z-10 whitespace-nowrap">
                     En savoir +
                 </button>
@@ -41,12 +56,12 @@
         </div>
     </div>
 
+    <button class="button_base lg:mt-10">Faire un devis</button>
 </section>
 
-<section class="section_base mt-16 py-16 bg-color-dark">
-    <button class="button_base">Faire un devis</button>
-
+<section class="section_base bg-color-dark relative z-[12]">
     <h2 class="title_base">{{ $localité->title2 }}</h2>
+    <!-- <dynamic-title title="Location Photobooth"></dynamic-title> -->
     <p class="p_white">{{ $localité->text1 }}</p>
     <p class="p_white">{{ $localité->text2 }}</p>
     <p class="p_white">{{ $localité->text3 }}</p>
@@ -72,33 +87,58 @@
         </div>
     </div>
 
-    <div class="flex flex-col items-center justify-center p-6 gap-y-6 border-4 border-white rounded-3xl">
-        <img src="{{ asset('images/icones/confetis/mobile.png') }}" alt="Baguette magique" />
+    <div class="flex flex-col items-center justify-center p-sm md:p-md gap-y-sm md:gap-y-base lg:gap-y-pc border-4 border-white rounded-3xl">
         
-        <h2 class="title_base">Pourquoi choisir une borne photo pour vos événements ?</h2>
+        <div class="flex flex-col items-center jusitfy-center lg:flex-row lg:flex-row-reverse">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/confetis/pc.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/icones/confetis/tablet.png') }}">
+                <img src="{{ asset('images/icones/confetis/mobile.png') }}" alt="Confettis icone" />
+            </picture>
+            
+            <h2 class="title_base text-white lg:max-w-[600px]">Pourquoi choisir une borne photo pour vos événements ?</h2> 
+        </div>
+        
         
         <p class="p_white">
             {{ $localité->text4 }}
         </p>
 
-        <button class="button_base">Faire un devis</button>
+        <button class="button_base my-12 md:my-8">Faire un devis</button>
     </div>
 </section>
 
-<section class="section_base mt-16">
-    <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-        <img src="{{ asset('images/evenements/mobile/1.png') }}" alt="Baguette magique" />
-        <h3 class="title_base text-white text-xl">Photobooth Mariage</h3>
-        <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+<picture>
+    <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/bleu/bas/pc.png') }}">
+    <source media="(min-width: 820px)" srcset="{{ asset('images/vagues/bleu/bas/tablet.png') }}">
+    <img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-16 lg:-mt-36 w-full relative z-[11]" />
+</picture>
+
+<section class="section_base">
+    <div class="grid grid-cols-1 gap-12 lg:gap-xl md:grid-cols-2">
+        <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/1.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/evenements/tablet/1.png') }}">
+                <img src="{{ asset('images/evenements/mobile/1.png') }}" alt="Photobooth mariage" />
+            </picture>
+            <h3 class="title_base text-white text-xl">Photobooth Mariage</h3>
+            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+        </div>
+        <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
+            <picture>
+                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/2.png') }}">
+                <source media="(min-width: 820px)" srcset="{{ asset('images/evenements/tablet/2.png') }}">
+                <img src="{{ asset('images/evenements/mobile/2.png') }}" alt="Photobooth anniversaire" />
+            </picture>
+            <h3 class="title_base text-white text-xl">Photobooth Anniversaire</h3>
+            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+        </div>
     </div>
-    <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-        <img src="{{ asset('images/evenements/mobile/2.png') }}" alt="Baguette magique" />
-        <h3 class="title_base text-white text-xl">Photobooth Anniversaire</h3>
-        <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
-    </div>
+    
 </section>
 
-<section class="section_base mt-16">
+<section class="section_base">
     <h2 class="title_base">{{ $localité->title3 }}</h2>
     <p class="p_base">
         So Booth Paris transforme chaque photobooth en œuvre d'art personnalisée ! Oubliez les filtres génériques et plongez dans un monde
@@ -120,34 +160,43 @@
 
 </section>
 
-<section class="section_base mt-16">
+<!-- Vidéos -->
+<section class="section_base">
     <h2 class="title_base">{{ $localité->title4 }}</h2>
     <p class="p_base">
         {{ $localité->text5 }}
     </p>
 
-    <video class="" autoplay loop muted>
-        <source src="{{ asset('vidéos/mobile/1.mp4') }}" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-    <video class="" autoplay loop muted>
-        <source src="{{ asset('vidéos/mobile/2.mp4') }}" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-    <video class="" autoplay loop muted>
-        <source src="{{ asset('vidéos/mobile/3.mp4') }}" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-    <video class="" autoplay loop muted>
-        <source src="{{ asset('vidéos/mobile/4.mp4') }}" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-    <button class="button_base">Estimer mon prix</button>
-
+    <div class="flex flex-col lg:flex-row jusitfy-center items-center gap-lg">
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/1.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/1.mp4') }}" type="video/mp4">
+            <source src="{{ asset('videos/mobile/1.mp4') }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/2.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/2.mp4') }}" type="video/mp4">
+            <source src="{{ asset('videos/mobile/2.mp4') }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/3.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/3.mp4') }}" type="video/mp4">
+            <source src="{{ asset('videos/mobile/3.mp4') }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    
+        <video autoplay loop muted>
+            <source media="(min-width: 1440px)" src="{{ asset('videos/pc/4.mp4') }}" type="video/mp4">
+            <source media="(min-width: 820px)" src="{{ asset('videos/tablet/4.mp4') }}" type="video/mp4">
+            <source src="{{ asset('videos/mobile/4.mp4') }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    
 </section>
 
 <avis></avis>

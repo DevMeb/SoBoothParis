@@ -4,8 +4,8 @@
   
   const props = defineProps(['currentRoute', 'user'])
 
+  
   const navigation = [
-      { name: 'Tarifs', href: '/tarifs', routeName: 'tarif' },
       { name: 'Localité', href: '/localité', routeName: 'localité' },
       { name: 'Blog', href: '/blog', routeName: 'blog' },
       { name: 'FAQ', href: '/faq', routeName: 'faq' }
@@ -55,7 +55,7 @@
 
         <div class="relative flex h-24 items-center justify-between">
 
-          <div class="absolute inset-y-0 right-0 flex items-center md:hidden">
+          <div class="absolute inset-y-0 right-0 flex items-center nav-dropdown:hidden">
             <DisclosureButton class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
               <span class="absolute -inset-0.5" />
               <span class="sr-only">Open main menu</span>
@@ -67,10 +67,10 @@
           <div class="flex flex-1 items-center justify-between"> <!-- Remove because logo too big sm:items-stretch -->
             <div class="flex flex-shrink-0 items-center gap-x-8">
               <img class="" src="/public/images/logos/white/mobile/big.png" alt="Icone SoBoothParis" />
-              <button class="md:hidden font-coolvetica rounded-md text-white bg-color-blue-sky px-2.5 py-1 text-xl shadow-bottom">Faire un devis</button>
+              <button class="nav-dropdown:hidden button_base">Faire un devis</button>
             </div>
             
-            <div class="hidden md:ml-6 md:block">
+            <div class="hidden md:ml-6 nav-dropdown:block">
               <div class="flex space-x-2 items-center">
 
                 <template v-if="!user">
@@ -81,7 +81,7 @@
                       :key="item.name" 
                       :href="item.href" 
                       :class="[
-                        currentRoute.substring(0, currentRoute.lastIndexOf('.')) === item.routeName ? 'bg-color-button' : '',
+                        currentRoute.substring(0, currentRoute.lastIndexOf('.')) === item.routeName ? 'bg-color-blue-sky' : '',
                           'rounded-md px-3 py-2 text-base font-medium text-white hover:bg-black/30'
                       ]" 
                       :aria-current="currentRoute === item.routeName ? 'page' : undefined"
@@ -89,7 +89,7 @@
                       {{ item.name }}
                   </a>
   
-                  <a :href="devisRoute" class="button_base">Faire un devis</a>  
+                  <a :href="devisRoute" class="md:px-3 md:py-2 md:text-2xl md:rounded-xl button_base">Faire un devis</a>  
                 </template>
                 <template v-else>
                   <a v-for="item in navigationAdmin" 
@@ -114,7 +114,7 @@
 
       </div>
   
-      <DisclosurePanel class="md:hidden">
+      <DisclosurePanel class="nav-dropdown:hidden">
         <div class="space-y-1 px-2 pb-3 pt-2">
           <DropdownMobile name="Locations" :items="itemsLocations" :icons="iconsLocations" />
           <DropdownMobile name="Nos Bornes" :items="itemsBornes" :icons="iconsBornes" />
