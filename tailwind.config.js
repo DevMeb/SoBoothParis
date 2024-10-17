@@ -38,6 +38,7 @@ export default {
         'color-blue-light': '#0085FC',
         'color-purple': '#AA2AAE',
         'color-white': '#f2f2f2',
+        'color-green': '#56cf22',
       },
       fontSize: {
         'title_mobile': '26.6666px',
