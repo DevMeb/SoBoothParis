@@ -46,14 +46,25 @@
 
     <FormulaireOptions
       v-if="step === 4"
-      :borne="borneSelected"
-      :formule="formuleSelected"
+      :borne="currentBorne"
+      :formule="currentFormule"
+      :cart="cart"
       :eventDetails="eventDetailsParticulier"
-      @goToNext="goToOffer" 
+      @goToNext="goToOffreFromOptions" 
     />
 
     <FormulaireOffre 
       v-if="step === 5"
+      :borne="currentBorne"
+      :formule="currentFormule"
+      :cart="cart"
+      @borneAdded="handleNewBorneOffer"
+      @goToNext="goToContactFromOffre"
+    />
+
+    <FormulaireContact 
+      v-if="step === 6"
+      :apiErrors="apiErrors"
       :cart="cart"
     />
 
@@ -62,12 +73,12 @@
 </template>
 
 <script setup>
-import { ref } from 'vue';
+import { ref, computed } from 'vue';
 
 // Importer les composants enfants
 import FormulaireChoixEvenement from './FormulaireChoixEvenement.vue';
 import { FormulaireInformation, FormulaireEvenementPro, FormulaireBesoin, RemerciementPro } from './professionnel';
-import { FormulaireEvenementParticulier, FormulaireBornes, FormulaireOptions, FormulaireOffre } from './particulier';
+import { FormulaireEvenementParticulier, FormulaireBornes, FormulaireOptions, FormulaireOffre, FormulaireContact } from './particulier';
 
 const props = defineProps({
   jwtToken: String,
@@ -86,8 +97,6 @@ const eventDetails = ref({});
 
 //Particulier data
 const eventDetailsParticulier = ref({});
-const borneSelected = ref({});
-const formuleSelected = ref({});
 
 const PROFESSIONNEL = 'Professionel';
 const PARTICULIER = 'Particulier';
@@ -130,18 +139,46 @@ const saveEventDetailsParticulier = (formData) => {
   goToNextStep();
 };
 
-const handleSelectedBorneAndFormule = (borneAndFormule) => {
-  const { borne, formule } = borneAndFormule;
+// Cart pour contenir plusieurs bornes
+const cart = ref([]); // Le cart est un tableau d'objets contenant des bornes, formules, options et packs.
 
-  borneSelected.value = borne;
-  formuleSelected.value = formule
+// Sélectionne la borne courante
+const currentBorne = computed(() => {
+  return cart.value[cart.value.length - 1].borne; // La dernière borne ajoutée dans le cart.
+});
+
+// Sélectionne la formule courante
+const currentFormule = computed(() => {
+  return cart.value[cart.value.length - 1].formule; // La dernière formule ajoutée dans le cart.
+});
+
+const handleSelectedBorneAndFormule = (borneAndFormule) => {
+  cart.value.push({
+    borne: borneAndFormule.borne,
+    formule: borneAndFormule.formule,
+    options: [],
+    packs: []
+  });
   
   goToNextStep();
 };
 
-const cart = ref({})
-const goToOffer = (cartData) => {
-  cart.value = cartData
+// Gérer l'ajout d'une borne dans FormulaireOffre
+const handleNewBorneOffer = (newBorne) => {
+  cart.value.push(newBorne); // Ajoute la nouvelle borne offerte dans le cart
+  step.value = 4; // Retour à l'étape FormulaireOptions
+};
+
+const goToOffreFromOptions = (updatedCart) => {
+  cart.value = updatedCart
+  if (cart.value.length === 2) {
+    step.value = 6
+  } else {
+    goToNextStep()
+  }
+}
+
+const goToContactFromOffre = () => {
   goToNextStep()
 }
 
