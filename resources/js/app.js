@@ -1,7 +1,9 @@
 import "./bootstrap";
 
 import { createApp } from "vue";
+import { createPinia } from 'pinia'
 
+const pinia = createPinia()
 const app = createApp({});
 
 import * as imagesComponents from './components/images';
@@ -71,7 +73,7 @@ app.component("avis", Avis);
 app.component("faq", Faq);
 app.component("select-image", SelectImage);
 
-
+app.use(pinia)
 app.mount("#app");
 
 /** Caroussel for locality **/

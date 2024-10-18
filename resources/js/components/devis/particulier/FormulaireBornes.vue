@@ -45,7 +45,7 @@
             @click="selectBorne(borne)"
             :class="[
             'p_white text-xs md:text-xl py-4 px-4 rounded-full transition-all duration-300 font-sf-pro-display',
-            selectedBorne === borne.name ? 'bg-color-blue-sky text-white' : 'text-color-black'
+            selectedBorne.name === borne.name ? 'bg-color-blue-sky text-white' : 'text-color-black'
             ]"
         >
             {{ borne.name }}
@@ -60,7 +60,7 @@
               :key="index"
               class="flex flex-col"
             >
-              <div @click="handleSelectBorneAndFormule(selectedBorne, formule)" class="relative w-full h-auto cursor-pointer relative">
+              <div @click="addBorneAndFormuleToCart(selectedBorne, formule)" class="relative w-full h-auto cursor-pointer relative">
                 
                 <div v-if="index > 1"  class="
                     absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2
@@ -100,21 +100,26 @@
                       'w-4/6 mt-4 py-1 px-4 rounded-md transition-all duration-300 mb-6',
                       index < 2 ? 'bg-black text-white' : 'bg-white text-black'
                     ]"
-                    @click.stop="handleSelectBorneAndFormule(selectedBorne, formule)"
+                    @click.stop="addBorneAndFormuleToCart(selectedBorne, formule)"
                   >
                     Choisir
                   </button>
                 </div>
               </div> 
             </div>
-          </div>                    
+        </div>                    
     </section>
 </template>
   
 <script setup>
-  import { ref, computed, defineEmits } from 'vue';
+  import { ref, computed } from 'vue';
+
+  import { useCartStore } from '@/devis/particulier/stores/cart'
+
+  const cartStore = useCartStore()
+  const { addBorne } = cartStore
   
-  const emit = defineEmits(['selectedBorneAndFormule']);  
+  const emit = defineEmits(['goToNext']);  
 
     const bornes = [
         {
@@ -125,7 +130,7 @@
             alt: "Photobooth",
             formules: [
                 { 
-                    name: "Formule Essential (3 heures)", 
+                    name: "Formule Essential", 
                     pcImage: 'images/devis/bornes/photobooth/formules/essential/pc/1.png', 
                     mobileImage: 'images/devis/bornes/photobooth/formules/essential/mobile/1.png',
                     duree: 3,
@@ -133,7 +138,7 @@
                     discountPrice: 229,
                 },
                 { 
-                    name: "Formule Golden (4 heures)", 
+                    name: "Formule Golden", 
                     pcImage: 'images/devis/bornes/photobooth/formules/golden/pc/1.png', 
                     mobileImage: 'images/devis/bornes/photobooth/formules/golden/mobile/1.png',
                     duree: 4,
@@ -141,7 +146,7 @@
                     discountPrice: 249,
                 },
                 { 
-                    name: "Formule Prestique (5 heures)",
+                    name: "Formule Prestique",
                     pcImage: 'images/devis/bornes/photobooth/formules/prestige/pc/1.png',
                     mobileImage: 'images/devis/bornes/photobooth/formules/prestige/mobile/1.png',
                     duree: 5,
@@ -158,7 +163,7 @@
             alt: "Miroir Magique",
             formules: [
                 { 
-                    name: "Formule Essential (3 heures)",
+                    name: "Formule Essential",
                     pcImage: 'images/devis/bornes/miroir/formules/essential/pc/1.png',
                     mobileImage: 'images/devis/bornes/miroir/formules/essential/mobile/1.png',
                     price: 499,
@@ -166,7 +171,7 @@
                     duree: 3,
                 },
                 { 
-                    name: "Formule Golden (4 heures)",
+                    name: "Formule Golden",
                     pcImage: 'images/devis/bornes/miroir/formules/golden/pc/1.png',
                     mobileImage: 'images/devis/bornes/miroir/formules/golden/mobile/1.png',
                     price: 549,
@@ -174,7 +179,7 @@
                     duree: 4,
                 },
                 { 
-                    name: "Formule Prestique (5 heures)",
+                    name: "Formule Prestique",
                     pcImage: 'images/devis/bornes/miroir/formules/prestige/pc/1.png',
                     mobileImage: 'images/devis/bornes/miroir/formules/prestige/mobile/1.png',
                     price: 599,
@@ -184,14 +189,14 @@
             ]
         },
         {
-            name: "360 Vidéo Booth",
+            name: "360 Vidéobooth",
             pcImage: 'images/devis/bornes/360video/pc/1.png',
             tabletImage: 'images/devis/bornes/360video/tablet/1.png',
             mobileImage: 'images/devis/bornes/360video/mobile/1.png',
             alt: "360 Vidéo Booth",
             formules: [
                 { 
-                    name: "Formule Essential (3 heures)",
+                    name: "Formule Essential",
                     pcImage: 'images/devis/bornes/360video/formules/essential/pc/1.png',
                     mobileImage: 'images/devis/bornes/360video/formules/essential/mobile/1.png',
                     price: 369,
@@ -199,7 +204,7 @@
                     discountPrice: 229,
                 },
                 { 
-                    name: "Formule Golden (4 heures)",
+                    name: "Formule Golden",
                     pcImage: 'images/devis/bornes/360video/formules/golden/pc/1.png',
                     mobileImage: 'images/devis/bornes/360video/formules/golden/mobile/1.png',
                     price: 449,
@@ -207,7 +212,7 @@
                     duree: 4,
                 },
                 { 
-                    name: "Formule Prestique (5 heures)",
+                    name: "Formule Prestique",
                     pcImage: 'images/devis/bornes/360video/formules/prestige/pc/1.png',
                     mobileImage: 'images/devis/bornes/360video/formules/prestige/mobile/1.png',
                     price: 499,
@@ -225,7 +230,6 @@
     };
 
     const getFormulesForSelectedBorne = computed(() => {
-      console.log('ICI')
       const borne = bornes.find(b => b.name === selectedBorne.value.name);
       return borne ? borne.formules : null;
     });
@@ -236,11 +240,15 @@
     return `${baseUrl}/${path}`;
     };
 
-    const handleSelectBorneAndFormule = (borneSelected, formuleSelected) => {  
-      emit('selectedBorneAndFormule', { 
+    const addBorneAndFormuleToCart = (borneSelected, formuleSelected) => {  
+      addBorne({ 
         borne: borneSelected,
-        formule: formuleSelected 
+        formule: formuleSelected,
+        options: [],
+        packs: []
       });
+
+      emit('goToNext')
     };
 </script>
   

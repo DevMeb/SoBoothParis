@@ -5,30 +5,27 @@
   <!-- Scénario pour professionnel -->
   <template v-if="isPro">
     
-    <FormulaireInformation v-show="step === 2" 
-      :apiErrors="apiErrors" 
-      @goToNext="saveInformation" 
-      @goToPrevious="goToPreviousStep" 
+    <FormulaireInformation 
+      v-if="step === 2" 
+      @goToNext="goToNextStep" 
+      @goToPrevious="goToPreviousStep"
     />
     
-    <FormulaireEvenementPro v-show="step === 3" 
-      :apiErrors="apiErrors" 
-      @goToNext="saveEventDetails" 
+    <FormulaireEvenementPro 
+      v-if="step === 3" 
+      @goToNext="goToNextStep" 
       @goToPrevious="goToPreviousStep" 
     />
     
     <FormulaireBesoin
-      v-show="step === 4"
-      :apiErrors="apiErrors"
-      :information="information" 
-      :eventDetails="eventDetails" 
+      v-if="step === 4"
       :jwtToken="jwtToken" 
       @goToNext="goToNextStep" 
       @goToPrevious="goToPreviousStep" 
       @updateStep="handleUpdateStep"
     />    
 
-    <RemerciementPro v-show="step === 5" />
+    <RemerciementPro v-if="step === 5" />
   </template>
   
   <template v-if="isParticulier">
@@ -41,20 +38,25 @@
 
     <FormulaireBornes
       v-if="step === 3"
-      @selectedBorneAndFormule="handleSelectedBorneAndFormule"
+      @goToNext="goToNextStep"
     />
 
     <FormulaireOptions
       v-if="step === 4"
-      :borne="borneSelected"
-      :formule="formuleSelected"
       :eventDetails="eventDetailsParticulier"
-      @goToNext="goToOffer" 
+      @goToNext="goToOffreOrContact" 
     />
 
     <FormulaireOffre 
       v-if="step === 5"
-      :cart="cart"
+      @goToOptions="goToOptions"
+      @goToNext="goToNextStep"
+    />
+
+    <FormulaireContact 
+      v-if="step === 6"
+      :apiErrors="apiErrors"
+      :eventDetails="eventDetailsParticulier"
     />
 
   </template>
@@ -67,7 +69,14 @@ import { ref } from 'vue';
 // Importer les composants enfants
 import FormulaireChoixEvenement from './FormulaireChoixEvenement.vue';
 import { FormulaireInformation, FormulaireEvenementPro, FormulaireBesoin, RemerciementPro } from './professionnel';
-import { FormulaireEvenementParticulier, FormulaireBornes, FormulaireOptions, FormulaireOffre } from './particulier';
+import { FormulaireEvenementParticulier, FormulaireBornes, FormulaireOptions, FormulaireOffre, FormulaireContact } from './particulier';
+
+import { useCartStore } from '@/devis/particulier/stores/cart';
+import { storeToRefs } from 'pinia';
+
+const cartStore = useCartStore();
+
+const { cart } = storeToRefs(cartStore);
 
 const props = defineProps({
   jwtToken: String,
@@ -77,17 +86,11 @@ const props = defineProps({
 const step = ref(1);
 const isPro = ref(false);
 const isParticulier = ref(false);
-const apiErrors = ref({});
 const libelleEvent = ref('');
 
-// Pro data
-const information = ref({});
-const eventDetails = ref({});
 
 //Particulier data
 const eventDetailsParticulier = ref({});
-const borneSelected = ref({});
-const formuleSelected = ref({});
 
 const PROFESSIONNEL = 'Professionel';
 const PARTICULIER = 'Particulier';
@@ -108,41 +111,21 @@ const goToPreviousStep = () => {
     step.value -= 1;
 };
 
-// PRO
-const saveInformation = (formData) => {
-  information.value = formData;
-  goToNextStep();
-};
-
-const saveEventDetails = (formData) => {
-  eventDetails.value = formData;
-  goToNextStep();
-};
-
-const handleUpdateStep = (newStep, errors) => {
+const handleUpdateStep = (newStep) => {
   step.value = newStep;
-  apiErrors.value = errors;
 };
 
-//Particulier
-const saveEventDetailsParticulier = (formData) => {
-  eventDetailsParticulier.value = formData;
-  goToNextStep();
-};
-
-const handleSelectedBorneAndFormule = (borneAndFormule) => {
-  const { borne, formule } = borneAndFormule;
-
-  borneSelected.value = borne;
-  formuleSelected.value = formule
-  
-  goToNextStep();
-};
-
-const cart = ref({})
-const goToOffer = (cartData) => {
-  cart.value = cartData
-  goToNextStep()
+const goToOptions = () => {
+  step.value = 4
 }
 
+const goToOffreOrContact = () => {
+  //Si j'ai deux bornes dans le cart on va vers le formulaire de contact
+  if (cart.value.length === 2) {
+    step.value = 6
+  } else {
+    //Sinon on va faire le formulaire d'offre
+    step.value = 5
+  }
+}
 </script>

@@ -5,12 +5,15 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Mail;
 use App\Mail\RecapitulatifEmail;
+use Exception;
 
 class MailController extends Controller
 {
     public function sendMail(Request $request)
-    {
-        $validatedData = $request->validate([ 
+{
+    try {
+        // Validation des données
+        $validatedData = $request->validate([
             'information.firstName' => 'required|string|max:255',
             'information.lastName' => 'required|string|max:255',
             'information.email' => 'required|email|max:255',
@@ -39,7 +42,6 @@ class MailController extends Controller
             'date_format' => 'Le champ :attribute doit être une heure valide (format : HH:MM).',
             'after' => 'Le champ :attribute doit être postérieur à l\'heure de début.',
         ], [
-            // Attributs personnalisés pour chaque champ
             'information.firstName' => 'prénom',
             'information.lastName' => 'nom',
             'information.email' => 'adresse e-mail',
@@ -62,14 +64,37 @@ class MailController extends Controller
             'besoins.budget' => 'budget',
             'besoins.format' => 'format souhaité',
         ]);
-        
+
         // Envoi de l'email avec les données du formulaire
-        try {
-            Mail::to('mehdi-mebarki@live.fr')->send(new RecapitulatifEmail($validatedData));
-            return response()->json(['message' => 'Email envoyé avec succès']);
-        } catch (\Exception $e) {
-            // Capture des erreurs d'envoi d'email
-            return response()->json(['error' => 'Une erreur est survenue lors de l\'envoi de l\'email. Veuillez réessayer plus tard.'], 500);
+        Mail::to('mehdi-mebarki@live.fr')->send(new RecapitulatifEmail($validatedData));
+
+        // Retourner une réponse JSON en cas de succès
+        return response()->json(['message' => 'Email envoyé avec succès']);
+
+    } catch (\Illuminate\Validation\ValidationException $e) {
+        // Capture des erreurs de validation et reformattage
+        $errors = $e->errors();
+        $formattedErrors = [];
+
+        // Reformater les erreurs pour correspondre aux sections du formulaire
+        foreach ($errors as $key => $messages) {
+            $segments = explode('.', $key);
+            if (count($segments) > 1) {
+                $section = $segments[0]; // 'information', 'eventDetails', ou 'besoins'
+                $field = $segments[1];   // 'firstName', 'eventLocation', etc.
+
+                // Ajouter l'erreur dans la bonne section
+                $formattedErrors[$section][$field] = $messages;
+            }
         }
+
+        // Retourner les erreurs formatées dans la réponse JSON
+        return response()->json(['errors' => $formattedErrors], 422);
+
+    } catch (\Exception $e) {
+        // Capture des erreurs d'envoi d'email
+        return response()->json(['error' => 'Une erreur est survenue lors de l\'envoi de l\'email. Veuillez réessayer plus tard.'], 500);
     }
+}
+
 }
