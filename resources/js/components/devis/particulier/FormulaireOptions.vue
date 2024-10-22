@@ -29,9 +29,9 @@
       
     </div>
 
-    <div class="lg:fixed lg:right-20 lg:top-12 flex flex-col gap-8 w-full md:w-2/3 lg:w-1/3">
+    <div class="lg:fixed lg:right-20 lg:top-12 flex flex-col gap-8 w-full md:w-2/3 lg:w-1/3 lg:max-h-[90vh] lg:overflow-y-auto">
 
-      <DetailCommande :eventDetails="eventDetails" />
+      <DetailCommande />
 
       <div class="bg-white rounded-md text-center p-4 flex flex-col gap-4">
         <h3 class="title_base text-black text-xl mb-4">Contactez-nous</h3>
@@ -59,14 +59,6 @@ const { getCurrentBorne } = storeToRefs(cartStore);
 
 const currentBorne = getCurrentBorne.value;
 
-const props = defineProps({
-  eventDetails: {
-    type: Object,
-    required: true,
-  }
-});
-
-// Filtered options and packs
 const filteredOptions = computed(() => {
   const options = optionsData.filter(option => option.bornes.includes(currentBorne.name));
   return options.sort((a, b) => (a.order[currentBorne.name] || 999) - (b.order[currentBorne.name] || 999));

@@ -53,61 +53,61 @@
         </div>
       </div>
 
-        <!-- Formules associées à la borne sélectionnée -->
-        <div v-if="getFormulesForSelectedBorne" class="flex flex-col md:flex-row gap-14 mt-4">
-            <div
-              v-for="(formule, index) in getFormulesForSelectedBorne"
-              :key="index"
-              class="flex flex-col"
-            >
-              <div @click="addBorneAndFormuleToCart(selectedBorne, formule)" class="relative w-full h-auto cursor-pointer relative">
-                
-                <div v-if="index > 1"  class="
-                    absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2
-                    flex items-center justify-center
-                    border-4 text-lg
-                    border-red-800 rounded-2xl font-arimo font-bold bg-white
-                    py-0.5
-                    w-4/5
-                ">
-                    <picture>
-                        <source media="(min-width: 1440px)" :srcset="asset('images/icones/recommandation/pc.png')">
-                        <source media="(min-width: 820px)" :srcset="asset('images/icones/recommandation/tablet.png')">
-                        <img :src="asset('images/icones/recommandation/mobile.png')" alt="Recommandé" />
-                    </picture>
-                    Best-Seller
-                </div>
-                
-                <picture>
-                  <source media="(min-width: 820px)" :srcset="asset(formule.pcImage)">
-                  <img
-                    class="rounded-3xl w-full"
-                    :src="asset(formule.mobileImage)"
-                    :alt="formule.name"
-                  >
-                </picture>
-                
-                <!-- Regroupement du prix et du bouton dans la même div -->
-                <div
-                    :class="[
-                        'absolute bottom-0 left-0 p_white w-full text-center flex flex-col items-center ',
-                        index < 2 ? 'text-color-black' : 'text-white'
-                    ]" 
+      <!-- Formules associées à la borne sélectionnée -->
+      <div v-if="getFormulesForSelectedBorne" class="flex flex-col md:flex-row gap-14 mt-4">
+          <div
+            v-for="(formule, index) in getFormulesForSelectedBorne"
+            :key="index"
+            class="flex flex-col"
+          >
+            <div @click="addBorneAndFormuleToCart(selectedBorne, formule)" class="relative w-full h-auto cursor-pointer relative">
+              
+              <div v-if="index > 1"  class="
+                  absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2
+                  flex items-center justify-center
+                  border-4 text-lg
+                  border-red-800 rounded-2xl font-arimo font-bold bg-white
+                  py-0.5
+                  w-4/5
+              ">
+                  <picture>
+                      <source media="(min-width: 1440px)" :srcset="asset('images/icones/recommandation/pc.png')">
+                      <source media="(min-width: 820px)" :srcset="asset('images/icones/recommandation/tablet.png')">
+                      <img :src="asset('images/icones/recommandation/mobile.png')" alt="Recommandé" />
+                  </picture>
+                  Best-Seller
+              </div>
+              
+              <picture>
+                <source media="(min-width: 820px)" :srcset="asset(formule.pcImage)">
+                <img
+                  class="rounded-3xl w-full"
+                  :src="asset(formule.mobileImage)"
+                  :alt="formule.name"
                 >
-                  <div class="text-4xl">{{ formule.price }}€</div>
-                  <button
-                    :class="[ 
-                      'w-4/6 mt-4 py-1 px-4 rounded-md transition-all duration-300 mb-6',
-                      index < 2 ? 'bg-black text-white' : 'bg-white text-black'
-                    ]"
-                    @click.stop="addBorneAndFormuleToCart(selectedBorne, formule)"
-                  >
-                    Choisir
-                  </button>
-                </div>
-              </div> 
-            </div>
-        </div>                    
+              </picture>
+              
+              <!-- Regroupement du prix et du bouton dans la même div -->
+              <div
+                  :class="[
+                      'absolute bottom-0 left-0 p_white w-full text-center flex flex-col items-center ',
+                      index < 2 ? 'text-color-black' : 'text-white'
+                  ]" 
+              >
+                <div class="text-4xl">{{ formule.price }}€</div>
+                <button
+                  :class="[ 
+                    'w-4/6 mt-4 py-1 px-4 rounded-md transition-all duration-300 mb-6',
+                    index < 2 ? 'bg-black text-white' : 'bg-white text-black'
+                  ]"
+                  @click.stop="addBorneAndFormuleToCart(selectedBorne, formule)"
+                >
+                  Choisir
+                </button>
+              </div>
+            </div> 
+          </div>
+      </div>                    
     </section>
 </template>
   

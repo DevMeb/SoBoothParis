@@ -58,8 +58,8 @@
   </template>
   
   <script setup>
-  import { computed } from 'vue';
   import { useCartStore } from '@/devis/particulier/stores/cart';
+  import { useFormDataParticulier } from '@/devis/particulier/stores/formData';
   import { storeToRefs } from 'pinia';
   
   const cartStore = useCartStore();
@@ -68,21 +68,10 @@
   
   // Calculer le prix total
   const totalPrice = calculTotalPrice;
+
+  const formStore = useFormDataParticulier();
+
+  const { formattedEventDate } = storeToRefs(formStore);
   
-  // Props pour la date de l'événement
-  const props = defineProps({
-    eventDetails: {
-      type: Object,
-      required: true,
-    },
-  });
-  
-  // Formater la date de l'événement
-  const months = ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre'];
-  
-  const formattedEventDate = computed(() => {
-    const [year, month, day] = props.eventDetails.eventDate.split('-');
-    return `${parseInt(day)} ${months[parseInt(month) - 1]} ${year}`;
-  });
   </script>
   

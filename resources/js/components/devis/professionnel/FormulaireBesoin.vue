@@ -1,18 +1,13 @@
 <template>
   <section class="flex flex-col items-center justify-center min-h-screen w-full bg-color-dark px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
 
-    <div v-if="errorSendMail" class="w-full lg:w-1/2 rounded-md bg-red-50 p-4 mb-12">
+    <div v-if="apiErrorMessage" class="w-full lg:w-1/2 rounded-md bg-red-50 p-4 mb-12">
       <div class="flex">
         <div class="flex-shrink-0">
           <XCircleIcon class="h-8 w-8 text-red-400" aria-hidden="true" />
         </div>
         <div class="p_white ml-3">
-          <h3 class="text-red-800">Une erreur est survenue dans votre soumission :</h3>
-          <div class="mt-2 text-red-700">
-            <ul role="list" class="list-disc space-y-1 pl-5">
-              <li>{{ errorSendMail }}</li>
-            </ul>
-          </div>
+          <h3 class="text-red-800">{{ apiErrorMessage }}</h3>
         </div>
       </div>
     </div>
@@ -142,8 +137,8 @@
           < Retour
         </button>
     
-        <button :disabled="loadingSendMail" type="submit" class="button_base flex items-center justify-center">
-          <svg v-if="loadingSendMail" class="animate-spin -ml-1 mr-3 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+        <button :disabled="loading" type="submit" class="button_base flex items-center justify-center">
+          <svg v-if="loading" class="animate-spin -ml-1 mr-3 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
             <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
             <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
           </svg>
@@ -156,9 +151,8 @@
 </template>
 
 <script setup>
-import { defineEmits } from 'vue';
 import { ExclamationCircleIcon, XCircleIcon } from '@heroicons/vue/20/solid';
-import { useFormDataPro } from '@/devis/professionnel/stores/formData.js';
+import { useFormDataPro } from '@/devis/professionnel/stores/formData';
 import { storeToRefs } from 'pinia';
 
 const emit = defineEmits(["goToPrevious", "goToNext", "updateStep"]);
@@ -167,9 +161,9 @@ const formStore = useFormDataPro();
 const { 
   formData,
   errors,
-  loadingSendMail,
-  errorSendMail,
-  apiErrors
+  loading,
+  apiErrors,
+  apiErrorMessage
 } = storeToRefs(formStore);
 
 const {
@@ -177,18 +171,17 @@ const {
 } = formStore
 
 const props = defineProps({
-  apiErrors: Object,
   jwtToken: String,
 });
 
 const handleSubmit = async () => {
   const responseSubmitForm = await submitBesoinForm(props.jwtToken);
 
-  if (responseSubmitForm !== true) {
-    const { newStep } = responseSubmitForm
+  const { updateStep, newStep } = responseSubmitForm
 
+  if (updateStep === true) {
     emit('updateStep', newStep)
-  } else {
+  } else if (responseSubmitForm === true) {
     emit('goToNext')
   }
 };

@@ -1,9 +1,9 @@
 <template>
-    <section class="flex flex-col lg:flex-row items-center justify-around bg-color-dark w-full min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
+    <section class="flex flex-col lg:flex-row items-center justify-around bg-color-dark w-full min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-mdm md:gap-y-base lg:px-lg lg:gap-y-pc">
       <div class="lg:w-1/2 w-full">
         <h1 class="title_base">Comment pouvons-nous vous joindre ?</h1>
 
-        <form class="grid grid-cols-1 gap-sm md:gap-base lg:gap-pc w-full" @submit.prevent="submitForm">
+        <form class="grid grid-cols-1 gap-sm md:gap-base lg:gap-pc w-full" @submit.prevent="handleSubmit">
           
           <!-- Champ Nom -->
           <div class="w-full lg:w-5/6 mx-auto">
@@ -12,17 +12,17 @@
                 <input
                     type="text"
                     id="lastName"
-                    v-model="form.lastName"
+                    v-model="formData.information.lastName"
                     placeholder="Indiquez votre prénom"
                     class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
-                    :class="[errors.lastName || apiErrors['information.lastName'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
+                    :class="[errors.lastName || apiErrors?.information?.lastName ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                 />
-                <div v-if="errors.lastName || apiErrors['information.lastName']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+                <div v-if="errors.lastName || apiErrors?.information?.lastName" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                     <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
                 </div>
             </div>
             <p class="mt-2 p_white text-red-600" v-if="errors.lastName">{{ errors.lastName }}</p>
-            <p class="mt-2 p_white text-red-600" v-if="apiErrors['information.lastName']">{{ apiErrors['information.lastName'][0] }}</p>
+            <p class="mt-2 p_white text-red-600" v-if="apiErrors?.information?.lastName">{{ apiErrors?.information?.lastName[0] }}</p>
           </div>
           
           <!-- Champ Prénom -->
@@ -32,17 +32,17 @@
                 <input
                     type="text"
                     id="firstName"
-                    v-model="form.firstName"
+                    v-model="formData.information.firstName"
                     placeholder="Indiquez votre nom complet"
                     class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
-                    :class="[errors.firstName || apiErrors['information.firstName'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
+                    :class="[errors.firstName || apiErrors?.information?.firstName ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                 />
-                <div v-if="errors.firstName || apiErrors['information.firstName']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+                <div v-if="errors.firstName || apiErrors?.information?.firstName" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                     <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
                 </div>
             </div>
             <p class="mt-2 p_white text-red-600" v-if="errors.firstName">{{ errors.firstName }}</p>
-            <p class="mt-2 p_white text-red-600" v-if="apiErrors['information.firstName']">{{ apiErrors['information.firstName'][0] }}</p>
+            <p class="mt-2 p_white text-red-600" v-if="apiErrors?.information?.firstName">{{ apiErrors?.information?.firstName[0] }}</p>
           </div>
 
           <!-- Champ Numéro de téléphone -->
@@ -52,17 +52,17 @@
                 <input
                     type="tel"
                     id="phone"
-                    v-model="form.phone"
+                    v-model="formData.information.phone"
                     placeholder="Ajoutez votre numéro pour vous contacter"
                     class="mt-1 w-full rounded-md shadow-sm border-0 ring-1 ring-inset focus:ring-2 focus:ring-inset placeholder:italic"
-                    :class="[errors.phone || apiErrors['information.phone'] ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
+                    :class="[errors.phone || apiErrors?.information?.phone ? 'ring-red-300 focus:ring-red-500 text-red-900 placeholder:text-red-900' : '']"
                 />
-                <div v-if="errors.phone || apiErrors['information.phone']" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+                <div v-if="errors.phone || apiErrors?.information?.phone" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
                     <ExclamationCircleIcon class="h-7 w-7 text-red-500" aria-hidden="true" />
                 </div>
             </div>
             <p class="mt-2 p_white text-red-600" v-if="errors.phone">{{ errors.phone }}</p>
-            <p class="mt-2 p_white text-red-600" v-if="apiErrors['information.phone']">{{ apiErrors['information.phone'][0] }}</p>
+            <p class="mt-2 p_white text-red-600" v-if="apiErrors?.information?.phone">{{ apiErrors?.information?.phone[0] }}</p>
           </div>
 
           <hr class="w-full border-t-2 border-white">
@@ -81,7 +81,7 @@
 
       <!-- Détails de la commande -->
       <div class="lg:w-1/3 flex flex-col gap-8">
-        <DetailCommande :eventDetails="eventDetails" />
+        <DetailCommande />
 
         <div class="bg-white rounded-md text-center p-4 flex flex-col gap-4">
           <h3 class="title_base text-black text-xl mb-4">Contactez-nous</h3>
@@ -93,55 +93,28 @@
 
   
   <script setup>
-  import { ref } from 'vue';
-  import { defineEmits } from 'vue';
   import { ExclamationCircleIcon } from '@heroicons/vue/20/solid'
   import DetailCommande from './commande/DetailCommande.vue';
+  import { useFormDataParticulier } from '@/devis/particulier/stores/formData.js';
+  import { storeToRefs } from 'pinia';
 
   
   const emit = defineEmits(['goToNext', 'goToPrevious']);
-  
-  const props = defineProps({
-    apiErrors: {
-        type: Object,
-        required: true
-    },
-    eventDetails: {
-      type: Object,
-      required: true,
-    }
-  });
 
-  const form = ref({
-    firstName: '',
-    lastName: '',
-    phone: '',
-  });
+  const formStore = useFormDataParticulier()
+  const {
+    formData,
+    errors,
+    apiErrors,
+  } = storeToRefs(formStore)
 
-  const errors = ref({});
+  const {
+    submitInformationForm
+  } = formStore
 
-  const validateForm = () => {
-  errors.value = {};
-
-  if (!form.value.firstName) {
-    errors.value.firstName = 'Le prénom est requis.';
-  }
-  
-  if (!form.value.lastName) {
-    errors.value.lastName = 'Le nom est requis.';
-  }
-
-  if (!form.value.phone) {
-    errors.value.phone = 'Le numéro de téléphone est requis.';
-  }
-
-  // Retourne `true` si le formulaire est valide, sinon `false`
-  return Object.keys(errors.value).length === 0;
-};
-
-  const submitForm = () => {
-    if(validateForm()) {
-      emit('goToNext', form.value);
-    }
+  const handleSubmit  = () => {
+    submitInformationForm(() => {
+      emit('goToNext');
+    });
   };
 </script>

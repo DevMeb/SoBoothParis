@@ -244,15 +244,11 @@
 
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue';
-import { defineEmits, defineProps } from 'vue';
 import { ExclamationCircleIcon } from '@heroicons/vue/20/solid';
 import { useFormDataPro } from '@/devis/professionnel/stores/formData';
 import { storeToRefs } from 'pinia';
 
 const emit = defineEmits(['goToNext', 'goToPrevious']);
-const props = defineProps({
-  apiErrors: Object
-});
 
 const formStore = useFormDataPro();
 const { formData, errors, apiErrors } = storeToRefs(formStore);
@@ -263,7 +259,7 @@ const citySuggestions = ref([]);
 const postalCodeSuggestions = ref([]);
 
 const getAddressSuggestions = async () => {
-  if (formData.value.eventDetails.address.length > 3 || (formData.value.eventDetails.city || formData.value.eventDetails.postalCode)) {
+  if (formData.value.eventDetails.address.length > 3 ) {
     try {
       const response = await axios.get(`https://api-adresse.data.gouv.fr/search/?q=${formData.value.eventDetails.address}&city=${formData.value.eventDetails.city}&postcode=${formData.value.eventDetails.postalCode}&type=housenumber&limit=5`);
       
@@ -329,7 +325,6 @@ const getPostalCodeSuggestions = async () => {
   if (formData.value.eventDetails.postalCode.length >= 1) {
     try {
       const response = await axios.get(`https://geo.api.gouv.fr/communes?codePostal=${formData.value.eventDetails.postalCode}&fields=nom,codesPostaux&limit=5`);
-      console.log(response.data)
       postalCodeSuggestions.value = response.data.map(commune => {
         return {
           city: commune.nom,

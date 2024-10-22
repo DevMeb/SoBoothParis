@@ -3,7 +3,6 @@
   import { Bars3Icon, XMarkIcon } from '@heroicons/vue/24/outline'
   
   const props = defineProps(['currentRoute', 'user'])
-
   
   const navigation = [
       { name: 'Localité', href: '/localité', routeName: 'localité' },
@@ -14,6 +13,8 @@
   const navigationAdmin = [
       { name: 'Articles', href: '/admin/article', routeName: 'admin.article' },
       { name: 'Localité', href: '/admin/localité', routeName: 'admin.localité' },
+      { name: 'Devis PRO', href: '/admin/localité', routeName: 'admin.localité' },
+      { name: 'Devis PARTICULIER', href: '/admin/localité', routeName: 'admin.localité' },
   ]
 
   import Dropdown from '@/Dropdown.vue'
@@ -96,7 +97,7 @@
                       :key="item.name" 
                       :href="item.href" 
                       :class="[
-                          currentRoute.substring(0, currentRoute.lastIndexOf('.')) === item.routeName ? 'bg-color-button' : '',
+                          currentRoute.substring(0, currentRoute.lastIndexOf('.')) === item.routeName ? 'bg-color-blue-sky' : '',
                           'rounded-md px-3 py-2 text-base font-medium text-white hover:bg-black/30'
                       ]" 
                       :aria-current="currentRoute === item.routeName ? 'page' : undefined"

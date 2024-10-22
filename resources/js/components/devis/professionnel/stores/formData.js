@@ -6,38 +6,38 @@ export const useFormDataPro = defineStore('formDataPro', () => {
     const formData = ref(
         {
             information: {
-                firstName: '',
-                lastName: '',
-                email: '',
-                phone: '',
-                institutionName: '',
-                role: ''
+                firstName: 'Mehdi',
+                lastName: 'Mebarki',
+                email: 'mehdi-mebarki@live.fr',
+                phone: '0781219473',
+                institutionName: 'Test',
+                role: 'Test'
             },
             eventDetails: {
-                eventLocation: '',
-                eventDate: '',
-                address: '',
-                city: '',
-                postalCode: '',
-                guestsNumber: '',
-                eventType: '',
-                startTime: '',
-                endTime: ''
+                eventLocation: 'Test',
+                eventDate: '2024-06-12',
+                address: 'test',
+                city: 'test',
+                postalCode: '93160',
+                guestsNumber: '5',
+                eventType: 'Salon professionnel',
+                startTime: '06:00',
+                endTime: '06:30'
             },
             besoins: {
-                service: '',
-                objective: '',
-                budget: '',
-                format: '',
+                service: 'Photobooth',
+                objective: 'Divertissement',
+                budget: '500',
+                format: 'Impression',
                 specialRequest: ''
             }
         }
     )
 
     const errors = ref({});
-    const apiErrors = ref({});
-    const loadingSendMail = ref(false);
-    const errorSendMail = ref(false);
+    const apiErrors = ref(false);
+    const apiErrorMessage = ref(false);
+    const loading = ref(false);
 
     // Validation des champs du formulaire
     const validateInformationForm  = () => {
@@ -118,57 +118,105 @@ export const useFormDataPro = defineStore('formDataPro', () => {
         return Object.keys(errors.value).length === 0;
     };
 
-    // Soumission du troisième formulaire (eventDetails)
-    const submitBesoinForm = async (jwtToken) => {
-        apiErrors.value = {}
-        
-        if (validateBesoinForm()) {
-            loadingSendMail.value = true;
+    /**
+     * Récupérer les données du formulaire dans un objet
+     */
+    const getFormData = () => {
+        return {
+            information: formData.value.information,
+            eventDetails: formData.value.eventDetails,
+            besoins: formData.value.besoins,
+        };
+    };
 
-            const allDataPro = {
-                information: formData.value.information,
-                eventDetails: formData.value.eventDetails,
+    /**
+     * Sauvegarder le devis dans la base de données via une API
+     */
+    const saveDevis = async (data, jwtToken) => {
+        return await axios.post('/api/save-devis-pro', data, {
+            headers: {
+                Authorization: `Bearer ${jwtToken}`,
+            },
+        });
+    }
+
+    /**
+     * Envoyer l'email via une API
+     */
+    const sendEmail = async (data, jwtToken) => {
+        await axios.post('/api/send-email-pro', data, {
+            headers: {
+                Authorization: `Bearer ${jwtToken}`,
+            },
+        });
+    };
+
+    /**
+     * Gérer les erreurs de l'API et les associer à la bonne catégorie
+     */
+    const handleErrors = (error) => {
+        const response = error.response;
+    
+        // Si c'est une erreur de validation des données (statut 422)
+        if (response && response.status === 422) {
+            apiErrorMessage.value = 'Une erreur est survenue dans la validation des champs.'
+            const errorsApi = response.data?.errors || {};
+    
+            console.log('ERREURS API', errorsApi)
+            // Stocke les erreurs pour les afficher sous les différents champs
+            apiErrors.value = {
+                information: errorsApi.information || {},
+                eventDetails: errorsApi.eventDetails || {},
+                besoins: errorsApi.besoins || {},
             };
-
-            try {
-                // Envoyer les données du formulaire via une requête API
-                await axios.post('/api/send-email', allDataPro, {
-                    headers: {
-                        Authorization: `Bearer ${jwtToken}`,
-                    },
-                });
-
-                // Retourner `true` si tout s'est bien passé
-                return true;
-            } catch (error) {
-                // Gérer les erreurs d'envoi de l'API
-                errorSendMail.value = error.response?.data?.error;
-                const errorsApi = error.response?.data?.errors || {};
-
-                console.log('ERREUR ENVOI MMAIL', errorSendMail.value)
-                console.log('ERREUR API', errorsApi)
     
-                // Assigner directement les erreurs à leurs catégories respectives
-                apiErrors.value = {
-                    information: errorsApi.information || {},
-                    eventDetails: errorsApi.eventDetails || {},
-                    besoins: errorsApi.besoins || {},
-                };
-    
-                // Déterminer le step à retourner selon les erreurs présentes
-                if (Object.keys(apiErrors.value.information).length > 0) {
-                    console.log('API ERRORS - Information', apiErrors.value.information);
-                    return { newStep: 2 };
-                } else if (Object.keys(apiErrors.value.eventDetails).length > 0) {
-                    console.log('API ERRORS - Event Details', apiErrors.value.eventDetails);
-                    return { newStep: 3 };
-                } else if (Object.keys(apiErrors.value.besoins).length > 0) {
-                    console.log('API ERRORS - Besoins', apiErrors.value.besoins);
-                    return { newStep: 4 };
-                }
-            } finally {
-                loadingSendMail.value = false;
+            let newStep = 4
+            // Retourne l'étape correspondant au formulaire qui contient les erreurs
+            if (Object.keys(apiErrors.value.information).length > 0) {
+                newStep = 2
             }
+            if (Object.keys(apiErrors.value.eventDetails).length > 0) {
+                newStep = 3
+            }
+            if (Object.keys(apiErrors.value.besoins).length > 0) {
+                newStep = 4
+            }
+
+            return { updateStep: true, newStep: newStep }
+        } else if (response) {
+            // Si une autre erreur de réponse HTTP est présente (ex: 500 ou autre)
+            apiErrorMessage.value = response.data?.message || 'Une erreur est survenue dans le serveur.';
+        } else {
+            // Si l'erreur est liée au réseau ou à une absence de réponse du serveur
+            apiErrorMessage.value = 'Problème de connexion réseau ou serveur injoignable';
+        }
+
+        return false;
+    };
+    
+
+    const submitBesoinForm = async (jwtToken) => {
+        apiErrorMessage.value = false;
+    
+        if (!validateBesoinForm()) return false;
+    
+        loading.value = true;
+        const allData = getFormData();
+    
+        try {
+            // Enregistrement du devis
+            const responseDevis = await saveDevis(allData, jwtToken);
+
+            console.log('RESPONSE SAVE DEVIS', responseDevis.data.devis.id) 
+            if (responseDevis.data.success) {
+                await sendEmail(allDataPro, jwtToken);
+            }
+                
+            return true; 
+        } catch (error) {
+            return handleErrors(error) 
+        } finally {
+            loading.value = false;
         }
     };
 
@@ -176,8 +224,8 @@ export const useFormDataPro = defineStore('formDataPro', () => {
         formData,
         errors,
         apiErrors,
-        loadingSendMail,
-        errorSendMail,
+        apiErrorMessage,
+        loading,
         submitInformationForm,
         submitEventDetailsForm,
         submitBesoinForm,

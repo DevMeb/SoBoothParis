@@ -31,8 +31,7 @@
   <template v-if="isParticulier">
     <FormulaireEvenementParticulier 
       v-if="step === 2" 
-      :apiErrors="apiErrors" 
-      @goToNext="saveEventDetailsParticulier" 
+      @goToNext="goToNextStep" 
       @goToPrevious="goToPreviousStep" 
     />
 
@@ -43,7 +42,6 @@
 
     <FormulaireOptions
       v-if="step === 4"
-      :eventDetails="eventDetailsParticulier"
       @goToNext="goToOffreOrContact" 
     />
 
@@ -55,9 +53,25 @@
 
     <FormulaireContact 
       v-if="step === 6"
-      :apiErrors="apiErrors"
-      :eventDetails="eventDetailsParticulier"
+      @goToPrevious="goToOptions" 
+      @goToNext="goToNextStep"
     />
+
+    <FormulaireLocationEvent 
+      v-if="step === 7"
+      @goToPrevious="goToOptions" 
+      @goToNext="goToNextStep"
+    />
+
+    <FormulaireDecouverte 
+      v-if="step === 8"
+      :jwtToken="jwtToken" 
+      @goToPrevious="goToOptions" 
+      @goToNext="goToNextStep"
+      @updateStep="handleUpdateStep"
+    />
+
+    <RemerciementPro v-if="step === 9" />
 
   </template>
     
@@ -69,7 +83,15 @@ import { ref } from 'vue';
 // Importer les composants enfants
 import FormulaireChoixEvenement from './FormulaireChoixEvenement.vue';
 import { FormulaireInformation, FormulaireEvenementPro, FormulaireBesoin, RemerciementPro } from './professionnel';
-import { FormulaireEvenementParticulier, FormulaireBornes, FormulaireOptions, FormulaireOffre, FormulaireContact } from './particulier';
+import { 
+  FormulaireEvenementParticulier,
+  FormulaireBornes,
+  FormulaireOptions,
+  FormulaireOffre,
+  FormulaireContact,
+  FormulaireLocationEvent,
+  FormulaireDecouverte,
+ } from './particulier';
 
 import { useCartStore } from '@/devis/particulier/stores/cart';
 import { storeToRefs } from 'pinia';
@@ -87,10 +109,6 @@ const step = ref(1);
 const isPro = ref(false);
 const isParticulier = ref(false);
 const libelleEvent = ref('');
-
-
-//Particulier data
-const eventDetailsParticulier = ref({});
 
 const PROFESSIONNEL = 'Professionel';
 const PARTICULIER = 'Particulier';

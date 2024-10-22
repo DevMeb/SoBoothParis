@@ -19,7 +19,7 @@
                             <form action="{{ route('logout') }}" method="POST">
                                 @csrf
                                 @method('delete')
-                                <button type="submit" class="ml-20 rounded-full bg-color-button px-4 py-2 text-base font-semibold text-white shadow-sm">Se déconnecter</button>
+                                <button type="submit" class="ml-20 rounded-full bg-color-blue-sky px-4 py-2 text-base font-semibold text-white shadow-sm">Se déconnecter</button>
                             </form>
                         </template>
                     </Navbar>
@@ -30,7 +30,7 @@
                 @yield('content')
             </main>
 
-            @if (Route::currentRouteName() !== 'devis')
+            @if (Route::currentRouteName() !== 'devis' && !Str::startsWith(Route::currentRouteName(), 'admin'))
             <footer>
                 <footer-component>
                     <template v-slot:social-icons>

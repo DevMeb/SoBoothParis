@@ -38,7 +38,6 @@ export const useCartStore = defineStore('cart', () => {
 
     // Actions
     const addBorne = (newBorne) => {
-        console.log('VALUE OF CART', cart.value)
         cart.value.push(newBorne);
     };
 

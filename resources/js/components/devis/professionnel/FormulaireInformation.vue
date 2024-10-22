@@ -152,7 +152,6 @@
   </template>
   
   <script setup>
-  import { defineEmits } from 'vue';
   import { ExclamationCircleIcon } from '@heroicons/vue/20/solid'
   import { useFormDataPro } from '@/devis/professionnel/stores/formData.js';
   import { storeToRefs } from 'pinia';

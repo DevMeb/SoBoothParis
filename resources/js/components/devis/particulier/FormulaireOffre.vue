@@ -1,26 +1,26 @@
 <template>
-    <div class="bg-color-dark min-h-screen flex flex-col items-center justify-start py-8">
+    <div class="bg-color-dark min-h-screen flex flex-col items-center justify-start py-8 gap-8 lg:gap-48">
       <!-- Titre avec fond rouge -->
       <div class="w-full bg-red-600 text-white text-center py-2">
         <h1 class="title_base text-white text-2xl font-bold">Offre Limitée</h1>
       </div>
   
-      <div class="flex flex-col md:flex-row mt-6 gap-28 items-center justify-center mt-20">
+      <div class="flex flex-col lg:flex-row gap-20 items-center justify-center">
         <!-- Image de la nouvelle borne à proposer -->
         <div>
           <img :src="asset(proposedBorne.pcImage)" :alt="proposedBorne.name" class="rounded-xl w-80 md:w-96" />
         </div>
   
         <!-- Informations et boutons -->
-        <div class="flex flex-col items-center w-1/2 gap-8">
+        <div class="flex flex-col items-center w-5/6 lg:w-1/2 gap-12">
           <!-- Prix réduit et initial -->
-          <div class="text-white text-5xl font-bold mb-2 flex w-1/2 justify-evenly">
+          <div class="text-white text-5xl font-bold mb-2 flex w-full justify-evenly">
             <span class="line-through text-red-500 mr-2">{{ selectedFormule.price }}€</span>
             <span>{{ selectedFormule.discountPrice }}€</span>
           </div>
   
           <!-- Texte avec description de la formule -->
-          <p class="p_white text-white mb-4 text-left text-2xl">
+          <p class="p_white text-white mb-4 text-center text-2xl">
             Ajoutez le {{ proposedBorne.name }} pendant {{ selectedFormule.duree }} heures et surprenez vos invités !
           </p>
   

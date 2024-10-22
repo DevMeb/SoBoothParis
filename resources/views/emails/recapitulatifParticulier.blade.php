@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Récapitulatif de votre demande</title>
+  <title>Récapitulatif demande de devis PARTICULIER</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -50,41 +50,71 @@
 </head>
 <body>
   <div class="container">
-    <h1>Récapitulatif de votre demande</h1>
+    <h1>Devis PARTICULIER</h1>
 
     <p class="section-title"><strong>Informations personnelles :</strong></p>
     <ul>
       <li><span class="label">Nom :</span> {{ $data['information']['lastName'] }}</li>
       <li><span class="label">Prénom :</span> {{ $data['information']['firstName'] }}</li>
-      <li><span class="label">Email :</span> {{ $data['information']['email'] }}</li>
+      <li><span class="label">Email :</span> {{ $data['eventDetails']['email'] }}</li>
       <li><span class="label">Numéro de téléphone :</span> {{ $data['information']['phone'] }}</li>
-      <li><span class="label">Nom de l'établissement :</span> {{ $data['information']['institutionName'] }}</li>
-      <li><span class="label">Fonction au sein de l'établissement :</span> {{ $data['information']['role'] }}</li>
     </ul>
 
     <p class="section-title"><strong>Détails de l'événement :</strong></p>
     <ul>
       <li><span class="label">Lieu de l'événement :</span> {{ $data['eventDetails']['eventLocation'] }}</li>
       <li><span class="label">Date de l'événement :</span> {{ \Carbon\Carbon::parse($data['eventDetails']['eventDate'])->format('d/m/Y') }}</li>
-      <li><span class="label">Adresse :</span> {{ $data['eventDetails']['address'] }}</li>
-      <li><span class="label">Ville :</span> {{ $data['eventDetails']['city'] }}</li>
-      <li><span class="label">Code postal :</span> {{ $data['eventDetails']['postalCode'] }}</li>
+      <li><span class="label">Adresse :</span> {{ $data['locationEvent']['address'] }}</li>
+      <li><span class="label">Ville :</span> {{ $data['locationEvent']['city'] }}</li>
+      <li><span class="label">Code postal :</span> {{ $data['locationEvent']['postalCode'] }}</li>
       <li><span class="label">Nombre d'invités :</span> {{ $data['eventDetails']['guestsNumber'] }}</li>
-      <li><span class="label">Type d'événement :</span> {{ $data['eventDetails']['eventType'] }}</li>
-      <li><span class="label">Heure de début :</span> {{ $data['eventDetails']['startTime'] }}</li>
-      <li><span class="label">Heure de fin :</span> {{ $data['eventDetails']['endTime'] }}</li>
+      <li><span class="label">Type d'événement :</span> {{ $data['decouverte']['eventType'] }}</li>
+      <li><span class="label">Heure de début :</span> {{ $data['locationEvent']['startTime'] }}</li>
     </ul>
 
     <p class="section-title"><strong>Besoins spécifiques :</strong></p>
     <ul>
-      <li><span class="label">Prestation souhaitée :</span> {{ $data['besoins']['service'] }}</li>
-      <li><span class="label">Objectif de l'animation :</span> {{ $data['besoins']['objective'] }}</li>
-      <li><span class="label">Budget :</span> {{ $data['besoins']['budget'] }} €</li>
-      <li><span class="label">Format souhaité :</span> {{ $data['besoins']['format'] }}</li>
+      <li><span class="label">Comment ils nous ont découvert :</span> {{ $data['decouverte']['objective'] }}</li>
       <li><span class="label">Demande particulière :</span>   
-        {{ isset($data['besoins']['specialRequest']) ? $data['besoins']['specialRequest'] : 'Aucune demande particulière' }}
+        {{ isset($data['decouverte']['specialRequest']) ? $data['decouverte']['specialRequest'] : 'Aucune demande particulière' }}
       </li>
     </ul>
+
+    <p class="section-title"><strong>Commande :</strong></p>
+    
+    <!-- Boucle sur le cart pour afficher chaque borne, formule et options -->
+    @foreach($data['cart'] as $item)
+      <ul>
+        <li><span class="label">Borne :</span> {{ $item['borne']['name'] }}</li>
+        <li><span class="label">Formule sélectionnée :</span> {{ $item['formule']['name'] }} - {{ $item['formule']['price'] }}€</li>
+        
+        <!-- Vérification s'il y a des options -->
+        <li><span class="label">Options :</span> 
+          @if(count($item['options']) > 0)
+            <ul>
+              @foreach($item['options'] as $option)
+                <li>{{ $option['name'] }} - {{ $option['price'] }}€ - {{ 'x'.$option['quantity'] }}</li>
+              @endforeach
+            </ul>
+          @else
+            Aucune option sélectionnée
+          @endif
+        </li>
+
+        <!-- Vérification s'il y a des packs -->
+        <li><span class="label">Packs :</span> 
+          @if(count($item['packs']) > 0)
+            <ul>
+              @foreach($item['packs'] as $pack)
+                <li>{{ $pack['name'] }} - {{ $pack['price'] }}€</li>
+              @endforeach
+            </ul>
+          @else
+            Aucun pack sélectionné
+          @endif
+        </li>
+      </ul>
+    @endforeach
 
     <p>Nous vous remercions pour votre demande. Notre équipe vous contactera prochainement pour en discuter plus en détail.</p>
 

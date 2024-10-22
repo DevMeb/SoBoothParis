@@ -376,7 +376,7 @@ export const optionsData = [
     }
   },
   {
-    bornes: ['Photobooth', 'Miroir Magique', '360 Vidéobooth'],
+    bornes: ['Photobooth', 'Miroir Magique'],
     pack: [],
     name: "Temps d'inactivité",
     imagePc: 'images/devis/options/pc/temps_inactivite.png',
