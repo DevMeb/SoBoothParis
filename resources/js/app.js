@@ -212,22 +212,22 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 document.addEventListener('DOMContentLoaded', () => {
-  const uploadOption = document.getElementById('upload-option');
-  const selectOption = document.getElementById('select-option');
   const uploadSection = document.getElementById('upload-section');
   const selectSection = document.getElementById('select-section');
+  const switchToSelect = document.getElementById('switch-to-select');
+  const switchToUpload = document.getElementById('switch-to-upload');
 
-  if (uploadOption && selectOption && uploadSection && selectSection) {
-      // Basculer vers le téléchargement
-      uploadOption.addEventListener('click', () => {
-          uploadSection.style.display = 'block';
-          selectSection.style.display = 'none';
-      });
-
-      // Basculer vers la sélection
-      selectOption.addEventListener('click', () => {
+  if (switchToSelect) {
+      switchToSelect.addEventListener('click', () => {
           uploadSection.style.display = 'none';
           selectSection.style.display = 'block';
+      });
+  }
+
+  if (switchToUpload) {
+      switchToUpload.addEventListener('click', () => {
+          selectSection.style.display = 'none';
+          uploadSection.style.display = 'block';
       });
   }
 });

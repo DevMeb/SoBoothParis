@@ -14,7 +14,7 @@
     <div class="sm:flex sm:items-center">
         <div class="sm:flex-auto">
             <h1 class="text-base font-semibold leading-6 text-gray-900">Les localités</h1>
-            <p class="mt-2 text-sm text-gray-700">La liste de toutes vos localités avec leur nom et image bannière.</p>
+            <p class="mt-2 text-sm text-gray-700">La liste de toutes vos localités avec leurs informations complètes.</p>
         </div>
         <div class="mt-4 sm:ml-16 sm:mt-0 sm:flex-none">
             <a href="{{ route('admin.localité.create') }}"
@@ -31,16 +31,18 @@
                 <table class="min-w-full divide-y divide-gray-300">
                     <thead>
                         <tr>
-                            <th scope="col"
-                                class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-gray-900 sm:pl-0">Nom</th>
-                            <th scope="col"
-                                class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-gray-900 sm:pl-0">
-                                Image Bannière
-                            </th>
-                            <th scope="col"
-                                class="py-3.5 px-3 text-right text-sm font-semibold text-gray-900">
-                                Actions
-                            </th>
+                            <th scope="col" class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-gray-900 sm:pl-0">Nom</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Bannière</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Titre 1</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Titre 2</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Titre 3</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Titre 4</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Texte 1</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Texte 2</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Texte 3</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Texte 4</th>
+                            <th scope="col" class="py-3.5 px-3 text-left text-sm font-semibold text-gray-900">Texte 5</th>
+                            <th scope="col" class="py-3.5 px-3 text-right text-sm font-semibold text-gray-900">Actions</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-gray-200">
@@ -51,15 +53,40 @@
                                 </td>
                                 <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
                                     @if ($localité->imageUrl)
-                                    <img class="h-16 w-auto" src="{{ $localité->imageUrl }}" alt="Image de la localité {{ $localité->name }}" />
+                                        <img class="h-16 w-auto" src="{{ $localité->imageUrl }}" alt="Image de la localité {{ $localité->name }}" />
                                     @else
                                         <span class="text-gray-500">Aucune image</span>
                                     @endif
                                 </td>
-                                <td
-                                    class="whitespace-nowrap px-3 py-4 text-right text-sm text-gray-500 font-medium flex justify-end items-center gap-1">
-                                    <a href="{{ route('admin.localité.edit', $localité->id) }}"
-                                        class="text-indigo-600 hover:text-indigo-900">Modifier</a>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ $localité->title1 ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ $localité->title2 ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ $localité->title3 ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ $localité->title4 ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ Str::limit($localité->text1, 50) ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ Str::limit($localité->text2, 50) ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ Str::limit($localité->text3, 50) ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ Str::limit($localité->text4, 50) ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-500">
+                                    {{ Str::limit($localité->text5, 50) ?? '—' }}
+                                </td>
+                                <td class="whitespace-nowrap px-3 py-4 text-right text-sm text-gray-500 font-medium flex justify-end items-center gap-1">
+                                    <a href="{{ route('admin.localité.edit', $localité->id) }}" class="text-indigo-600 hover:text-indigo-900">Modifier</a>
                                     |
                                     <form action="{{ route('admin.localité.destroy', $localité->id) }}" method="POST" class="inline">
                                         @csrf
@@ -73,7 +100,7 @@
                             </tr>
                         @empty
                             <tr>
-                                <td colspan="3" class="py-4 text-center text-sm text-gray-500">
+                                <td colspan="12" class="py-4 text-center text-sm text-gray-500">
                                     Aucune donnée créée !
                                 </td>
                             </tr>
