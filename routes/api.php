@@ -1,11 +1,10 @@
 <?php
 
+use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\DevisProController;
 use App\Http\Controllers\DevisParticulierController;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\MailController;
-
+use Illuminate\Http\Request;
 
 /*
 |--------------------------------------------------------------------------
@@ -22,8 +21,18 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });
 
-Route::middleware('api.jwt')->post('/save-devis-pro', [DevisProController::class, 'saveDevis']);
-Route::middleware('api.jwt')->post('/send-email-pro', [MailController::class, 'sendMailPro']);
+Route::middleware('api.jwt')->group(function () {
+    
+    // Routes pour les devis professionnels
+    Route::prefix('devis-pro')->group(function () {
+        Route::post('/save', [DevisProController::class, 'saveDevis'])->name('devis.pro.save');
+        Route::post('/send-email/{id}', [MailController::class, 'sendMailPro'])->name('devis.pro.sendEmail');
+    });
 
-Route::middleware('api.jwt')->post('/save-devis-particulier', [DevisParticulierController::class, 'saveDevis']);
-Route::middleware('api.jwt')->post('/send-email-particulier', [MailController::class, 'sendMailParticulier']);
+    // Routes pour les devis particuliers
+    Route::prefix('devis-particulier')->group(function () {
+        Route::post('/save', [DevisParticulierController::class, 'saveDevis'])->name('devis.particulier.save');
+        Route::post('/send-email/{id}', [MailController::class, 'sendMailParticulier'])->name('devis.particulier.sendEmail');
+    });
+
+});

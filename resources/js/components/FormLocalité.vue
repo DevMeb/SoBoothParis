@@ -3,9 +3,6 @@ import { ref, computed } from 'vue'
 
 const { localité, images } = defineProps(['localité', 'images'])
 
-//const name = ref(localité.name)
-//const imagePath = ref(localité.image)
-
 const currentInputType = ref(localité.image ? 'select' : 'upload');
 
 const toggleInputType = (type) => {

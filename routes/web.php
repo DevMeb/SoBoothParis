@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Admin\ArticleController;
+use App\Http\Controllers\Admin\DevisProController;
 use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
@@ -62,4 +63,5 @@ Route::delete('/logout', [AuthController::class, 'logout'])
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
     Route::resource('article', ArticleController::class)->except('show');
     Route::resource('localité', LocalitéController::class)->except('show');
+    Route::resource('devis-pro', DevisProController::class)->only(['index', 'show']);
 });

@@ -50,33 +50,33 @@
 </head>
 <body>
   <div class="container">
-    <h1>Devis PARTICULIER</h1>
+    <h1>Devis PARTICULIER N°{{ $data['id'] }}</h1>
 
     <p class="section-title"><strong>Informations personnelles :</strong></p>
     <ul>
-      <li><span class="label">Nom :</span> {{ $data['information']['lastName'] }}</li>
-      <li><span class="label">Prénom :</span> {{ $data['information']['firstName'] }}</li>
-      <li><span class="label">Email :</span> {{ $data['eventDetails']['email'] }}</li>
-      <li><span class="label">Numéro de téléphone :</span> {{ $data['information']['phone'] }}</li>
+      <li><span class="label">Nom :</span> {{ $data['last_name'] }}</li>
+      <li><span class="label">Prénom :</span> {{ $data['first_name'] }}</li>
+      <li><span class="label">Email :</span> {{ $data['email'] }}</li>
+      <li><span class="label">Numéro de téléphone :</span> {{ $data['phone'] }}</li>
     </ul>
 
     <p class="section-title"><strong>Détails de l'événement :</strong></p>
     <ul>
-      <li><span class="label">Lieu de l'événement :</span> {{ $data['eventDetails']['eventLocation'] }}</li>
-      <li><span class="label">Date de l'événement :</span> {{ \Carbon\Carbon::parse($data['eventDetails']['eventDate'])->format('d/m/Y') }}</li>
-      <li><span class="label">Adresse :</span> {{ $data['locationEvent']['address'] }}</li>
-      <li><span class="label">Ville :</span> {{ $data['locationEvent']['city'] }}</li>
-      <li><span class="label">Code postal :</span> {{ $data['locationEvent']['postalCode'] }}</li>
-      <li><span class="label">Nombre d'invités :</span> {{ $data['eventDetails']['guestsNumber'] }}</li>
-      <li><span class="label">Type d'événement :</span> {{ $data['decouverte']['eventType'] }}</li>
-      <li><span class="label">Heure de début :</span> {{ $data['locationEvent']['startTime'] }}</li>
+      <li><span class="label">Lieu de l'événement :</span> {{ $data['event_location'] }}</li>
+      <li><span class="label">Date de l'événement :</span> {{ \Carbon\Carbon::parse($data['event_date'])->format('d/m/Y') }}</li>
+      <li><span class="label">Adresse :</span> {{ $data['address'] }}</li>
+      <li><span class="label">Ville :</span> {{ $data['city'] }}</li>
+      <li><span class="label">Code postal :</span> {{ $data['postal_code'] }}</li>
+      <li><span class="label">Nombre d'invités :</span> {{ $data['guests_number'] }}</li>
+      <li><span class="label">Type d'événement :</span> {{ $data['event_type'] }}</li>
+      <li><span class="label">Heure de début :</span> {{ $data['start_time'] }}</li>
     </ul>
 
     <p class="section-title"><strong>Besoins spécifiques :</strong></p>
     <ul>
-      <li><span class="label">Comment ils nous ont découvert :</span> {{ $data['decouverte']['objective'] }}</li>
+      <li><span class="label">Comment ils nous ont découvert :</span> {{ $data['objective'] }}</li>
       <li><span class="label">Demande particulière :</span>   
-        {{ isset($data['decouverte']['specialRequest']) ? $data['decouverte']['specialRequest'] : 'Aucune demande particulière' }}
+        {{ isset($data['special_request']) ? $data['special_request'] : 'Aucune demande particulière' }}
       </li>
     </ul>
 

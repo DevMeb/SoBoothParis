@@ -223,32 +223,32 @@
         }
     ];
   
-    const selectedBorne = ref(bornes[0]); // Sélection par défaut
+  const selectedBorne = ref(bornes[0]); // Sélection par défaut
 
-    const selectBorne = (borne) => {
-      selectedBorne.value = borne;
-    };
+  const selectBorne = (borne) => {
+    selectedBorne.value = borne;
+  };
 
-    const getFormulesForSelectedBorne = computed(() => {
-      const borne = bornes.find(b => b.name === selectedBorne.value.name);
-      return borne ? borne.formules : null;
+  const getFormulesForSelectedBorne = computed(() => {
+    const borne = bornes.find(b => b.name === selectedBorne.value.name);
+    return borne ? borne.formules : null;
+  });
+
+  // Fonction JavaScript pour simuler la fonction asset() de Laravel
+  const asset = (path) => {
+  const baseUrl = window.location.origin;
+  return `${baseUrl}/${path}`;
+  };
+
+  const addBorneAndFormuleToCart = (borneSelected, formuleSelected) => {  
+    addBorne({ 
+      borne: borneSelected,
+      formule: formuleSelected,
+      options: [],
+      packs: []
     });
-  
-    // Fonction JavaScript pour simuler la fonction asset() de Laravel
-    const asset = (path) => {
-    const baseUrl = window.location.origin;
-    return `${baseUrl}/${path}`;
-    };
 
-    const addBorneAndFormuleToCart = (borneSelected, formuleSelected) => {  
-      addBorne({ 
-        borne: borneSelected,
-        formule: formuleSelected,
-        options: [],
-        packs: []
-      });
-
-      emit('goToNext')
-    };
+    emit('goToNext')
+  };
 </script>
   

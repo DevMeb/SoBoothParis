@@ -27,7 +27,7 @@ class DevisParticulierController extends Controller
                 $validatedData['information'],
                 $validatedData['locationEvent'],
                 $validatedData['decouverte'],
-                ['cart' => json_encode($validatedData['cart'])] // Stocker le cart comme JSON
+                ['cart' => $validatedData['cart']] // Stocker le cart comme JSON
             );
 
             $snakCaseFlattenedData = $this->convertKeysToSnakeCase($flattenedData);
@@ -36,7 +36,7 @@ class DevisParticulierController extends Controller
             return response()->json([
                 'success' => true,
                 'message' => 'Devis enregistré avec succès',
-                'data' => $particulierQuote
+                'devis' => $particulierQuote
             ], 201); // 201 pour Created
 
         } catch (\Illuminate\Database\QueryException $e) {

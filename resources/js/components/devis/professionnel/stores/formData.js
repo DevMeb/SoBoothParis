@@ -133,7 +133,7 @@ export const useFormDataPro = defineStore('formDataPro', () => {
      * Sauvegarder le devis dans la base de données via une API
      */
     const saveDevis = async (data, jwtToken) => {
-        return await axios.post('/api/save-devis-pro', data, {
+        return await axios.post('/api/devis-pro/save', data, {
             headers: {
                 Authorization: `Bearer ${jwtToken}`,
             },
@@ -143,8 +143,8 @@ export const useFormDataPro = defineStore('formDataPro', () => {
     /**
      * Envoyer l'email via une API
      */
-    const sendEmail = async (data, jwtToken) => {
-        await axios.post('/api/send-email-pro', data, {
+    const sendEmail = async (devisId, jwtToken) => {
+        await axios.post(`/api/devis-pro/send-email/${devisId}`, {}, { // Le corps de la requête est vide ici
             headers: {
                 Authorization: `Bearer ${jwtToken}`,
             },
@@ -207,9 +207,9 @@ export const useFormDataPro = defineStore('formDataPro', () => {
             // Enregistrement du devis
             const responseDevis = await saveDevis(allData, jwtToken);
 
-            console.log('RESPONSE SAVE DEVIS', responseDevis.data.devis.id) 
             if (responseDevis.data.success) {
-                await sendEmail(allDataPro, jwtToken);
+                const devisId = responseDevis.data.devis.id
+                await sendEmail(devisId, jwtToken);
             }
                 
             return true; 

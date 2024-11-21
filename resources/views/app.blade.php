@@ -30,7 +30,7 @@
                 @yield('content')
             </main>
 
-            @if (Route::currentRouteName() !== 'devis' && !Str::startsWith(Route::currentRouteName(), 'admin'))
+            @if (Route::currentRouteName() !== 'devis' && !Str::startsWith(Route::currentRouteName(), 'admin') && Route::currentRouteName() !== 'login')
             <footer>
                 <footer-component>
                     <template v-slot:social-icons>

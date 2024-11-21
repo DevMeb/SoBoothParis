@@ -5,6 +5,7 @@ import FormulaireOffre from './FormulaireOffre.vue';
 import FormulaireContact from './FormulaireContact.vue';
 import FormulaireLocationEvent from './FormulaireLocationEvent.vue';
 import FormulaireDecouverte from './FormulaireDecouverte.vue';
+import RemerciementParticulier from './RemerciementParticulier.vue';
 
 export {
     FormulaireEvenementParticulier,
@@ -14,4 +15,5 @@ export {
     FormulaireContact,
     FormulaireLocationEvent,
     FormulaireDecouverte,
+    RemerciementParticulier,
 }

@@ -3,7 +3,8 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\DevisParticulierRequest;
-use App\Http\Requests\DevisProRequest;
+use App\Models\DevisParticulier;
+use App\Models\DevisPro;
 use App\Services\MailService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Log;
@@ -21,24 +22,22 @@ class MailController extends Controller
     /**
      * Envoyer le devis par email
      *
-     * @param DevisProRequest $request
+     * @param int $id
      * @return JsonResponse
      */
-    public function sendMailPro(DevisProRequest $request): JsonResponse
+    public function sendMailPro(int $id): JsonResponse
     {
         try {
-            //throw new Error('TEST ERROR MAIL');
-            // Validation des données est déjà gérée dans la Request
-            $validatedData = $request->validated();
+
+            $devisPro = DevisPro::findOrFail($id); // Renvoie une 404 si non trouvé
 
             // Utilisation du service pour envoyer l'email
-            $this->mailService->sendRecapEmailPro($validatedData);
+            $this->mailService->sendRecapEmailPro($devisPro->toArray());
 
             // Retourner une réponse JSON en cas de succès
             return response()->json([
                 'success' => true,
-                'message' => 'Devis enregistré avec succès',
-                'data' => $validatedData
+                'message' => 'Email envoyé avec succès',
             ], 200); // 201 pour Created
 
         } catch (\Exception $e) {
@@ -57,24 +56,25 @@ class MailController extends Controller
     /**
      * Envoyer le devis par email
      *
-     * @param DevisParticulierRequest $request
+     * @param int $id
      * @return JsonResponse
      */
-    public function sendMailParticulier(DevisParticulierRequest $request): JsonResponse
+    public function sendMailParticulier(int $id): JsonResponse
     {
         try {
-            //throw new Error('TEST ERROR MAIL');
-            // Validation des données est déjà gérée dans la Request
-            $validatedData = $request->validated();
+
+            $devisParticulier = DevisParticulier::findOrFail($id); // Renvoie une 404 si non trouvé
 
             // Utilisation du service pour envoyer l'email
-            $this->mailService->sendRecapEmailParticulier($validatedData);
+
+            //dd($devisParticulier->toArray());
+
+            $this->mailService->sendRecapEmailParticulier($devisParticulier->toArray());
 
             // Retourner une réponse JSON en cas de succès
             return response()->json([
                 'success' => true,
-                'message' => 'Devis enregistré avec succès',
-                'data' => $validatedData
+                'message' => 'Email envoyé avec succès',
             ], 200); // 201 pour Created
 
         } catch (\Exception $e) {

@@ -8,8 +8,9 @@ export default {
   theme: {
     extend: {
       screens: {
-        'nav-dropdown': '870px',
-        'md': '820px',
+        'nav-dropdown': '890px',
+        'xs': '375px',
+        'md': '768px',
         'lg': '1440px'
       },
       fontFamily: {
@@ -72,7 +73,10 @@ export default {
       },
       margin: {
         'sm': '70px',
-      }
+      },
+      boxShadow: {
+        'multi-color': '-12px 7px 25px 1px #4a31d3, 0px 16px 16px 0px #f2371f, 0px 0px 10px 3px #ee46d3',
+      },
     },
   },
   plugins: [

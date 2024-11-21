@@ -71,7 +71,7 @@
       @updateStep="handleUpdateStep"
     />
 
-    <RemerciementPro v-if="step === 9" />
+    <RemerciementParticulier v-if="step === 9" />
 
   </template>
     
@@ -91,6 +91,7 @@ import {
   FormulaireContact,
   FormulaireLocationEvent,
   FormulaireDecouverte,
+  RemerciementParticulier,
  } from './particulier';
 
 import { useCartStore } from '@/devis/particulier/stores/cart';

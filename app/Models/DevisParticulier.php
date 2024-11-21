@@ -21,4 +21,16 @@ class DevisParticulier extends Model
         'objective', 'event_type',  'special_request',
         'cart',
     ];
+
+    // Mutateur pour décoder le champ `cart` en array lors de l'accès
+    public function getCartAttribute($value)
+    {
+        return json_decode($value, true); // Décoder le JSON en array
+    }
+
+    // Accessor pour s'assurer que lors de la sauvegarde dans la base de données, `cart` est converti en JSON
+    public function setCartAttribute($value)
+    {
+        $this->attributes['cart'] = json_encode($value); // Encoder le tableau en JSON
+    }
 }

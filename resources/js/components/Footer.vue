@@ -57,15 +57,15 @@ const navigation = {
 
     <hr class="hidden lg:block w-full border-t-2 border-white">
 
-    <div class="flex flex-col lg:flex-row lg:justify-between gap-y-xs lg:w-full text-center">
+    <div class="flex flex-col items-center justify-center lg:flex-row lg:justify-between gap-y-xs text-center">
       <div class="flex flex-col gap-y-xs">
         <h3 class="title_base text-white text-xs_mobile md:text-xl lg:text-lg lg:text-left">Inscrivez-vous à notre newsletter</h3>
-        <p class="p_white font-raleway text-xs md:text-sm lg:text-base text-center whitespace-nowrap	">Recevez un bon de réduction en vous inscrivant à la newsletter.</p>
+        <p class="p_white font-raleway text-xs md:text-sm lg:text-base text-center">Recevez un bon de réduction en vous inscrivant à la newsletter.</p>
       </div>
 
       <div class="flex flex-col gap-y-xs lg:flex-row lg:w-1/3 lg:gap-x-2">
         <input type="email" placeholder="Entrez votre adresse mail" class="w-full p-2 rounded mt-4 bg-[#a6a6a6] text-white placeholder-white placeholder:text-center " />
-        <button class="button_base uppercase w-1/3 lg:w-full mt-2 mx-auto block">S'inscrire</button>
+        <button class="button_base uppercase mt-2">S'inscrire</button>
       </div>
       
       
