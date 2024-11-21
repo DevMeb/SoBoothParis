@@ -3,6 +3,7 @@
       <!-- Titre avec fond rouge -->
       <div class="w-full bg-red-600 text-white text-center py-2">
         <h1 class="title_base text-white text-2xl font-bold">Offre Limitée</h1>
+        <h1 class="title_base text-white text-2xl font-bold">Offre Limitée</h1>
       </div>
   
       <div class="flex flex-col lg:flex-row gap-20 items-center justify-center">
@@ -26,8 +27,10 @@
   
           <!-- Boutons -->
           <div class="flex flex-col gap-4 w-full">
+          <div class="flex flex-col gap-4 w-full">
             <!-- Bouton Ajouter au panier -->
             <button 
+              class="bg-color-blue-sky text-white py-1 px-6 rounded-xl text-xl font-bold border-solid border-black border-2" 
               class="bg-color-blue-sky text-white py-1 px-6 rounded-xl text-xl font-bold border-solid border-black border-2" 
               @click="addToCart"
             >
@@ -68,6 +71,7 @@
   // Indicateur de proposition pour suivre la séquence des propositions de bornes
   const borneStep = ref(0);  // borneStep 0 : première proposition, borneStep 1 : deuxième proposition
   
+  // Proposer une nouvelle borne en fonction de la borne courante et de l'étape actuelle
   // Proposer une nouvelle borne en fonction de la borne courante et de l'étape actuelle
   const proposedBorne = computed(() => {
     if (currentBorne.name === 'Photobooth' || currentBorne.name === 'Miroir Magique') {
@@ -114,6 +118,7 @@
   });
   
   // Fonction pour ajouter la borne avec la formule et le prix réduit au panier
+  
   
   const addToCart = () => {
     // Vérifier si la borne proposée a un prix réduit (discount)
