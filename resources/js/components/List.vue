@@ -19,14 +19,15 @@ const props = defineProps(['localités']);
 -->
 
 <template>
-  <div class="mx-auto max-w-7xl px-6 lg:px-8">
-    <ul role="list" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <li v-for="localité in localités" :key="localité.id" class="col-span-1 divide-y divide-gray-200 rounded-lg bg-white shadow">
+  <!--
+  <div class="mx-auto max-w-7xl py-6 lg:py-8">
+    <ul role="list" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <li v-for="localité in localités" :key="localité.id" class="col-span-1 rounded-lg bg-color-blue-sky shadow">
         <a :href="`localité/${localité.slug}-${localité.id}`" class="focus:outline-none">
           <div class="flex w-full items-center justify-between space-x-6 p-6">
             <div class="flex-1 truncate">
               <div class="flex items-center space-x-3">
-                <h3 class="truncate text-sm font-medium text-gray-900">{{ localité.name }}</h3>
+                <h3 class="p_white">{{ localité.name }}</h3>
               </div>
             </div>
           </div>
@@ -34,6 +35,23 @@ const props = defineProps(['localités']);
       </li>
     </ul>
   </div>
+-->
+<section class="flex items-center justify-center flex-grow">
+  <div class="grid grid-cols-2 lg:grid-cols-3 gap-sm p-6 w-full">
+    <a v-for="localité in localités" :key="localité.id" :href="`localité/${localité.slug}-${localité.id}`" class="focus:outline-none w-full h-full">
+      <div class="p_white 
+        text-xl md:text-2xl lg:text-3xl bg-color-blue-sky 
+        text-center py-4 shadow hover:bg-gray-200 
+        hover:text-color-dark cursor-pointer rounded-3xl"
+        
+      >
+        {{ localité.name }}
+      </div>
+    </a>
+  </div>
+</section>
+
+
 </template>
 
 

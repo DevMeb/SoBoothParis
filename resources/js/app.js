@@ -1,14 +1,14 @@
 import "./bootstrap";
 
 import { createApp } from "vue";
+import { createPinia } from 'pinia'
 
+const pinia = createPinia()
 const app = createApp({});
 
-import * as imagesComponents from './components/images';
 import * as titlesComponents from './components/titles';
 import * as textsComponents from './components/textes';
-import * as buttonsComponents from './components/buttons';
-import * as cardsIcones from './components/cards';
+import * as devisComponents from './components/devis';
 
 
 // Fonction pour enregistrer les composants globalement
@@ -18,25 +18,18 @@ const registerComponents = (components) => {
   });
 };
 
-registerComponents(imagesComponents);
 registerComponents(titlesComponents);
 registerComponents(textsComponents);
-registerComponents(buttonsComponents);
-registerComponents(cardsIcones);
+registerComponents(devisComponents);
 
 import Navbar from "@/Navbar.vue";
-import ImageHeader from "@/ImageHeader.vue";
-import ContentSection from "@/ContentSection.vue";
 import Footer from "@/Footer.vue";
-import CardBornes from "@/CardBornes.vue"
-import CardBornes2 from "@/CardBornes2.vue"
 import TableAdmin from "@/TableAdmin.vue"
 import TableLocalité from "@/TableLocalité.vue"
 import FormArticle from '@/FormArticle.vue'
 import FormLocalité from '@/FormLocalité.vue'
 
 import ErrorAlert from '@/ErrorAlert.vue'
-import SidebarAdmin from '@/SidebarAdmin.vue'
 import SuccessAlert from '@/SuccessAlert.vue'
 import ConfirmationDialog from '@/ConfirmationDialog.vue'
 import Login from '@/Login.vue'
@@ -50,17 +43,12 @@ import Avis from '@/Avis.vue'
 import Faq from '@/Faq.vue'
 
 app.component("navbar", Navbar);
-app.component("image-header", ImageHeader);
-app.component("content-section", ContentSection);
 app.component("footer-component", Footer);
-app.component("card-bornes", CardBornes);
-app.component("card-bornes2", CardBornes2);
 app.component("table-admin", TableAdmin);
 app.component("table-localité", TableLocalité);
 app.component("form-article", FormArticle);
 app.component("form-localité", FormLocalité);
 app.component("error-alert", ErrorAlert);
-app.component("sidebar-admin", SidebarAdmin);
 app.component("success-alert", SuccessAlert);
 app.component("confirmation-dialog", ConfirmationDialog);
 app.component("login", Login);
@@ -69,7 +57,7 @@ app.component("avis", Avis);
 app.component("faq", Faq);
 app.component("select-image", SelectImage);
 
-
+app.use(pinia)
 app.mount("#app");
 
 /** Caroussel for locality **/
@@ -162,7 +150,6 @@ document.addEventListener("DOMContentLoaded", function() {
     //Circles stats
 
     function updateProgressCircles() {
-      console.log('ICI MEC')
       const circles = document.querySelectorAll('.progress-circle');
       circles.forEach(circle => {
           const percentage = circle.getAttribute('data-percentage');
@@ -179,4 +166,68 @@ document.addEventListener("DOMContentLoaded", function() {
   
   updateProgressCircles();
   window.addEventListener('resize', updateProgressCircles);
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("Script chargé");
+
+  // Fonction pour animer un mot
+  function animateText(target) {
+      const letters = target.querySelectorAll(".letter");
+      if (letters.length === 0) {
+          console.error("Aucune lettre trouvée avec la classe 'letter'");
+          return;
+      }
+
+      console.log(`Animation des lettres pour : ${target.id}`);
+      letters.forEach((letter, index) => {
+          setTimeout(() => {
+              letter.style.opacity = 1;
+              letter.style.transform = "translateY(0)";
+          }, index * 100); // Delay between letters (100ms here)
+      });
+  }
+
+  // Intersection Observer pour détecter la visibilité
+  const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+              console.log(`${entry.target.id} est visible`);
+              setTimeout(() => {
+                  animateText(entry.target);
+              }, 500); // Délai de 0.5 seconde avant l'animation
+              observer.unobserve(entry.target); // Stop observing after animation
+          }
+      });
+  });
+
+  // Ciblez tous les mots à animer
+  const targets = document.querySelectorAll("#animated-text, #animated-varied");
+  if (targets.length === 0) {
+      console.error("Aucun élément cible trouvé pour l'animation");
+      return;
+  }
+
+  targets.forEach((target) => observer.observe(target));
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+  const uploadSection = document.getElementById('upload-section');
+  const selectSection = document.getElementById('select-section');
+  const switchToSelect = document.getElementById('switch-to-select');
+  const switchToUpload = document.getElementById('switch-to-upload');
+
+  if (switchToSelect) {
+      switchToSelect.addEventListener('click', () => {
+          uploadSection.style.display = 'none';
+          selectSection.style.display = 'block';
+      });
+  }
+
+  if (switchToUpload) {
+      switchToUpload.addEventListener('click', () => {
+          selectSection.style.display = 'none';
+          uploadSection.style.display = 'block';
+      });
+  }
 });

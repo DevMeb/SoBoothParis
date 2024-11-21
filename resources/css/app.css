@@ -10,6 +10,7 @@
 main {
   overflow-x: hidden;
 }
+
 /* Local Font-Face Definitions */
 @font-face {
   font-family: 'Agrandir';
@@ -113,7 +114,7 @@ main {
   }
 
   .title_card {
-    @apply bg-color-dark rounded px-1 py-0;
+    @apply bg-color-dark rounded-2xl px-1 py-0;
   }
   
   /* Paragraphes */
@@ -128,7 +129,7 @@ main {
   }
 
   .p_savoir_faire {
-    @apply font-catamaran text-white text-center font-bold text-lg md:text-xl leading-6;
+    @apply font-coolvetica text-white text-center text-lg md:text-xl leading-6;
   }
 
   /* Shadow */
@@ -156,8 +157,22 @@ main {
   .button_base {
     @apply font-coolvetica bg-color-blue-sky text-white  
     px-2.5 py-1 text-xl rounded-lg
-    md:px-3 md:py-2 md:text-2xl md:rounded-xl
-    lg:px-3.5 lg:py-2.5 lg:text-3xl lg:rounded-2xl;
+    md:px-5 md:py-1.5 md:text-2xl md:rounded-xl
+    shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)];
+  }
+
+  .button_navbar {
+    @apply font-coolvetica bg-color-blue-sky text-white  
+    px-2.5 py-1 text-xl rounded-lg
+    shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)];
+  }
+
+  .button_navbar:hover {
+    @apply bg-color-dark shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.6)];
+  }
+
+  .button_base:hover {
+    @apply bg-color-dark shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.6)];
   }
 
   .button_base_shadow {
@@ -165,12 +180,11 @@ main {
   }
 
   .button_rainbow {
-    @apply mt-8 shadow-[-12px_7px_25px_1px_#9C23DD,0px_16px_16px_0px_#00C2FF] 
+    @apply mt-8 shadow-multi-color 
     font-coolvetica rounded-md text-white bg-color-blue-sky 
     bg-gradient-to-r from-color-start-rainbow to-color-end-rainbow
     px-2.5 py-1 text-xl 
     md:px-3 md:py-2 md:text-2xl
-    lg:px-3.5 lg:py-3 lg:text-3xl
     max-w-[150px] md:max-w-[200px] lg:max-w-full;
   }
 }
@@ -279,6 +293,20 @@ main {
   .slider-1 {
     height: 35vh; /* Hauteur encore réduite pour les très petits écrans */
   }
+}
+
+.letter {
+  display: inline-block;
+  opacity: 0; /* Caché par défaut */
+  transform: translateY(100%); /* En dehors de la vue */
+  transition: transform 0.3s ease, opacity 0.3s ease; /* Animation fluide */
+}
+
+/* Cercle de progression */
+.progress-circle {
+  stroke-dasharray: 0 100; /* Cercle non rempli au départ */
+  stroke-dashoffset: 0;
+  transition: stroke-dasharray 1.5s ease; /* Animation fluide */
 }
 
 

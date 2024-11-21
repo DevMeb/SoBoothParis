@@ -1,11 +1,12 @@
 <?php
 
 use App\Http\Controllers\Admin\ArticleController;
+use App\Http\Controllers\Admin\DevisProController;
 use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
-use App\Models\Localité;
 use Illuminate\Support\Facades\Route;
+use App\Services\JwtService;
 
 /*
 |--------------------------------------------------------------------------
@@ -30,7 +31,11 @@ Route::get('/tarifs', function () {
     return view('tarif');
 })->name('tarif');
 
-
+Route::get('/devis', function () {
+    
+    $jwt = JwtService::generate();
+    return view('devis', compact(('jwt')));
+})->name('devis');
 
 Route::prefix('localité')->name('localité.')->group(function () {
 
@@ -58,4 +63,5 @@ Route::delete('/logout', [AuthController::class, 'logout'])
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
     Route::resource('article', ArticleController::class)->except('show');
     Route::resource('localité', LocalitéController::class)->except('show');
+    Route::resource('devis-pro', DevisProController::class)->only(['index', 'show']);
 });

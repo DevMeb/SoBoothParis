@@ -31,9 +31,9 @@
   ]
 </script>
 <template>
-    <div class="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8 lg:py-40">
+    <div class="mx-auto max-w-7xl px-6 pt-24 sm:py-32 lg:px-8 lg:py-40">
         <div class="mx-auto max-w-4xl divide-y divide-gray-900/10">
-          <h2 class="text-2xl font-bold leading-10 tracking-tight text-[#00283d]">FAQs</h2>
+          <h2 class="text-3xl font-bold leading-10 tracking-tight text-[#00283d]">FAQ</h2>
           <dl class="mt-10 space-y-6 divide-y divide-gray-900/10">
             <Disclosure as="div" v-for="faq in faqs" :key="faq.question" class="pt-6" v-slot="{ open }">
               <dt>
@@ -46,7 +46,7 @@
                 </DisclosureButton>
               </dt>
               <DisclosurePanel as="dd" class="mt-2 pr-12">
-                <p class="text-base leading-7 text-[#00283d] font-semibold">{{ faq.answer }}</p>
+                <p class="text-base leading-7 text-[#00283d] font-semibold text-justify">{{ faq.answer }}</p>
               </DisclosurePanel>
             </Disclosure>
           </dl>

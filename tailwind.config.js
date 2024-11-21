@@ -8,7 +8,9 @@ export default {
   theme: {
     extend: {
       screens: {
-        'md': '820px',
+        'nav-dropdown': '890px',
+        'xs': '375px',
+        'md': '768px',
         'lg': '1440px'
       },
       fontFamily: {
@@ -36,10 +38,13 @@ export default {
         'color-dark': '#00283d',
         'color-blue-light': '#0085FC',
         'color-purple': '#AA2AAE',
+        'color-white': '#f2f2f2',
+        'color-green': '#56cf22',
       },
       fontSize: {
         'title_mobile': '26.6666px',
         'title_tablet': '33.3333px',
+        'xs_mobile': '13.3333px',
         'title_pc': '40px',
         'big_tablet': '66.667px',
         'big_pc': '53.333px',
@@ -68,7 +73,10 @@ export default {
       },
       margin: {
         'sm': '70px',
-      }
+      },
+      boxShadow: {
+        'multi-color': '-12px 7px 25px 1px #4a31d3, 0px 16px 16px 0px #f2371f, 0px 0px 10px 3px #ee46d3',
+      },
     },
   },
   plugins: [
