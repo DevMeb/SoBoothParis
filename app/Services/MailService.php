@@ -17,7 +17,7 @@ class MailService
      */
     public function sendRecapEmailPro(array $validatedData)
     {
-        Mail::to(env('EMAIL_DESTINAIRE'))->send(new RecapitulatifEmailPro($validatedData));
+        Mail::to(env('EMAIL_DESTINATAIRE'))->send(new RecapitulatifEmailPro($validatedData));
     }
 
     /**
@@ -28,6 +28,6 @@ class MailService
      */
     public function sendRecapEmailParticulier(array $validatedData)
     {
-        Mail::to(env('EMAIL_DESTINAIRE'))->send(new RecapitulatifEmailParticulier($validatedData));
+        Mail::to(env('EMAIL_DESTINATAIRE'))->send(new RecapitulatifEmailParticulier($validatedData));
     }
 }

@@ -1,5 +1,5 @@
 <template>
-  <section class="flex flex-col items-center justify-center min-h-screen w-full bg-color-dark px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
+  <section class="flex flex-col items-center justify-center min-h-screen w-full bg-color-dark px-sm py-sm gap-y-sm md:px-md md:py-4 md:gap-y-base lg:px-lg lg:gap-y-pc">
 
     <div v-if="apiErrorMessage" class="w-full lg:w-1/2 rounded-md bg-red-50 p-4 mb-12">
       <div class="flex">

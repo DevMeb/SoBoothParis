@@ -1,5 +1,5 @@
 <template>
-    <section class="flex flex-col items-center justify-center bg-color-dark w-full min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
+    <section class="flex flex-col items-center justify-center bg-color-dark w-full min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-4 md:gap-y-base lg:px-lg lg:gap-y-pc">
       <h1 class="title_base">Et si on discutait ?</h1>
   
       <div class="flex flex-col gap-y-sm md:gap-y-base lg:gap-y-pc font-normal">

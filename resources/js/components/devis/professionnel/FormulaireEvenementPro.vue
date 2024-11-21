@@ -1,5 +1,5 @@
 <template>
-  <section class="flex flex-col items-center justify-center min-h-screen w-full bg-color-dark min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
+  <section class="flex flex-col items-center justify-center min-h-screen w-full bg-color-dark min-h-screen px-sm py-sm gap-y-sm md:px-md md:py-4 md:gap-y-base lg:px-lg lg:gap-y-pc">
     <h1 class="title_base whitespace-nowrap">Information sur l'évènement</h1>
 
     <form class="grid grid-cols-1 md:grid-cols-2 gap-sm md:gap-base lg:gap-pc w-full" @submit.prevent="handleSubmit">
