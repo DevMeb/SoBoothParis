@@ -12,6 +12,7 @@ class DevisParticulier extends Model
     // Permet de caster la colonne 'cart' en JSON
     protected $casts = [
         'cart' => 'array',
+        'event_date' => 'datetime',
     ];
 
     protected $fillable = [

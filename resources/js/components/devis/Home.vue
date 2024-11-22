@@ -72,17 +72,6 @@
     />
 
     <RemerciementParticulier v-if="step === 9" />
-
-    <FormulaireDecouverte 
-      v-if="step === 8"
-      :jwtToken="jwtToken" 
-      @goToPrevious="goToOptions" 
-      @goToNext="goToNextStep"
-      @updateStep="handleUpdateStep"
-    />
-
-    <RemerciementParticulier v-if="step === 9" />
-
   </template>
     
 </template>

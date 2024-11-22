@@ -1,6 +1,6 @@
 @extends('app')
 
-@section('title', 'Administration')
+@section('title', 'Administration - Localité')
 
 @section('content')
 
@@ -112,8 +112,6 @@
     </div>
 
     <!-- Pagination -->
-    <div class="mt-4">
-        {{ $localités->links() }}
-    </div>
+    <pagination :pagination='@json($localités)'></pagination>
 </div>
 @endsection

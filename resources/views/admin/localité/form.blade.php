@@ -48,15 +48,17 @@
                                 class="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-gray-300 focus:ring-2 focus:ring-indigo-600 sm:text-sm"
                             />
                         </div>
-                        <div class="mt-4">
-                            <button 
-                                type="button" 
-                                id="switch-to-select" 
-                                class="text-indigo-600 hover:text-indigo-900 text-sm font-medium"
-                            >
-                                Choisir une image existante
-                            </button>
-                        </div>
+                        @if(!empty($images))
+                            <div class="mt-4">
+                                <button 
+                                    type="button" 
+                                    id="switch-to-select" 
+                                    class="text-indigo-600 hover:text-indigo-900 text-sm font-medium"
+                                >
+                                    Choisir une image existante
+                                </button>
+                            </div>
+                        @endif
                     </div>
 
                     <!-- Section Sélection masquée par défaut -->

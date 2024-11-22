@@ -1,5 +1,5 @@
 <template>
-    <section class="flex flex-col items-center justify-center w-full bg-color-dark min-h-screen w-full bg-color-dark px-sm py-sm gap-y-sm md:px-md md:py-0 md:gap-y-base lg:px-lg lg:gap-y-pc">
+    <section class="flex flex-col items-center justify-center w-full bg-color-dark min-h-screen w-full bg-color-dark px-sm py-sm gap-y-sm md:px-md md:py-4 md:gap-y-base lg:px-lg lg:gap-y-pc">
 
         <picture>
             <source media="(min-width: 820px)" :srcset="asset('images/logos/white/pc/big_pc.png')">

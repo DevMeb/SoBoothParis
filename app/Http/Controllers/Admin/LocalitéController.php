@@ -11,69 +11,64 @@ use Illuminate\Support\Str;
 class LocalitéController extends Controller
 {
     /**
-     * Display a listing of the resource.
+     * Affiche la liste des localités.
      */
     public function index()
     {
-        $localités = Localité::orderBy('created_at', 'desc')->paginate(10);
+        $localités = Localité::latest()->paginate(5);
 
-        $localités->transform(function ($localité) {
-            $localité->imageUrl = $this->generateImageUrl($localité->image);
-            return $localité;
-        });
+        $localités->setCollection(
+            $localités->getCollection()->map(function ($localité) {
+                $localité->imageUrl = $this->generateImageUrl($localité->image);
+                return $localité;
+            })
+        );
 
         return view('admin.localité.index', compact('localités'));
     }
 
     /**
-     * Show the form for creating a new resource.
+     * Affiche le formulaire de création.
      */
     public function create()
     {
-        $localité = new Localité();
         $images = $this->prepareImagesForSelect();
-
-        return view('admin.localité.form', compact('localité', 'images'));
+        return view('admin.localité.form', ['localité' => new Localité(), 'images' => $images]);
     }
 
     /**
-     * Store a newly created resource in storage.
+     * Enregistre une nouvelle localité.
      */
     public function store(LocalitéFormRequest $request)
     {
         $data = $this->prepareLocalitéData($request);
-        $data['image'] = $this->handleImagePath($request);
-
         Localité::create($data);
 
         return to_route('admin.localité.index')->with('success', "La localité a bien été créée.");
     }
 
     /**
-     * Show the form for editing the specified resource.
+     * Affiche le formulaire d'édition.
      */
     public function edit(Localité $localité)
     {
         $images = $this->prepareImagesForSelect();
-
         return view('admin.localité.form', compact('localité', 'images'));
     }
 
     /**
-     * Update the specified resource in storage.
+     * Met à jour une localité existante.
      */
     public function update(LocalitéFormRequest $request, Localité $localité)
     {
-        $data = $this->prepareLocalitéData($request);
-        $data['image'] = $this->handleImagePath($request, $localité);
-
+        $data = $this->prepareLocalitéData($request, $localité);
         $localité->update($data);
 
         return to_route('admin.localité.index')->with('success', "La localité a bien été modifiée.");
     }
 
     /**
-     * Remove the specified resource from storage.
+     * Supprime une localité.
      */
     public function destroy(Localité $localité)
     {
@@ -84,44 +79,41 @@ class LocalitéController extends Controller
     }
 
     /**
-     * Prepare data for storing/updating a localité.
+     * Prépare les données pour l'enregistrement ou la mise à jour.
      */
-    private function prepareLocalitéData(LocalitéFormRequest $request)
+    private function prepareLocalitéData(LocalitéFormRequest $request, Localité $localité = null): array
     {
         return array_merge(
             $request->validated(),
-            ['slug' => Str::slug($request->input('name'))]
+            [
+                'slug' => Str::slug($request->input('name')),
+                'image' => $this->handleImagePath($request, $localité),
+            ]
         );
     }
 
     /**
-     * Handle image upload or selection for a localité.
+     * Gère le téléversement ou la sélection d'une image pour une localité.
      */
-    private function handleImagePath(LocalitéFormRequest $request, Localité $localité = null)
+    private function handleImagePath(LocalitéFormRequest $request, Localité $localité = null): ?string
     {
-        $data = $request->validated();
-
-        // Si une nouvelle image est téléversée
         if ($request->hasFile('image')) {
-            if ($localité && $localité->image) {
-                Storage::disk('public')->delete($localité->image);
-            }
-            return $request->file('image')->store('localité', 'public');
+            $newImagePath = $request->file('image')->store('localité', 'public');
+
+            // Supprime l'ancienne image si elle n'est pas utilisée ailleurs
+            $this->deleteImageIfUnused($localité?->image, $localité?->id);
+
+            return $newImagePath;
         }
 
-        // Si une image existante est sélectionnée via imagePath
-        if (!empty($data['imagePath'])) {
-            return $data['imagePath'];
-        }
-
-        // Retourne l'image actuelle pour une modification ou null pour une création sans image
-        return $localité ? $localité->image : null;
+        // Retourne l'image sélectionnée ou conserve l'existante
+        return $request->input('imagePath', $localité?->image);
     }
 
     /**
-     * Delete an image if it's not used by another localité.
+     * Supprime une image si elle n'est pas utilisée par d'autres localités.
      */
-    private function deleteImageIfUnused($imagePath, $excludedId)
+    private function deleteImageIfUnused(?string $imagePath, ?int $excludedId): void
     {
         if (!$imagePath) {
             return;
@@ -137,24 +129,28 @@ class LocalitéController extends Controller
     }
 
     /**
-     * Prepare images for the select component.
+     * Prépare les images disponibles pour la sélection.
      */
-    private function prepareImagesForSelect()
+    private function prepareImagesForSelect(): array
     {
-        return Localité::select('id', 'image')->get()->map(function ($localité) {
-            return [
-                'id' => $localité->id,
-                'name' => 'Image numéro ' . $localité->id,
-                'path' => $localité->image,
-                'pathUrl' => $this->generateImageUrl($localité->image),
-            ];
-        })->toArray();
+        // Récupère les images distinctes
+        $images = Localité::select('image')
+            ->distinct() // S'assure que seules les images uniques sont sélectionnées
+            ->get();
+
+        // Mappe chaque image pour générer le tableau attendu
+        return $images->map(fn ($localité) => [
+            'name' => "Image disponible",
+            'path' => $localité->image,
+            'pathUrl' => $this->generateImageUrl($localité->image),
+        ])->toArray();
     }
 
+
     /**
-     * Generate a public URL for an image.
+     * Génère une URL publique pour une image.
      */
-    private function generateImageUrl($imagePath)
+    private function generateImageUrl(?string $imagePath): ?string
     {
         return $imagePath ? Storage::disk('public')->url($imagePath) : null;
     }
