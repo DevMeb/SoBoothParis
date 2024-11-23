@@ -1,3 +1,10 @@
+@php
+    use App\Services\JwtService;
+
+    // Générer le JWT
+    $jwt = JwtService::generate();
+@endphp
+
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
     <head>
@@ -32,7 +39,7 @@
 
             @if (Route::currentRouteName() !== 'devis' && !Str::startsWith(Route::currentRouteName(), 'admin') && Route::currentRouteName() !== 'login')
             <footer>
-                <footer-component>
+                <footer-component jwt="{{ $jwt }}">
                     <template v-slot:social-icons>
 
                         <picture>

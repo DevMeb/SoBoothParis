@@ -20,6 +20,10 @@ class VerifyJwtToken
     {
         $token = $request->header('Authorization');
 
+        if(!$token) {
+            return response()->json(['error' => 'Le token d\'autorisation est requis.'], 401);
+        }
+
         try {
             $decoded = JwtService::verify($token);
         } catch (ExpiredTokenException $e) {

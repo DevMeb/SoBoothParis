@@ -15,6 +15,7 @@
       { name: 'Localité', href: '/admin/localité', routeName: 'admin.localité' },
       { name: 'Devis PRO', href: '/admin/devis-pro', routeName: 'admin.devis-pro' },
       { name: 'Devis PARTICULIER', href: '/admin/devis-particulier', routeName: 'admin.devis-particulier' },
+      { name: 'Newsletter', href: '/admin/newsletter', routeName: 'admin.newsletter' },
   ]
 
   import Dropdown from '@/Dropdown.vue'
