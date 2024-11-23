@@ -1,8 +1,10 @@
 <?php
 
 use App\Http\Controllers\Admin\ArticleController;
+use App\Http\Controllers\Admin\DevisParticulierController;
 use App\Http\Controllers\Admin\DevisProController;
 use App\Http\Controllers\Admin\LocalitéController;
+use App\Http\Controllers\Admin\NewsletterController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
 use Illuminate\Support\Facades\Route;
@@ -60,8 +62,20 @@ Route::delete('/logout', [AuthController::class, 'logout'])
     ->middleware('auth')
     ->name('logout');
 
+
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
-    Route::resource('article', ArticleController::class)->except('show');
+
+    Route::get('/', function () {
+        return redirect()->route('admin.localité.index');
+    })->name('dashboard');
+
+    //Route::resource('article', ArticleController::class)->except('show');
     Route::resource('localité', LocalitéController::class)->except('show');
     Route::resource('devis-pro', DevisProController::class)->only(['index', 'show']);
+    Route::resource('devis-particulier', DevisParticulierController::class)->only(['index', 'show']);
+
+    Route::prefix('newsletter')->name('newsletter.')->group(function () {
+        Route::get('/', [NewsletterController::class, 'index'])->name('index'); // Liste des emails
+        Route::get('/export', [NewsletterController::class, 'export'])->name('export'); // Export CSV
+    });
 });

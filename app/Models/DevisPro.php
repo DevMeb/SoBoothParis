@@ -17,4 +17,9 @@ class DevisPro extends Model
         'guests_number', 'event_type', 'start_time', 'end_time', 'service',
         'objective', 'budget', 'format', 'special_request'
     ];
+
+    protected $casts = [
+        'event_date' => 'datetime',
+    ];
+    
 }

@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\DevisProController;
 use App\Http\Controllers\DevisParticulierController;
 use App\Http\Controllers\MailController;
+use App\Http\Controllers\NewsletterController;
 use Illuminate\Http\Request;
 
 /*
@@ -34,5 +35,7 @@ Route::middleware('api.jwt')->group(function () {
         Route::post('/save', [DevisParticulierController::class, 'saveDevis'])->name('devis.particulier.save');
         Route::post('/send-email/{id}', [MailController::class, 'sendMailParticulier'])->name('devis.particulier.sendEmail');
     });
+
+    Route::post('/newsletter/subscribe', [NewsletterController::class, 'subscribe']);
 
 });

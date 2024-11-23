@@ -37,6 +37,24 @@ class LocalitéFormRequest extends FormRequest
         ];
     }
 
+    protected function prepareForValidation()
+    {
+        // Assure qu'au moins 'image' ou 'imagePath' est présent à la création
+        $this->merge([
+            'imagePath' => $this->imagePath ?? null,
+            'image' => $this->image ?? null,
+        ]);
+    }
+
+    public function withValidator($validator)
+    {
+        $validator->after(function ($validator) {
+            if (!$this->image && !$this->imagePath) {
+                $validator->errors()->add('image', 'Vous devez fournir une image, soit téléversée soit existante.');
+            }
+        });
+    }
+
     /**
      * Get custom error messages for validation rules.
      */

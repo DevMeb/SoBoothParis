@@ -1,4 +1,71 @@
 <script setup>
+const props = defineProps({
+    jwt: {
+        type: String,
+        required: true
+    }
+});
+
+console.log('Received JWT:', props.jwt);
+
+import { ref } from 'vue';
+import axios from 'axios';
+
+// État de l'inscription
+const email = ref('');
+const isSubmitting = ref(false);
+const successMessage = ref('');
+const errorMessage = ref('');
+
+// Méthode pour envoyer l'email à l'API
+const subscribeToNewsletter = async () => {
+  console.log('SUBSCRIBE NEWSLETTER');
+  const defaultErrorMessage = 'Une erreur est survenue.';
+  const networkErrorMessage = 'Une erreur réseau est survenue. Veuillez réessayer.';
+  
+  successMessage.value = '';
+  errorMessage.value = '';
+  isSubmitting.value = true;
+
+  const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+  console.log('EMAIL VALUE', email.value);
+  
+  // Validation locale de l'email
+  if (!email.value || !isValidEmail(email.value)) {
+    errorMessage.value = 'Veuillez entrer une adresse email valide.';
+    isSubmitting.value = false;
+    return;
+  }
+
+  try {
+    const response = await axios.post('/api/newsletter/subscribe', { email: email.value }, {
+      headers: {
+        Authorization: `Bearer ${props.jwt}`,
+      },
+    });
+    successMessage.value = response.data.message || 'Vous êtes bien inscrit à notre newsletter !';
+    email.value = ''; // Réinitialise l'input après succès
+  } catch (error) {
+    errorMessage.value = networkErrorMessage
+    if (error.response && error.response.data) {
+      if (error.response.data.errors) {
+        errorMessage.value = Object.values(error.response.data.errors).join(' ');
+      } else if (error.response.data.error) {
+        errorMessage.value = error.response.data.error || defaultErrorMessage;
+      }
+    } else {
+      errorMessage.value = networkErrorMessage;
+    }
+  } finally {
+    isSubmitting.value = false;
+  }
+};
+
+
+
+
+
 const navigation = {
   bornes: [
     { name: 'Photobooth', href: '#' },
@@ -57,18 +124,28 @@ const navigation = {
 
     <hr class="hidden lg:block w-full border-t-2 border-white">
 
-    <div class="flex flex-col items-center justify-center lg:flex-row lg:justify-between gap-y-xs text-center">
+    <div class="flex flex-col items-center justify-center lg:flex-row lg:justify-between gap-y-xs text-center w-2/3">
       <div class="flex flex-col gap-y-xs">
         <h3 class="title_base text-white text-xs_mobile md:text-xl lg:text-lg lg:text-left">Inscrivez-vous à notre newsletter</h3>
         <p class="p_white font-raleway text-xs md:text-sm lg:text-base text-center">Recevez un bon de réduction en vous inscrivant à la newsletter.</p>
       </div>
 
       <div class="flex flex-col gap-y-xs lg:flex-row lg:w-1/3 lg:gap-x-2">
-        <input type="email" placeholder="Entrez votre adresse mail" class="w-full p-2 rounded mt-4 bg-[#a6a6a6] text-white placeholder-white placeholder:text-center " />
-        <button class="button_base uppercase mt-2">S'inscrire</button>
+        <input v-model="email" :disabled="isSubmitting" type="email" placeholder="Entrez votre adresse mail" class="w-full p-2 rounded mt-4 bg-[#a6a6a6] text-white placeholder-white placeholder:text-center " />
+        
+        <button @click="subscribeToNewsletter" :disabled="isSubmitting" type="button" class="button_base uppercase mt-2 flex items-center justify-center">
+          <svg v-if="isSubmitting" class="animate-spin -ml-1 mr-3 h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <span>S'inscrire</span>
+        </button>
       </div>
-      
-      
+
+      <div class="mt-4">
+        <p v-if="successMessage" class="text-green-500">{{ successMessage }}</p>
+        <p v-if="errorMessage" class="text-red-500">{{ errorMessage }}</p>
+      </div>
     </div>
 
     <hr class="hidden lg:block w-full border-t-2 border-white">
@@ -79,7 +156,7 @@ const navigation = {
         <slot name="social-icons"></slot>
       </div>
       <p class="mt-4 p_white font-raleway text-xs md:text-sm lg:text-base text-center whitespace-nowrap">
-        Copyrights © {{ new Date().getFullYear() }} So Booth Paris. Tous droits réservés.
+        Copyrights © {{ new Date().getFullYear() }} So Booth Paris. Tous droits réservés. Made with love by DevMeb.
       </p>
     </div>
   </div>

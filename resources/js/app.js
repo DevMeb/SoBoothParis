@@ -32,7 +32,6 @@ import FormLocalité from '@/FormLocalité.vue'
 import ErrorAlert from '@/ErrorAlert.vue'
 import SuccessAlert from '@/SuccessAlert.vue'
 import ConfirmationDialog from '@/ConfirmationDialog.vue'
-import Login from '@/Login.vue'
 
 import List from '@/List.vue'
 
@@ -41,6 +40,8 @@ import SelectImage from '@/SelectImage.vue'
 import Avis from '@/Avis.vue'
 
 import Faq from '@/Faq.vue'
+
+import Pagination from "./components/Pagination.vue";
 
 app.component("navbar", Navbar);
 app.component("footer-component", Footer);
@@ -51,11 +52,11 @@ app.component("form-localité", FormLocalité);
 app.component("error-alert", ErrorAlert);
 app.component("success-alert", SuccessAlert);
 app.component("confirmation-dialog", ConfirmationDialog);
-app.component("login", Login);
 app.component("list", List);
 app.component("avis", Avis);
 app.component("faq", Faq);
 app.component("select-image", SelectImage);
+app.component("pagination", Pagination);
 
 app.use(pinia)
 app.mount("#app");
