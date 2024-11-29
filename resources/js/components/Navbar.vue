@@ -23,7 +23,7 @@
 
   const itemsLocations = [
     { name: 'Location Photobooth', href: '/', routeName: 'location' },
-    { name: 'Location Photobooth', href: '/', routeName: 'location' },
+    { name: 'Location Photobooth Mariage', href: '/mariage', routeName: 'location.mariage' },
     { name: 'Location Photobooth', href: '/', routeName: 'location' },
 
   ]
