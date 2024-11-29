@@ -13,6 +13,9 @@ services:
       - "9000:9000" # PHP-FPM
     env_file:
       - .env
+    environment:
+      WWWUSER: ${UID:-1000}
+      WWWGROUP: ${GID:-1000}
 
   node:
     image: node:18-alpine
