@@ -24,7 +24,7 @@
   const itemsLocations = [
     { name: 'Photobooth Mariage', href: '/photobooth-mariage', routeName: 'mariage' },
     { name: 'Photobooth Anniversaire', href: '/photobooth-anniversaire', routeName: 'anniversaire' },
-    { name: 'Location Photobooth', href: '/', routeName: 'location' },
+    { name: 'Photobooth Entreprise', href: '/photobooth-entreprise', routeName: 'entreprise' },
 
   ]
 

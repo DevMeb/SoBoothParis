@@ -33,6 +33,10 @@ Route::get('/photobooth-anniversaire', function () {
     return view('locations/anniversaire');
 })->name('anniversaire');
 
+Route::get('/photobooth-entreprise', function () {
+    return view('locations/entreprise');
+})->name('entreprise');
+
 Route::get('/tarifs', function () {
     return view('tarif');
 })->name('tarif');
