@@ -25,9 +25,9 @@ Route::get('/', function () {
     return view('welcome');
 })->name('accueil');
 
-Route::get('/locations', function () {
-    return view('location');
-})->name('location');
+Route::get('/photobooth-mariage', function () {
+    return view('locations/mariage');
+})->name('mariage');
 
 Route::get('/tarifs', function () {
     return view('tarif');

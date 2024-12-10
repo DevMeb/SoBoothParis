@@ -6,8 +6,6 @@ const props = defineProps({
     }
 });
 
-console.log('Received JWT:', props.jwt);
-
 import { ref } from 'vue';
 import axios from 'axios';
 
@@ -29,8 +27,6 @@ const subscribeToNewsletter = async () => {
 
   const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
-  console.log('EMAIL VALUE', email.value);
-  
   // Validation locale de l'email
   if (!email.value || !isValidEmail(email.value)) {
     errorMessage.value = 'Veuillez entrer une adresse email valide.';
@@ -151,11 +147,11 @@ const navigation = {
     <hr class="hidden lg:block w-full border-t-2 border-white">
 
     
-    <div class="flex flex-col lg:flex-row lg:flex-row-reverse lg:w-full lg:justify-between gap-y-xs text-center">
+    <div class="flex flex-col lg:flex-row lg:flex-row-reverse w-3/4 lg:w-full lg:justify-between gap-y-xs text-center">
       <div class="flex space-x-3 justify-center">
         <slot name="social-icons"></slot>
       </div>
-      <p class="mt-4 p_white font-raleway text-xs md:text-sm lg:text-base text-center whitespace-nowrap">
+      <p class="mt-4 p_white font-raleway text-xs md:text-sm lg:text-base text-center">
         Copyrights © {{ new Date().getFullYear() }} So Booth Paris. Tous droits réservés. Made with love by DevMeb.
       </p>
     </div>

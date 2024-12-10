@@ -530,7 +530,7 @@
 <section class="section_base gap-y-sm">
     <h2 class="font-sf-pro-display text-center text-title_mobile md:text-title_tablet lg:text-title_pc text-color-blue-sky">
         Des formats de cadre photo 
-        <span id="animated-varied" class="title_card  px-4">
+        <span id="animated-varied" class="title_card  px-4 whitespace-nowrap">
             <span class="letter">v</span>
             <span class="letter">a</span>
             <span class="letter">r</span>
@@ -726,32 +726,34 @@
 <section class="section_base_padding_bottom grid grid-cols-1 gap-lg md:grid-cols-2 block lg:hidden">
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/1.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Filtre personnalisé" class="mx-auto md:ml-auto md:mr-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Filtre personnalisé" 
+            class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" 
+        />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/2.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Slowmotion" class="mx-auto md:mr-auto md:ml-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Slowmotion" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/3.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Galerie web" class="mx-auto md:ml-auto md:mr-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Galerie web" class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/4.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/4.png') }}" alt="Vidéo haute définition" class="mx-auto md:mr-auto md:ml-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/4.png') }}" alt="Vidéo haute définition" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/5.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/5.png') }}" alt="Partage des vidéos" class="mx-auto md:ml-auto md:mr-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/5.png') }}" alt="Partage des vidéos" class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/6.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/6.png') }}" alt="Éclairage LED" class="mx-auto md:mr-auto md:ml-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/6.png') }}" alt="Éclairage LED" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
     </picture>
 </section>
 
@@ -764,27 +766,27 @@
     
         <div class="flex space-x-4" id="carousel">
             <div id="1" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/1.png') }}" alt="Filtre Personnalisé">
+                <img src="{{ asset('images/cards/filtres/pc/1.png') }}" alt="Filtre Personnalisé" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="2" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/2.png') }}" alt="Slowmotion">
+                <img src="{{ asset('images/cards/filtres/pc/2.png') }}" alt="Slowmotion" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="3" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/3.png') }}" alt="Galerie Web">
+                <img src="{{ asset('images/cards/filtres/pc/3.png') }}" alt="Galerie Web" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="4" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/4.png') }}" alt="Partage des vidéos">
+                <img src="{{ asset('images/cards/filtres/pc/4.png') }}" alt="Partage des vidéos" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="5" class="vignette hidden cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/5.png') }}" alt="Éclairage LED">
+                <img src="{{ asset('images/cards/filtres/pc/5.png') }}" alt="Éclairage LED" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="6" class="vignette hidden cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/6.png') }}" alt="Vidéo Haute Définition">
+                <img src="{{ asset('images/cards/filtres/pc/6.png') }}" alt="Vidéo Haute Définition" class="border-4 border-color-end rounded-3xl">
             </div>
         </div>
     
@@ -832,49 +834,50 @@
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/1.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/1.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/1.png') }}" alt="Photo haute définition" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/1.png') }}" alt="Photo haute définition" 
+            class="mx-auto md:ml-auto md:mr-0 lg:mx-auto border-4 border-color-blue-sky rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/2.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/2.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/2.png') }}" alt="Flash professionel" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/2.png') }}" alt="Flash professionel" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/3.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/3.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/3.png') }}" alt="Filtre personnalisé" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/3.png') }}" alt="Filtre personnalisé" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/4.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/4.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/4.png') }}" alt="Galerie web" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/4.png') }}" alt="Galerie web" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/5.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/5.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/5.png') }}" alt="Impresion illimitées" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/5.png') }}" alt="Impresion illimitées" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/6.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/6.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/6.png') }}" alt="Partage par email" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/6.png') }}" alt="Partage par email" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/7.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/7.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/7.png') }}" alt="Écran tactile large" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/7.png') }}" alt="Écran tactile large" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/8.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/8.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Mode boomerang/GIF" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Mode boomerang/GIF" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 </section>
 
