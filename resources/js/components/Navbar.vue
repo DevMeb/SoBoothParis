@@ -25,7 +25,6 @@
     { name: 'Photobooth Mariage', href: '/photobooth-mariage', routeName: 'mariage' },
     { name: 'Photobooth Anniversaire', href: '/photobooth-anniversaire', routeName: 'anniversaire' },
     { name: 'Photobooth Entreprise', href: '/photobooth-entreprise', routeName: 'entreprise' },
-
   ]
 
   const iconsLocations = [
@@ -37,9 +36,9 @@
   ]
 
   const itemsBornes = [
-      'Photobooth',
-      'Miroir Magique',
-      '360 Vidéo booth',
+    { name: 'Photobooth Mirroir', href: '/photobooth-mirroir', routeName: 'photobooth' },
+    { name: 'Photobooth Anniversaire', href: '/photobooth-anniversaire', routeName: 'anniversaire' },
+    { name: 'Photobooth Entreprise', href: '/photobooth-entreprise', routeName: 'entreprise' },
   ]
 
   const iconsBornes = [
