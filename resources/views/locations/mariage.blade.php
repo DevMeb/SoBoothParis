@@ -343,9 +343,9 @@
             <picture>
                 <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/mariage/2.png') }}">
                 <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/mariage/2.png') }}">
-                <img src="{{ asset('images/evenements/mobile/mariage/2.png') }}" alt="Photobooth anniversaire" />
+                <img src="{{ asset('images/evenements/mobile/mariage/2.png') }}" alt="360 Videobooth Mariage" />
             </picture>
-            <h3 class="title_base text-white text-xl">Photobooth Anniversaire</h3>
+            <h3 class="title_base text-white text-xl">360 Videobooth Mariage</h3>
             <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
         </div>
     </div>
