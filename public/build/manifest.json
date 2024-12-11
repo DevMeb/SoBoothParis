@@ -1,0 +1,102 @@
+{
+  "public/images/logos/white/mobile/big.png": {
+    "file": "assets/big-qIJB6fT9.png",
+    "src": "public/images/logos/white/mobile/big.png"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-rhewdw9G.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/fonts/Agrandir/Agrandir.otf": {
+    "file": "assets/Agrandir-3HC-w6xV.otf",
+    "src": "resources/fonts/Agrandir/Agrandir.otf"
+  },
+  "resources/fonts/Agrandir/Agrandir.woff": {
+    "file": "assets/Agrandir-xhsuHLuP.woff",
+    "src": "resources/fonts/Agrandir/Agrandir.woff"
+  },
+  "resources/fonts/Agrandir/Agrandir.woff2": {
+    "file": "assets/Agrandir-TBS4Jx7W.woff2",
+    "src": "resources/fonts/Agrandir/Agrandir.woff2"
+  },
+  "resources/fonts/Anton/Anton.ttf": {
+    "file": "assets/Anton-_rOK5R4o.ttf",
+    "src": "resources/fonts/Anton/Anton.ttf"
+  },
+  "resources/fonts/Anton/Anton.woff": {
+    "file": "assets/Anton-QeUyd630.woff",
+    "src": "resources/fonts/Anton/Anton.woff"
+  },
+  "resources/fonts/Anton/Anton.woff2": {
+    "file": "assets/Anton-gioBF-MV.woff2",
+    "src": "resources/fonts/Anton/Anton.woff2"
+  },
+  "resources/fonts/Catamaran/Catamaran.ttf": {
+    "file": "assets/Catamaran-dKYuXfoq.ttf",
+    "src": "resources/fonts/Catamaran/Catamaran.ttf"
+  },
+  "resources/fonts/Catamaran/Catamaran.woff": {
+    "file": "assets/Catamaran-JaSTQ9wI.woff",
+    "src": "resources/fonts/Catamaran/Catamaran.woff"
+  },
+  "resources/fonts/Catamaran/Catamaran.woff2": {
+    "file": "assets/Catamaran-hs8fAkrq.woff2",
+    "src": "resources/fonts/Catamaran/Catamaran.woff2"
+  },
+  "resources/fonts/Coolvetica/Coolvetica.otf": {
+    "file": "assets/Coolvetica-tBNHKe4S.otf",
+    "src": "resources/fonts/Coolvetica/Coolvetica.otf"
+  },
+  "resources/fonts/Coolvetica/Coolvetica.woff2": {
+    "file": "assets/Coolvetica-CTC56m_I.woff2",
+    "src": "resources/fonts/Coolvetica/Coolvetica.woff2"
+  },
+  "resources/fonts/HK_Grotesk/HK_Grotesk.otf": {
+    "file": "assets/HK_Grotesk-Ppip-al6.otf",
+    "src": "resources/fonts/HK_Grotesk/HK_Grotesk.otf"
+  },
+  "resources/fonts/League_Spartan/League_Spartan.otf": {
+    "file": "assets/League_Spartan-R3JjiLcG.otf",
+    "src": "resources/fonts/League_Spartan/League_Spartan.otf"
+  },
+  "resources/fonts/League_Spartan/League_Spartan.woff": {
+    "file": "assets/League_Spartan-Qywzwh9b.woff",
+    "src": "resources/fonts/League_Spartan/League_Spartan.woff"
+  },
+  "resources/fonts/League_Spartan/League_Spartan.woff2": {
+    "file": "assets/League_Spartan-iNkTQMZq.woff2",
+    "src": "resources/fonts/League_Spartan/League_Spartan.woff2"
+  },
+  "resources/fonts/Raleway/Raleway.ttf": {
+    "file": "assets/Raleway-x0qoESnO.ttf",
+    "src": "resources/fonts/Raleway/Raleway.ttf"
+  },
+  "resources/fonts/Raleway/Raleway.woff": {
+    "file": "assets/Raleway-X6jvi-pI.woff",
+    "src": "resources/fonts/Raleway/Raleway.woff"
+  },
+  "resources/fonts/Raleway/Raleway.woff2": {
+    "file": "assets/Raleway-T6ehMpde.woff2",
+    "src": "resources/fonts/Raleway/Raleway.woff2"
+  },
+  "resources/fonts/SF_Pro_Display/SF_Pro_Display.woff": {
+    "file": "assets/SF_Pro_Display-gJ5Ky-gl.woff",
+    "src": "resources/fonts/SF_Pro_Display/SF_Pro_Display.woff"
+  },
+  "resources/fonts/SF_Pro_Display/SF_Pro_Display.woff2": {
+    "file": "assets/SF_Pro_Display-oUU3DPmp.woff2",
+    "src": "resources/fonts/SF_Pro_Display/SF_Pro_Display.woff2"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-uoBLcn-x.js",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "css": [
+      "assets/app-5XdS7r8Q.css"
+    ],
+    "assets": [
+      "assets/big-qIJB6fT9.png"
+    ]
+  }
+}
