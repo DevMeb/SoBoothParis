@@ -45,9 +45,10 @@ Route::get('/photobooth-miroir', function () {
     return view('bornes/miroir');
 })->name('mirroir');
 
-Route::get('/tarifs', function () {
-    return view('tarif');
-})->name('tarif');
+Route::get('/photobooth-360', function () {
+    return view('bornes/360');
+})->name('360');
+
 
 Route::get('/devis', function () {
     

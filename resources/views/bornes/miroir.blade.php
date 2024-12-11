@@ -91,7 +91,7 @@
 </section>
 
 <!-- GIF -->
-<section class="section_base">
+<section class="section_base_padding_bottom">
     <h2 class="title_base">Décor Photobooth Premium pour votre Borne Miroir</h2>
     <div class="flex flex-col lg:flex-row justify-center items-center gap-10">
         <div class="flex flex-col gap-y-7 justify-center items-start lg:w-[600px]">
@@ -217,7 +217,7 @@
             <img src="{{ asset('images/icones/setting/mobile.png') }}" alt="Engrenage icone" />
         </picture>
         
-        <h2 class="title_base text-white uppercase font-arimo font-bold leading-7">Comment louer une borne photo booth ?</h2>
+        <h2 class="title_base text-white uppercase font-arimo font-bold leading-7">Comment louer une borne photobooth ?</h2>
     </div>
     
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-sm md:gap-base lg:gap-lg w-full">
