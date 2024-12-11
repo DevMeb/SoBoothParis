@@ -1,6 +1,6 @@
 @extends('app')
 
-@section('title', 'SoBoothParis - Photobooth Mirroir')
+@section('title', 'SoBoothParis - Photobooth')
 
 @section('content')
 <!-- Premier fond blanc -->
@@ -645,6 +645,28 @@
 </section>
 
 <avis></avis>
+
+<!-- Slider -->
+<section class="px-6 pb-20">
+    <div class="slider-container slider-1">
+        <div class="slider">
+            <img src="{{ asset('images/caroussel/1.jpg') }}" alt="Image 1" class="">
+            <img src="{{ asset('images/caroussel/2.jpg') }}" alt="Image 2" class="">
+            <img src="{{ asset('images/caroussel/3.jpg') }}" alt="Image 3" class="">
+            <img src="{{ asset('images/caroussel/4.jpg') }}" alt="Image 4" class="">
+            <img src="{{ asset('images/caroussel/5.jpg') }}" alt="Image 5" class="">
+            <img src="{{ asset('images/caroussel/6.jpg') }}" alt="Image 6" class="">
+            <img src="{{ asset('images/caroussel/7.jpg') }}" alt="Image 7" class="">
+            <img src="{{ asset('images/caroussel/8.jpg') }}" alt="Image 8" class="">
+            <img src="{{ asset('images/caroussel/9.jpg') }}" alt="Image 9" class="">
+            <img src="{{ asset('images/caroussel/12.jpg') }}" alt="Image 10" class="">
+            <img src="{{ asset('images/caroussel/13.jpg') }}" alt="Image 11" class="">
+            <img src="{{ asset('images/caroussel/14.jpg') }}" alt="Image 12" class="">
+            <img src="{{ asset('images/caroussel/15.png') }}" alt="Image 13" class="">
+            <img src="{{ asset('images/caroussel/1.jpg') }}" alt="Image 1" class="">
+        </div>
+    </div>
+</section>
 
 <faq></faq>
 

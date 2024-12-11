@@ -37,9 +37,13 @@ Route::get('/photobooth-entreprise', function () {
     return view('locations/entreprise');
 })->name('entreprise');
 
-Route::get('/photobooth-mirroir', function () {
+Route::get('/location-photobooth', function () {
     return view('bornes/photobooth');
 })->name('photobooth');
+
+Route::get('/photobooth-miroir', function () {
+    return view('bornes/miroir');
+})->name('mirroir');
 
 Route::get('/tarifs', function () {
     return view('tarif');
