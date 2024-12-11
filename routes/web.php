@@ -25,13 +25,30 @@ Route::get('/', function () {
     return view('welcome');
 })->name('accueil');
 
-Route::get('/locations', function () {
-    return view('location');
-})->name('location');
+Route::get('/photobooth-mariage', function () {
+    return view('locations/mariage');
+})->name('mariage');
 
-Route::get('/tarifs', function () {
-    return view('tarif');
-})->name('tarif');
+Route::get('/photobooth-anniversaire', function () {
+    return view('locations/anniversaire');
+})->name('anniversaire');
+
+Route::get('/photobooth-entreprise', function () {
+    return view('locations/entreprise');
+})->name('entreprise');
+
+Route::get('/location-photobooth', function () {
+    return view('bornes/photobooth');
+})->name('photobooth');
+
+Route::get('/photobooth-miroir', function () {
+    return view('bornes/miroir');
+})->name('mirroir');
+
+Route::get('/photobooth-360', function () {
+    return view('bornes/360');
+})->name('360');
+
 
 Route::get('/devis', function () {
     

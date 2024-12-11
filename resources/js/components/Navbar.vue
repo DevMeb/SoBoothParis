@@ -22,10 +22,9 @@
   import DropdownMobile from '@/DropdownMobile.vue'
 
   const itemsLocations = [
-    { name: 'Location Photobooth', href: '/', routeName: 'location' },
-    { name: 'Location Photobooth', href: '/', routeName: 'location' },
-    { name: 'Location Photobooth', href: '/', routeName: 'location' },
-
+    { name: 'Photobooth Mariage', href: '/photobooth-mariage', routeName: 'mariage' },
+    { name: 'Photobooth Anniversaire', href: '/photobooth-anniversaire', routeName: 'anniversaire' },
+    { name: 'Photobooth Entreprise', href: '/photobooth-entreprise', routeName: 'entreprise' },
   ]
 
   const iconsLocations = [
@@ -37,9 +36,9 @@
   ]
 
   const itemsBornes = [
-      'Photobooth',
-      'Miroir Magique',
-      '360 Vidéo booth',
+    { name: 'Photobooth', href: '/location-photobooth', routeName: 'photobooth' },
+    { name: 'Mirroir Magique', href: '/photobooth-miroir', routeName: 'miroir' },
+    { name: '360 Vidéo Booth', href: '/photobooth-360', routeName: '360' },
   ]
 
   const iconsBornes = [

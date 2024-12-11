@@ -530,7 +530,7 @@
 <section class="section_base gap-y-sm">
     <h2 class="font-sf-pro-display text-center text-title_mobile md:text-title_tablet lg:text-title_pc text-color-blue-sky">
         Des formats de cadre photo 
-        <span id="animated-varied" class="title_card  px-4">
+        <span id="animated-varied" class="title_card  px-4 whitespace-nowrap">
             <span class="letter">v</span>
             <span class="letter">a</span>
             <span class="letter">r</span>
@@ -726,32 +726,34 @@
 <section class="section_base_padding_bottom grid grid-cols-1 gap-lg md:grid-cols-2 block lg:hidden">
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/1.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Filtre personnalisé" class="mx-auto md:ml-auto md:mr-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Filtre personnalisé" 
+            class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" 
+        />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/2.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Slowmotion" class="mx-auto md:mr-auto md:ml-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Slowmotion" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/3.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Galerie web" class="mx-auto md:ml-auto md:mr-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Galerie web" class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/4.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/4.png') }}" alt="Vidéo haute définition" class="mx-auto md:mr-auto md:ml-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/4.png') }}" alt="Vidéo haute définition" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/5.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/5.png') }}" alt="Partage des vidéos" class="mx-auto md:ml-auto md:mr-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/5.png') }}" alt="Partage des vidéos" class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/6.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/6.png') }}" alt="Éclairage LED" class="mx-auto md:mr-auto md:ml-0" />
+        <img src="{{ asset('images/cards/filtres/mobile/6.png') }}" alt="Éclairage LED" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
     </picture>
 </section>
 
@@ -764,27 +766,27 @@
     
         <div class="flex space-x-4" id="carousel">
             <div id="1" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/1.png') }}" alt="Filtre Personnalisé">
+                <img src="{{ asset('images/cards/filtres/pc/1.png') }}" alt="Filtre Personnalisé" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="2" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/2.png') }}" alt="Slowmotion">
+                <img src="{{ asset('images/cards/filtres/pc/2.png') }}" alt="Slowmotion" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="3" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/3.png') }}" alt="Galerie Web">
+                <img src="{{ asset('images/cards/filtres/pc/3.png') }}" alt="Galerie Web" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="4" class="vignette cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/4.png') }}" alt="Partage des vidéos">
+                <img src="{{ asset('images/cards/filtres/pc/4.png') }}" alt="Partage des vidéos" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="5" class="vignette hidden cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/5.png') }}" alt="Éclairage LED">
+                <img src="{{ asset('images/cards/filtres/pc/5.png') }}" alt="Éclairage LED" class="border-4 border-color-end rounded-3xl">
             </div>
     
             <div id="6" class="vignette hidden cursor-pointer">
-                <img src="{{ asset('images/cards/filtres/pc/6.png') }}" alt="Vidéo Haute Définition">
+                <img src="{{ asset('images/cards/filtres/pc/6.png') }}" alt="Vidéo Haute Définition" class="border-4 border-color-end rounded-3xl">
             </div>
         </div>
     
@@ -832,49 +834,50 @@
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/1.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/1.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/1.png') }}" alt="Photo haute définition" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/1.png') }}" alt="Photo haute définition" 
+            class="mx-auto md:ml-auto md:mr-0 lg:mx-auto border-4 border-color-blue-sky rounded-3xl" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/2.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/2.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/2.png') }}" alt="Flash professionel" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/2.png') }}" alt="Flash professionel" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/3.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/3.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/3.png') }}" alt="Filtre personnalisé" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/3.png') }}" alt="Filtre personnalisé" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/4.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/4.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/4.png') }}" alt="Galerie web" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/4.png') }}" alt="Galerie web" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/5.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/5.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/5.png') }}" alt="Impresion illimitées" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/5.png') }}" alt="Impresion illimitées" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/6.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/6.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/6.png') }}" alt="Partage par email" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/6.png') }}" alt="Partage par email" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/7.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/7.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/7.png') }}" alt="Écran tactile large" class="mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/7.png') }}" alt="Écran tactile large" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:ml-auto md:mr-0 lg:mx-auto" />
     </picture>
 
     <picture>
         <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/options/pc/8.png') }}">
         <source media="(min-width: 768px)" srcset="{{ asset('images/cards/options/tablet/8.png') }}">
-        <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Mode boomerang/GIF" class="mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
+        <img src="{{ asset('images/cards/options/mobile/8.png') }}" alt="Mode boomerang/GIF" class="border-4 border-color-blue-sky rounded-3xl mx-auto md:mr-auto md:ml-0 lg:mx-auto" />
     </picture>
 </section>
 
@@ -1390,7 +1393,28 @@
     <img src="{{ asset('images/vagues/bleu/bas/mobile.png') }}" alt="Vague bleu vers le bas" class="-mt-16 lg:-mt-36 w-full relative z-[11]" />
 </picture>
 
-<faq></faq>
+<faq :faqs="{{ json_encode([
+    [
+        "question" => "Est-il possible d'utiliser le photobooth en extérieur ?",
+        "answer" => "Les bornes photos et vidéos sont utilisables en extérieur sous certaines conditions météorologiques. Il est recommandé d’avoir un espace couvert dédié à l’animation pour se protéger en cas de pluie.",
+    ],
+    [
+        "question" => "Fournissez-vous des accessoires pour les photos ?",
+        "answer" => "Les accessoires sont fournis dans les formules haut de gamme uniquement. Néanmoins, les accessoires restent disponibles en option pour les formules d’entrée de gamme.",
+    ],
+    [
+        "question" => "Le photobooth est-il simple d'utilisation pour les personnes de tout âge ?",
+        "answer" => "Oui, nos photobooths sont conçus pour être faciles à utiliser par des personnes de tous âges. Ils sont équipés d'instructions claires et simples, avec des écrans tactiles qui guident l'utilisateur à travers le processus de prise de photo. De plus, notre photomaton est ajustable en hauteur pour s’adapter à la tailles des enfants pour que tout le monde puisse repartir avec sa photo.",
+    ],
+    [
+        "question" => "Jusqu'à quelle date est-il possible de réserver un photomaton ?",
+        "answer" => "Vous pouvez réserver votre borne jusqu’à 48h avant la date de votre événement, sous réserve de disponibilité du modèle souhaité et du personnel. Les réservations de dernières minutes devront être réglées immédiatement. Pour les réservations qui sont faites à l’avance, un acompte de 100€ est suffisant pour bloquer la date de votre événement.",
+    ],
+    [
+        "question" => "Nos invités peuvent-ils voir les photos numériques après l'événement ?",
+        "answer" => "Oui, vous recevrez un e-mail après votre événement dans les 7 jours. Vous pourrez ensuite transmettre le lien de la galerie à vos invités par la suite.",
+    ],
+]) }}"></faq>
 
 <!-- Réserver maintenant pour garantir votre date -->
 <section class="section_base">

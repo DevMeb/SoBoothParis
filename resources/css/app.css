@@ -99,6 +99,10 @@ main {
     lg:pb-section_pc;
   }
 
+  .section_base_padding_bottom ul {
+    @apply px-sm md:px-md lg:px-lg
+  }
+
   /* Titles */
   .title_base {
     @apply font-sf-pro-display text-center text-color-blue-sky
