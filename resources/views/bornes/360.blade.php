@@ -19,7 +19,6 @@
 
 <!-- IDF -->
 <section class="section_base_padding_bottom bg-color-dark relative md:hidden">
-    
         <picture class="flex justify-center items-center lg:w-1/2">
             <source media="(min-width: 1440px)" srcset="{{ asset('images/accueil/idf/360/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/accueil/idf/360/tablet.png') }}">
