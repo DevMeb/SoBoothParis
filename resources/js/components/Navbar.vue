@@ -38,7 +38,7 @@
   const itemsBornes = [
     { name: 'Photobooth', href: '/location-photobooth', routeName: 'photobooth' },
     { name: 'Mirroir Magique', href: '/photobooth-miroir', routeName: 'miroir' },
-    { name: 'Photobooth Entreprise', href: '/photobooth-entreprise', routeName: 'entreprise' },
+    { name: '360 Vidéo Booth', href: '/photobooth-360', routeName: '360' },
   ]
 
   const iconsBornes = [
