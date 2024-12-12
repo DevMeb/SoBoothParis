@@ -1,6 +1,5 @@
 /* Import Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Canva+Sans:wght@400;700&display=swap');
 
 /* Tailwind Directives */
 @tailwind base;
@@ -209,8 +208,8 @@ main {
   overflow: hidden;
   border: var(--slider-border-width) solid var(--slider-border-color);
   width: 100%; /* Le slider prend toute la largeur disponible */
-  max-width: 1200px; /* Limite la largeur maximale sur les grands écrans */
-  height: 60vh; /* Utilisation de l'unité vh pour rendre la hauteur relative à la hauteur de l'écran */
+  max-width: 900px; /* Limite la largeur maximale sur les grands écrans */
+  height: 55vh; /* Utilisation de l'unité vh pour rendre la hauteur relative à la hauteur de l'écran */
   border-radius: 10px;
 }
 

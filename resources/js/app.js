@@ -62,52 +62,7 @@ app.use(pinia)
 app.mount("#app");
 
 /** Caroussel for locality **/
-
-
 document.addEventListener("DOMContentLoaded", function() {
-
-  /* Caroussel */
-    const slides = document.querySelectorAll(".slide");
-    const dotsContainer = document.querySelector(".dots");
-  
-    let currentSlide = 0;
-  
-    // Initialize dots
-    slides.forEach((slide, index) => {
-      const dot = document.createElement("span");
-      dot.classList.add("dot");
-      dot.addEventListener("click", () => {
-        goToSlide(index);
-      });
-      dotsContainer.appendChild(dot);
-    });
-  
-    const dots = document.querySelectorAll(".dot");
-  
-    // Initialize first slide
-    slides[currentSlide]?.classList.add("active");
-    dots[currentSlide]?.classList.add("active");
-  
-    // Function to go to a specific slide
-    function goToSlide(n) {
-      slides[currentSlide].classList.remove("active");
-      dots[currentSlide].classList.remove("active");
-      currentSlide = (n + slides.length) % slides.length;
-      slides[currentSlide].classList.add("active");
-      dots[currentSlide].classList.add("active");
-    }
-  
-    // Event listeners for next and previous buttons
-    document.querySelector(".prev")?.addEventListener("click", () => {
-      goToSlide(currentSlide - 1);
-    });
-  
-    document.querySelector(".next")?.addEventListener("click", () => {
-      goToSlide(currentSlide + 1);
-    });
-  /* Caroussel */
-
-
     //Caroussel Accueil
 
     let carousel = document.getElementById('carousel');
@@ -170,17 +125,14 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 document.addEventListener("DOMContentLoaded", () => {
-  console.log("Script chargé");
 
   // Fonction pour animer un mot
   function animateText(target) {
       const letters = target.querySelectorAll(".letter");
       if (letters.length === 0) {
-          console.error("Aucune lettre trouvée avec la classe 'letter'");
           return;
       }
 
-      console.log(`Animation des lettres pour : ${target.id}`);
       letters.forEach((letter, index) => {
           setTimeout(() => {
               letter.style.opacity = 1;
@@ -193,7 +145,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
           if (entry.isIntersecting) {
-              console.log(`${entry.target.id} est visible`);
               setTimeout(() => {
                   animateText(entry.target);
               }, 500); // Délai de 0.5 seconde avant l'animation
@@ -205,7 +156,6 @@ document.addEventListener("DOMContentLoaded", () => {
   // Ciblez tous les mots à animer
   const targets = document.querySelectorAll("#animated-text, #animated-varied");
   if (targets.length === 0) {
-      console.error("Aucun élément cible trouvé pour l'animation");
       return;
   }
 
