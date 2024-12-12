@@ -32,6 +32,16 @@ RUN chmod -R 775 /var/www/html/storage /var/www/html/bootstrap/cache
 # Installer uniquement les dépendances PHP
 RUN composer install --no-dev --optimize-autoloader
 
+# Mettre en cache les configurations, routes et vues
+RUN php artisan config:cache \
+    && php artisan route:cache \
+    && php artisan view:cache
+
+# Supprimer les fichiers inutiles pour réduire la taille de l'image
+RUN rm -rf node_modules \
+    && rm -rf resources/js \
+    && rm -rf resources/css
+
 # Passer à l'utilisateur non-root
 USER appuser
 
