@@ -29,21 +29,23 @@ RUN groupadd -g $GID sail && \
     chown -R sail:sail /home/sail
 
 # Changer l'utilisateur par défaut
-USER sail
 
 # Définir le répertoire de travail
 WORKDIR /var/www/html
 
 # Copier les fichiers de l'application
-COPY --chown=sail:sail . .
+COPY . .
 
 # Configurer les permissions nécessaires
-RUN chmod -R 775 /var/www/html/storage /var/www/html/bootstrap/cache
-
+RUN chmod -R 775 /var/www/html/storage 
+RUN chown -R sail:sail /var/www/html/storage
+RUN chown -R sail:sail /var/www/html/bootstrap/cache
 # Installer les dépendances PHP
 RUN composer install --optimize-autoloader
 
 # Exposer le port PHP-FPM
 EXPOSE 9000
+
+USER sail
 
 CMD ["php-fpm"]
