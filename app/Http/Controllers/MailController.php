@@ -20,7 +20,7 @@ class MailController extends Controller
     }
 
     /**
-     * Envoyer le devis par email
+     * Envoyer le devis pro par email à l'admin
      *
      * @param int $id
      * @return JsonResponse
@@ -31,7 +31,11 @@ class MailController extends Controller
 
             $devisPro = DevisPro::findOrFail($id); // Renvoie une 404 si non trouvé
 
-            // Utilisation du service pour envoyer l'email
+            $email = $devisPro->email;
+            $name = $devisPro->first_name;
+            $date = $devisPro->event_date;
+
+            $this->mailService->sendMailRecapClient($email, $name, $date);
             $this->mailService->sendRecapEmailPro($devisPro->toArray());
 
             // Retourner une réponse JSON en cas de succès
@@ -54,7 +58,7 @@ class MailController extends Controller
     }
 
     /**
-     * Envoyer le devis par email
+     * Envoyer le devis particulier et le mail par email à l'admin
      *
      * @param int $id
      * @return JsonResponse
@@ -65,10 +69,11 @@ class MailController extends Controller
 
             $devisParticulier = DevisParticulier::findOrFail($id); // Renvoie une 404 si non trouvé
 
-            // Utilisation du service pour envoyer l'email
+            $email = $devisParticulier->email;
+            $name = $devisParticulier->first_name;
+            $date = $devisParticulier->event_date;
 
-            //dd($devisParticulier->toArray());
-
+            $this->mailService->sendMailRecapClient($email, $name, $date);
             $this->mailService->sendRecapEmailParticulier($devisParticulier->toArray());
 
             // Retourner une réponse JSON en cas de succès
@@ -89,6 +94,4 @@ class MailController extends Controller
             ], 500);
         }
     }
-
-
 }

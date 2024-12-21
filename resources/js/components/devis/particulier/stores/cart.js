@@ -86,7 +86,10 @@ export const useCartStore = defineStore('cart', () => {
                     borneInCart.options.splice(optionIndex, 1);
                 }
             });
-            borneInCart.packs.push(pack);
+            borneInCart.packs.push({
+                ...pack,
+                isOpen: true, // Assurez-vous que le pack est ouvert lorsqu'il est ajouté
+            });
         } else {
             borneInCart.packs.splice(packIndex, 1);
         }

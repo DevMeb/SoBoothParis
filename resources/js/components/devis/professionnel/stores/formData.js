@@ -6,29 +6,29 @@ export const useFormDataPro = defineStore('formDataPro', () => {
     const formData = ref(
         {
             information: {
-                firstName: 'Mehdi',
-                lastName: 'Mebarki',
-                email: 'mehdi-mebarki@live.fr',
-                phone: '0781219473',
-                institutionName: 'Test',
-                role: 'Test'
+                firstName: '',
+                lastName: '',
+                email: '',
+                phone: '',
+                institutionName: '',
+                role: ''
             },
             eventDetails: {
-                eventLocation: 'Test',
-                eventDate: '2024-06-12',
-                address: 'test',
-                city: 'test',
-                postalCode: '93160',
-                guestsNumber: '5',
-                eventType: 'Salon professionnel',
-                startTime: '06:00',
-                endTime: '06:30'
+                eventLocation: '',
+                eventDate: '',
+                address: '',
+                city: '',
+                postalCode: '',
+                guestsNumber: '',
+                eventType: '',
+                startTime: '',
+                endTime: ''
             },
             besoins: {
-                service: 'Photobooth',
-                objective: 'Divertissement',
-                budget: '500',
-                format: 'Impression',
+                service: '',
+                objective: '',
+                budget: '',
+                format: '',
                 specialRequest: ''
             }
         }
@@ -162,7 +162,6 @@ export const useFormDataPro = defineStore('formDataPro', () => {
             apiErrorMessage.value = 'Une erreur est survenue dans la validation des champs.'
             const errorsApi = response.data?.errors || {};
     
-            console.log('ERREURS API', errorsApi)
             // Stocke les erreurs pour les afficher sous les différents champs
             apiErrors.value = {
                 information: errorsApi.information || {},

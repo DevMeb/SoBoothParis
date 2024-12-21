@@ -13,26 +13,26 @@ export const useFormDataParticulier = defineStore('formDataParticulier', () => {
 
     const formData = ref({
         eventDetails: {
-            eventDate: '2024-06-06',
-            eventLocation: 'Noisy',
-            guestsNumber: '100',
-            email: 'mehdi-mebarki@live.fr',
+            eventDate: '',
+            eventLocation: '',
+            guestsNumber: '',
+            email: '',
         },
         information: {
-            firstName: 'MEBARKI',
-            lastName: 'Mehdi',
-            phone: '0781219473',
+            firstName: '',
+            lastName: '',
+            phone: '',
         },
         locationEvent: {
-            roomName: 'Test',
-            address: '90 route de gournay',
-            city: 'Noisy-le-grand',
-            postalCode: '93160',
-            startTime: '06:35', 
+            roomName: '',
+            address: '',
+            city: '',
+            postalCode: '',
+            startTime: '', 
         },
         decouverte: {
-            objective: 'Instagram',
-            eventType: 'Mariage',
+            objective: '',
+            eventType: '',
             specialRequest: '',
         }
     })
