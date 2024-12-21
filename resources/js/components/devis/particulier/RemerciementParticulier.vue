@@ -16,7 +16,7 @@
         </p>
 
         <div class="flex flex-col lg:flex-row items-center justify-center gap-8">
-            <DetailCommande />
+            <DetailCommande :disableAddOrRemoveItems="true" />
 
             <div class="flex flex-col items-center justify-start gap-12 bg-white rounded-lg border-solid border-4 border-color-blue-sky py-8 px-12">
                 <h3 class="title_base text-2xl">Votre contact</h3>

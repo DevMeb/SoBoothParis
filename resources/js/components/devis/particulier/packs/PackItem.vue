@@ -47,7 +47,7 @@
     
     if (props.index === 1) {
       // Si c'est le pack 2 (Best Seller), appliquer des classes différentes
-      return `${baseClasses} ${isPackInCart(props.pack) ? 'bg-color-green text-white' : 'bg-white text-black'}`;
+      return `${baseClasses} ${isPackInCart(props.pack) ? 'bg-color-green text-white' : 'bg-white text-black hover:text-white'}`;
     } else {
       // Pour les autres packs
       return `${baseClasses} ${isPackInCart(props.pack) ? 'bg-color-green text-white' : 'bg-color-blue-sky text-white'}`;

@@ -25,11 +25,11 @@
           <div class="flex justify-between items-center mb-1">
             <div class="flex justify-center items-center gap-1">
               <button @click="togglePackOptions(borneCart.borne.name, packIndex)" class="cursor-pointer">
-                <span v-if="pack.isOpen">⬆️</span>
-                <span v-else>⬇️</span>
+                <span v-if="pack.isOpen">➖</span>
+                <span v-else>➕</span>
               </button>
               <p class="p_white text-base text-black">{{ pack.name }}</p>
-              <button @click="removePackFromBorne(borneCart.borne.name, pack)" class="text-black font-bold cursor-pointer text-center">x</button>
+              <button v-if="!disableAddOrRemoveItems" @click="removePackFromBorne(borneCart.borne.name, pack)" class="text-black font-bold cursor-pointer text-center">x</button>
             </div>
             <div class="flex items-center gap-2">
               <p class="p_white text-base text-black">{{ pack.price }} €</p>
@@ -46,7 +46,7 @@
         <div v-if="borneCart.options.length" v-for="(option, optionIndex) in borneCart.options" :key="optionIndex" class="flex justify-between items-center mb-1">
           <div class="flex items-center gap-2">
             <p class="p_white text-base text-black text-left">{{ option.name }} <span v-if="option.quantity && option.quantity > 1">x{{ option.quantity }}</span></p>
-            <button @click="removeOption(borneCart.borne.name, option)" class="text-black font-bold cursor-pointer">x</button>
+            <button v-if="!disableAddOrRemoveItems" @click="removeOption(borneCart.borne.name, option)" class="text-black font-bold cursor-pointer">x</button>
           </div>
           <p class="p_white text-base text-black">{{ option.price * (option.quantity || 1) }} €</p>
         </div>
@@ -61,6 +61,8 @@
   import { useCartStore } from '@/devis/particulier/stores/cart';
   import { useFormDataParticulier } from '@/devis/particulier/stores/formData';
   import { storeToRefs } from 'pinia';
+
+  const props = defineProps(['disableAddOrRemoveItems'])
   
   const cartStore = useCartStore();
   const { cart, calculTotalPrice } = storeToRefs(cartStore);
