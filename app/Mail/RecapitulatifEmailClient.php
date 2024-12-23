@@ -33,6 +33,7 @@ class RecapitulatifEmailClient extends Mailable
     public function build()
     {
         return $this->view('emails.recapitulatifClient')
+                    ->text('emails.recapitulatifClientPlain') // Vue texte brut
                     ->subject('Votre demande a bien été prise en compte !')
                     ->with([
                         'name' => $this->name,
