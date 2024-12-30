@@ -64,24 +64,24 @@ const subscribeToNewsletter = async () => {
 
 const navigation = {
   bornes: [
-    { name: 'Photobooth', href: '#' },
-    { name: 'Miroir magique', href: '#' },
-    { name: '360 Vidéo booth', href: '#' },
+    { name: 'Photobooth', href: '/location-photobooth' },
+    { name: 'Miroir magique', href: '/photobooth-miroir' },
+    { name: '360 Vidéo booth', href: '/photobooth-360' },
   ],
   services: [
-    { name: 'Entreprise', href: '#' },
-    { name: 'Mariage', href: '#' },
-    { name: 'Anniversaire', href: '#' },
+    { name: 'Entreprise', href: '/photobooth-entreprise' },
+    { name: 'Mariage', href: '/photobooth-mariage' },
+    { name: 'Anniversaire', href: '/photobooth-anniversaire' },
   ],
   support: [
-    { name: 'Tarifs', href: '#' },
-    { name: 'Localité', href: '#' },
+    { name: 'FAQs', href: '/faq' },
+    { name: 'Localité', href: '/localité' },
     { name: 'Blog', href: '#' },
   ],
   legal: [
     { name: 'CGU', href: '#' },
-    { name: 'CGV', href: '#' },
-    { name: 'Mentions légales', href: '#' },
+    { name: 'Politique de confidentialité', href: '#' },
+    { name: 'Mentions légales', href: '/mentions-légales' },
   ],
 }
 </script>

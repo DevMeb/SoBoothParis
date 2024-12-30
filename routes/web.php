@@ -53,6 +53,10 @@ Route::get('/faq', function () {
     return view('faq');
 })->name('faq');
 
+Route::get('/mentions-légales', function () {
+    return view('mentions_legales');
+})->name('mention_legale');
+
 
 Route::get('/devis', function () {
     
