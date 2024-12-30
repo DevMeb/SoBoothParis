@@ -22,7 +22,7 @@ use App\Services\JwtService;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('accueil');
 })->name('accueil');
 
 Route::get('/photobooth-mariage', function () {
@@ -43,7 +43,7 @@ Route::get('/location-photobooth', function () {
 
 Route::get('/photobooth-miroir', function () {
     return view('bornes/miroir');
-})->name('mirroir');
+})->name('miroir');
 
 Route::get('/photobooth-360', function () {
     return view('bornes/360');

@@ -132,7 +132,7 @@
                 </picture>
             </span>
         </h3>
-        <button class="button_base">Je fais ma demande</button>
+        <a href="{{ route('devis') }}" class="button_base">Je fais ma demande</a>
     </div>
 
 
@@ -227,8 +227,8 @@
     </picture>
 
     <div class="flex items-center justify-evenly w-full md:w-2/3">
-        <button class="button_base bg-color-dark">En savoir +</button>
-        <button class="button_base bg-color-dark">Faire un devis</button>
+        <a href="{{ route('360') }}" class="button_base bg-color-dark">En savoir +</a>
+        <a href="{{ route('devis') }}" class="button_base bg-color-dark">Faire un devis</a>
     </div>
 </section>
 
@@ -433,11 +433,8 @@
             </div>
         </div>
     </div>
-    
-    
-    
 
-    <button class="button_base mt-14">Je fais ma demande</button>
+    <a href="{{ route('devis') }}" class="button_base mt-14">Je fais ma demande</a>
 </section>
 
 <picture>
@@ -470,7 +467,28 @@
     </div>
 </section>
 
-<faq></faq>
+<faq :faqs="{{ json_encode([
+    [
+        "question" => "Peut-on ajouter des effets spéciaux comme le ralenti sur les vidéos ?",
+        "answer" => "Oui, notre photobooth 360 inclut des effets spéciaux comme le ralenti, qui sublime chaque mouvement pour un rendu spectaculaire. Ces effets sont intégrés directement dans les vidéos pour une expérience unique.",
+    ],
+    [
+        "question" => "Quelle taille d'espace est nécessaire pour installer le 360 vidéobooth ?",
+        "answer" => "Pour installer un 360 vidéobooth, prévoyez un espace de 5m x 5m minimum. Cela garantit la sécurité des invités et permet à lʼéquipement de capturer chaque angle sans contrainte.",
+    ],
+    [
+        "question" => "Peut-on partager instantanément les vidéos via une station de partage ?",
+        "answer" => "Absolument ! Grâce à notre station de partage ultra-rapide, vos invités peuvent récupérer leurs vidéos en quelques secondes via AirDrop, QR code, SMS ou email. Cela évite les temps morts et fluidifie lʼexpérience.",
+    ],
+    [
+        "question" => "Est-il possible d'inclure des musiques personnalisées dans les vidéos capturées ?",
+        "answer" => "Oui, vous pouvez personnaliser vos vidéos 360 avec une musique sur-mesure. Choisissez un extrait de 30 secondes qui reflète parfaitement lʼambiance de votre événement. Cette touche musicale apporte une dimension émotionnelle unique, rendant chaque vidéo encore plus marquante et inoubliable.",
+    ],
+    [
+        "question" => "Offrez-vous des accessoires pour rendre les vidéos 360 encore plus amusantes ?",
+        "answer" => "Oui, nous proposons une large gamme dʼaccessoires exclusifs pour le 360 vidéobooth. Imaginez vos invités posant avec des lunettes stylées, des chapeaux déjantés, ou encore des objets iconiques comme le bouclier de Captain America ou le marteau de Thor. Ces accessoires amusants et originaux transforment chaque vidéo en un moment unique et mémorable !",
+    ],
+]) }}"></faq>
 
 <picture>
     <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/noir/pc.png') }}">
@@ -481,15 +499,13 @@
 <!-- Repartez avec des souvenirs -->
 <section class="section_base_padding_bottom pt-2 px-0 bg-color-black lg:flex-row lg:justify-evenly">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
-    <button class="button_rainbow max-w-full relative">
+    <a href="{{ route('devis') }}" class="button_rainbow max-w-full relative">
         <picture>
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Icone magicien" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
         </picture>
         Faire un devis gratuitement
-    </button>
-    
-        
+    </a>
 </section>
 @endsection

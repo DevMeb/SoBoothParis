@@ -47,7 +47,10 @@
       'ArrowPathRoundedSquareIcon',
   ]
 
-  const devisRoute = 'devis'
+  const asset = (path) => {
+  const baseUrl = window.location.origin;
+  return `${baseUrl}/${path}`;
+  };
 </script>
 
 <template>
@@ -67,7 +70,9 @@
 
         <div class="flex flex-1 items-center justify-between"> <!-- Remove because logo too big sm:items-stretch -->
           <div class="flex flex-shrink-0 items-center gap-x-0 xs:gap-x-8">
-            <img class="mb-3" src="/public/images/logos/white/mobile/big.png" alt="Icone SoBoothParis" />
+            <a href="/">
+              <img class="mb-3" :src="asset('images/logos/white/mobile/big.png')" alt="Icone SoBoothParis" />
+            </a>
             <a href="/devis" class="nav-dropdown:hidden sm:ml-32 md:ml-48 button_navbar">Faire un devis</a>
           </div>
           
@@ -90,7 +95,7 @@
                     {{ item.name }}
                 </a>
 
-                <a :href="devisRoute" class="ml-8 button_navbar">Faire un devis</a>  
+                <a href="/devis" class="ml-8 button_navbar">Faire un devis</a>  
               </template>
               <template v-else>
                 <a v-for="item in navigationAdmin" 

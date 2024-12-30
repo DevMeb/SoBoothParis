@@ -39,14 +39,14 @@
         Réservez l’un de nos photobooths aujourd’hui, pour garantir une expérience unique !
     </p>
 
-    <button class="button_rainbow relative">
+    <a href="{{ route('devis') }}" class="button_rainbow relative">
         <picture>
             <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/magiciens/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute -top-1/2 -left-1/2"/>
         </picture>
         Faire un devis gratuitement
-    </button>
+    </a>
 </section>
 
 <!-- Savoir Faire -->
@@ -363,7 +363,7 @@
                 </picture>
             </span>
         </h3>
-        <button class="button_base">Je fais ma demande</button>
+        <a href="{{ route('devis') }}" class="button_base">Je fais ma demande</a>
     </div>
 
 
@@ -492,11 +492,8 @@
             </div>
         </div>
     </div>
-    
-    
-    
 
-    <button class="button_base mt-14">Je fais ma demande</button>
+    <a href="{{ route('devis') }}" class="button_base mt-14">Je fais ma demande</a>
 </section>
 
 <picture>
@@ -641,7 +638,7 @@
     </div>
     
     
-    <button class="button_base mt-8">Je fais ma demande</button>
+    <a href="{{ route('devis') }}" class="button_base mt-8">Je fais ma demande</a>
 </section>
 
 <avis></avis>
@@ -668,7 +665,29 @@
     </div>
 </section>
 
-<faq></faq>
+<faq :faqs="{{ json_encode([
+    [
+        "question" => "Quelle est la différence entre un photobooth classique et un vidéobooth 360 ?",
+        "answer" => "Un photobooth classique capture des photos fixes de haute qualité avec des options d'impression instantanée, des accessoires et des cadres personnalisés. En revanche, le vidéobooth 360 crée des vidéos captivantes avec des effets slow-motion et une perspective à 360°, offrant une expérience immersive et spectaculaire. Le choix dépend du type dʼexpérience que vous souhaitez offrir à vos invités : des photos mémorables ou un show vidéo interactif.",
+    ],
+    [
+        "question" => "Peut-on choisir parmi différents formats d'impression (carré, portrait, paysage) ?",
+        "answer" => "Oui, nos photobooths proposent plusieurs formats dʼimpression : carré, portrait ou paysage. Cela vous permet de personnaliser vos photos en fonction du style de votre événement ou des préférences de vos invités. Que ce soit pour un souvenir élégant ou une photo fun, nous adaptons le format à vos besoins.",
+    ],
+    [
+        "question" => "Proposez-vous des packs d'accessoires pour différents types d'événements ?",
+        "answer" => "Absolument ! Nous offrons des packs d'accessoires variés adaptés à tous les types dʼévénements. Que ce soit des accessoires élégants pour un mariage, amusants pour un anniversaire, ou professionnels pour une soirée dʼentreprise, chaque pack est conçu pour sublimer lʼambiance et rendre vos photos encore plus uniques et mémorables.",
+    ],
+    [
+        "question" => "Comment assurez-vous la qualité des photos prises par vos photobooths ?",
+        "answer" => "Nous utilisons des appareils photo professionnels et des imprimantes de qualité supérieure pour garantir des clichés nets et des impressions parfaites. De plus, chaque photobooth est équipé dʼun flash optimisé pour offrir une lumière douce et flatteuse. Enfin, notre logiciel ajuste automatiquement les paramètres pour un rendu impeccable à chaque prise.",
+    ],
+    [
+        "question" => "Quels sont les avantages d'un photobooth par rapport à un photographe traditionnel ?",
+        "answer" => "Le photobooth offre une animation interactive qui engage vos invités, leur permettant de poser à leur guise avec des accessoires et des décors amusants. Contrairement à un photographe traditionnel, il permet une personnalisation des photos (cadres, logos, thèmes) et une impression instantanée. De plus, il est souvent moins intrusif et donne à vos convives une liberté totale pour créer leurs propres souvenirs, tout en étant une solution économique et pratique.",
+    ],
+]) }}"></faq>
+
 
 <picture>
     <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/noir/pc.png') }}">
@@ -679,15 +698,13 @@
 <!-- Repartez avec des souvenirs -->
 <section class="section_base_padding_bottom pt-2 px-0 bg-color-black lg:flex-row lg:justify-evenly">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
-    <button class="button_rainbow max-w-full relative">
+    <a href="{{ route('devis') }}" class="button_rainbow max-w-full relative">
         <picture>
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Icone magicien" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
         </picture>
         Faire un devis gratuitement
-    </button>
-    
-        
+    </a>     
 </section>
 @endsection

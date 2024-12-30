@@ -51,11 +51,14 @@
     <div class="flex flex-col gap-20 lg:flex-row mt-4 lg:mt-8">
         <div class="flex flex-col gap-y-6">
             <div class="relative">
-                <picture>
-                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/1.png') }}">
-                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}">
-                    <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
-                </picture>
+                <a href="{{ route('photobooth') }}">
+                    <picture>
+                        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/1.png') }}">
+                        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}">
+                        <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
+                    </picture>
+                </a>
+                
                 <div class="
                     absolute top-0 left-1/2 right-0 -translate-x-1/2 -translate-y-1/2
                     flex items-center justify-center
@@ -74,35 +77,39 @@
                 </div>
             </div>
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('photobooth') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
         
         <div class="flex flex-col gap-y-6">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/2.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}">
-                <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
-            </picture>            
+            <a href="{{ route('miroir') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/2.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}">
+                    <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
+                </picture>
+            </a>                
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('miroir') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
 
         <div class="flex flex-col gap-y-6">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/3.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}">
-                <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
-            </picture>            
+            <a href="{{ route('360') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/3.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}">
+                    <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
+                </picture>
+            </a>           
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('360') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
     </div>
@@ -281,8 +288,8 @@
     </picture>
 
     <div class="flex items-center justify-evenly w-full md:w-2/3">
-        <button class="button_base">En savoir +</button>
-        <button class="button_base">Faire un devis</button>
+        <a href="{{ route('miroir') }}" class="button_base">En savoir +</a>
+        <a href="{{ route('devis') }}" class="button_base">Faire un devis</a>
     </div>
 </section>
 
@@ -296,22 +303,26 @@
 <section class="section_base">
     <div class="grid grid-cols-1 gap-12 lg:gap-xl md:grid-cols-2">
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/entreprise/1.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/entreprise/1.png') }}">
-                <img src="{{ asset('images/evenements/mobile/entreprise/1.png') }}" alt="Photobooth" />
-            </picture>
+            <a href="{{ route('photobooth') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/entreprise/1.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/entreprise/1.png') }}">
+                    <img src="{{ asset('images/evenements/mobile/entreprise/1.png') }}" alt="Photobooth" />
+                </picture>
+            </a>
             <h3 class="title_base text-white text-xl">Photobooth</h3>
-            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+            <a href="{{ route('photobooth') }}" class="button_base font-arimo text-xs font-normal text-black bg-white hover:text-white">En savoir +</a>
         </div>
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/entreprise/2.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/entreprise/2.png') }}">
-                <img src="{{ asset('images/evenements/mobile/entreprise/2.png') }}" alt="360 Photobooth" />
-            </picture>
+            <a href="{{ route('360') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/entreprise/2.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/entreprise/2.png') }}">
+                    <img src="{{ asset('images/evenements/mobile/entreprise/2.png') }}" alt="360 Photobooth" />
+                </picture>
+            </a>
             <h3 class="title_base text-white text-xl">360 Photobooth</h3>
-            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+            <a href="{{ route('360') }}" class="button_base font-arimo text-xs font-normal text-black bg-white hover:text-white">En savoir +</a>
         </div>
     </div>
     
@@ -370,11 +381,32 @@
         <img src="{{ asset('images/mobile/tableau.png') }}" alt="Tableau" />
     </picture>
 
-    <button class="button_base mt-12">Je fais mon choix</button>
-
+    <a href="{{ route('devis') }}" class="button_base mt-12">Je fais mon choix</a>
 </section>
 
-<faq></faq>
+<faq :faqs="{{ json_encode([
+    [
+        "question" => "Peut-on ajouter le logo de notre entreprise sur les impressions photo ?",
+        "answer" => "Oui, avec notre photobooth entreprise, vous pouvez ajouter le logo de votre société sur chaque impression photo. Cela renforce votre image de marque tout en créant des souvenirs personnalisés pour vos participants. Vous pouvez également intégrer un slogan, un message promotionnel ou vos couleurs pour refléter parfaitement lʼidentité de votre entreprise. Cʼest une solution idéale pour des événements corporate comme des lancements de produit, des salons ou des soirées professionnelles.",
+    ],
+    [
+        "question" => "Le photobooth peut-il être utilisé pour collecter des données clients lors d'un événement ?",
+        "answer" => "Absolument ! Notre photobooth corporate peut inclure une fonctionnalité de collecte de données clients. Par exemple, vos invités peuvent entrer leurs coordonnées (email, téléphone) avant de recevoir leur photo numérique. Cette collecte respecte pleinement les réglementations RGPD, garantissant que toutes les données sont sécurisées et utilisées uniquement avec le consentement explicite des participants. Cʼest une manière efficace de combiner animation ludique et stratégie marketing, tout en enrichissant votre base de contacts de manière élégante et interactive.",
+    ],
+    [
+        "question" => "Quels types d'événements d'entreprise sont les plus adaptés pour un photobooth ?",
+        "answer" => "Le photobooth pour entreprises sʼadapte à une grande variété dʼévénements corporate : Lancements de produit – Créez une expérience mémorable et partagée sur les réseaux sociaux. Salons professionnels – Attirez plus de visiteurs sur votre stand avec une animation engageante. Soirées dʼentreprise ou team building – Favorisez la cohésion et le fun avec des photos souvenirs. Conférences ou séminaires – Offrez une pause ludique et un souvenir à vos participants. Avec un photobooth entreprise, chaque événement devient plus interactif et mémorable.",
+    ],
+    [
+        "question" => "Quels sont les avantages d'un photobooth lors d'un lancement de produit ?",
+        "answer" => "Un photobooth pour lancement de produit est bien plus quʼune simple animation : Renforcez votre branding – Chaque photo peut inclure votre logo ou un message clé. Boostez la viralité – Les invités repartent avec des souvenirs quʼils partagent sur leurs réseaux sociaux, augmentant ainsi votre visibilité. Engagez vos invités – Une expérience interactive attire leur attention et crée une connexion émotionnelle avec votre produit. Collectez des données utiles – En intégrant des formulaires, le photobooth devient un outil marketing puissant pour votre entreprise.",
+    ],
+    [
+        "question" => "Proposez-vous des options de personnalisation pour les entreprises souhaitant organiser des événements à thème ?",
+        "answer" => "Oui, notre photobooth entreprise est entièrement personnalisable pour sʼintégrer à vos événements à thème. Vous pouvez choisir : Des cadres photo adaptés à votre thème (corporate, rétro, futuriste). Des logos, couleurs et textes spécifiques à votre événement. Des accessoires amusants ou professionnels pour engager vos invités. Que ce soit pour un gala chic ou une soirée décontractée, nous adaptons le photobooth pour refléter votre vision et sublimer votre événement.",
+    ],
+]) }}"></faq>
+
 
 <!-- Contactez-nous pour toute demande particulière -->
 <section class="section_base_padding_bottom pt-6 bg-color-dark border border-x-0 border-y-4 lg:border-y-8 border-color-blue-sky">
@@ -428,15 +460,13 @@
 <!-- Repartez avec des souvenirs -->
 <section class="section_base_padding_bottom pt-2 px-0 bg-color-black lg:flex-row lg:justify-evenly">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
-    <button class="button_rainbow max-w-full relative">
+    <a href="{{ route('devis') }}" class="button_rainbow max-w-full relative">
         <picture>
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Icone magicien" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
         </picture>
         Faire un devis gratuitement
-    </button>
-    
-        
+    </a>
 </section>
 @endsection

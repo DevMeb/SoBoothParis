@@ -51,11 +51,14 @@
     <div class="flex flex-col gap-20 lg:flex-row mt-4 lg:mt-8">
         <div class="flex flex-col gap-y-6">
             <div class="relative">
-                <picture>
-                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/1.png') }}">
-                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}">
-                    <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
-                </picture>
+                <a href="{{ route('photobooth') }}">
+                    <picture>
+                        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/1.png') }}">
+                        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}">
+                        <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
+                    </picture>
+                </a>
+                
                 <div class="
                     absolute top-0 left-1/2 right-0 -translate-x-1/2 -translate-y-1/2
                     flex items-center justify-center
@@ -74,35 +77,39 @@
                 </div>
             </div>
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('photobooth') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
         
         <div class="flex flex-col gap-y-6">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/2.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}">
-                <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
-            </picture>            
+            <a href="{{ route('miroir') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/2.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}">
+                    <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
+                </picture>
+            </a>                
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('miroir') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
 
         <div class="flex flex-col gap-y-6">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/3.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}">
-                <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
-            </picture>            
+            <a href="{{ route('360') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/3.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}">
+                    <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
+                </picture>
+            </a>           
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('360') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
     </div>
@@ -202,7 +209,7 @@
         </div>
     </div>  
 
-    <button class="button_base mt-16">Estimer mon prix</button>
+    <a href="{{ route('devis') }}" class="button_base mt-16">Estimer mon prix</a>
 </section>
 
 <!-- L'art de personnaliser votre photomaton -->
@@ -342,22 +349,26 @@
 <section class="section_base">
     <div class="grid grid-cols-1 gap-12 lg:gap-xl md:grid-cols-2">
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/anniversaire/1.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/anniversaire/1.png') }}">
-                <img src="{{ asset('images/evenements/mobile/anniversaire/1.png') }}" alt="Photobooth Anniversaire" />
-            </picture>
+            <a href="{{ route('photobooth') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/anniversaire/1.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/anniversaire/1.png') }}">
+                    <img src="{{ asset('images/evenements/mobile/anniversaire/1.png') }}" alt="Photobooth Anniversaire" />
+                </picture>
+            </a>
             <h3 class="title_base text-white text-xl">Photobooth Anniversaire</h3>
-            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+            <a href="{{ route('photobooth') }}" class="button_base font-arimo text-xs font-normal text-black bg-white hover:text-white">En savoir +</a>
         </div>
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/anniversaire/2.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/anniversaire/2.png') }}">
-                <img src="{{ asset('images/evenements/mobile/anniversaire/2.png') }}" alt="360 Video Anniversaire" />
-            </picture>
+            <a href="{{ route('360') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/anniversaire/2.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/anniversaire/2.png') }}">
+                    <img src="{{ asset('images/evenements/mobile/anniversaire/2.png') }}" alt="360 Video Anniversaire" />
+                </picture>
+            </a>
             <h3 class="title_base text-white text-xl">360 Video Anniversaire</h3>
-            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+            <a href="{{ route('360') }}" class="button_base font-arimo text-xs font-normal text-black bg-white hover:text-white">En savoir +</a>
         </div>
     </div>
     
@@ -480,11 +491,33 @@
         </div>
         
         <!-- Bouton placé en dehors du flex parent -->
-        <button class="button_base mt-8">Je fais ma demande</button>
+        <a href="{{ route('devis') }}" class="button_base mt-8">Je fais ma demande</a>
     </div>
 </section>
 
-<faq></faq>
+<faq :faqs="{{ json_encode([
+    [
+        "question" => "Quelle est la durée idéale pour un photobooth lors d'un anniversaire ?",
+        "answer" => "La durée idéale pour un photobooth anniversaire dépend du nombre dʼinvités et du déroulement de votre fête. En général, 2 à 4 heures suffisent pour que tous vos convives puissent profiter de lʼanimation. Que ce soit pendant le cocktail, le gâteau ou entre les moments forts, le photobooth sʼadapte à votre planning pour capturer chaque instant inoubliable.",
+    ],
+    [
+        "question" => "Peut-on inclure un livre d'or photo pour que les invités laissent des messages ?",
+        "answer" => "Oui, nous proposons un livre d'or photo pour votre photobooth anniversaire. Chaque impression peut être doublée : une pour vos invités et une à coller dans le livre dʼor. Vos proches peuvent y ajouter des messages personnalisés, laissant derrière eux des souvenirs touchants et uniques à chérir après la fête.",
+    ],
+    [
+        "question" => "Quelles sont les meilleures options pour un photobooth lors d'un anniversaire d'enfant ?",
+        "answer" => "Pour un photobooth anniversaire enfant, nous recommandons des options amusantes et adaptées aux plus jeunes : Accessoires rigolos et colorés – Chapeaux, lunettes, pancartes drôles. Décorations personnalisées – Thèmes de licornes, super-héros ou animaux. Impressions instantanées – Les enfants adorent repartir avec leur propre photo. Ces éléments transforment le photobooth anniversaire en une animation mémorable et fun, parfaite pour captiver lʼattention des petits invités.",
+    ],
+    [
+        "question" => "Proposez-vous des options de personnalisation pour les impressions (cadre, logo, texte) ?",
+        "answer" => "Bien sûr ! Avec notre photobooth anniversaire, vous pouvez personnaliser vos impressions pour refléter lʼambiance de votre fête. Choisissez un cadre photo unique, ajoutez un logo ou un texte spécial, comme un message de remerciement ou la date de lʼévénement. Ces touches rendent chaque photo unique et mémorable pour vos invités.",
+    ],
+    [
+        "question" => "Quels sont les délais pour obtenir les photos numériques après lʼanniversaire ?",
+        "answer" => "Les photos numériques prises lors de votre photobooth anniversaire seront disponibles dans un délai de 7 jours maximum. Vous recevrez un lien sécurisé pour télécharger toutes les photos, prêtes à être partagées avec vos invités pour prolonger les souvenirs de cette journée spéciale.",
+    ],
+]) }}"></faq>
+
 
 <picture>
     <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/noir/pc.png') }}">
@@ -495,14 +528,14 @@
 <!-- Repartez avec des souvenirs -->
 <section class="section_base_padding_bottom pt-2 px-0 bg-color-black lg:flex-row lg:justify-evenly">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
-    <button class="button_rainbow max-w-full relative">
+    <a href="{{ route('devis') }}" class="button_rainbow max-w-full relative">
         <picture>
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Icone magicien" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
         </picture>
         Faire un devis gratuitement
-    </button>
+    </a>
     
         
 </section>
