@@ -49,6 +49,10 @@ Route::get('/photobooth-360', function () {
     return view('bornes/360');
 })->name('360');
 
+Route::get('/faq', function () {
+    return view('faq');
+})->name('faq');
+
 
 Route::get('/devis', function () {
     

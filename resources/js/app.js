@@ -42,6 +42,7 @@ import Avis from '@/Avis.vue'
 import Faq from '@/Faq.vue'
 
 import Pagination from "./components/Pagination.vue";
+import FaqMain from "./components/FaqMain.vue"
 
 app.component("navbar", Navbar);
 app.component("footer-component", Footer);
@@ -55,6 +56,7 @@ app.component("confirmation-dialog", ConfirmationDialog);
 app.component("list", List);
 app.component("avis", Avis);
 app.component("faq", Faq);
+app.component("faq-main", FaqMain);
 app.component("select-image", SelectImage);
 app.component("pagination", Pagination);
 
