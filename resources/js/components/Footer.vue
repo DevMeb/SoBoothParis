@@ -80,8 +80,8 @@ const navigation = {
   ],
   legal: [
     { name: 'CGU', href: '#' },
-    { name: 'Politique de confidentialité', href: '#' },
-    { name: 'Mentions légales', href: '/mentions-légales' },
+    { name: 'Politique de confidentialité', href: '/politique-de-confidentialite' },
+    { name: 'Mentions légales', href: '/mentions-legales' },
   ],
 }
 </script>
