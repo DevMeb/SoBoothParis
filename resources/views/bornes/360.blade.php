@@ -227,7 +227,7 @@
     </picture>
 
     <div class="flex items-center justify-evenly w-full md:w-2/3">
-        <a href="{{ route('360') }}" class="button_base bg-color-dark">En savoir +</a>
+        <a href="{{ route('devis') }}" class="button_base bg-color-dark">En savoir +</a>
         <a href="{{ route('devis') }}" class="button_base bg-color-dark">Faire un devis</a>
     </div>
 </section>

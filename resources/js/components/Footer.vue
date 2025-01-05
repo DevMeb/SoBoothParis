@@ -79,7 +79,7 @@ const navigation = {
     { name: 'Blog', href: '#' },
   ],
   legal: [
-    { name: 'CGU', href: '#' },
+    { name: 'CGL', href: '/conditions-generales-location' },
     { name: 'Politique de confidentialité', href: '/politique-de-confidentialite' },
     { name: 'Mentions légales', href: '/mentions-legales' },
   ],

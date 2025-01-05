@@ -731,37 +731,59 @@
 
 <!-- Filtre personnalisé SM & MD -->
 <section class="section_base_padding_bottom grid grid-cols-1 gap-lg md:grid-cols-2 block lg:hidden">
-    <picture>
-        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/1.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Filtre personnalisé" 
-            class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" 
-        />
-    </picture>
+    <a href="{{ route('devis') }}">
+        <picture>
+            <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/1.png') }}">
+            <img src="{{ asset('images/cards/filtres/mobile/1.png') }}" alt="Slowmotion" 
+                class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" 
+            />
+        </picture>
+    </a>
 
-    <picture>
-        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/2.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Slowmotion" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
-    </picture>
+    <a href="{{ route('devis') }}">
+        <picture>
+            <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/2.png') }}">
+            <img src="{{ asset('images/cards/filtres/mobile/2.png') }}" alt="Galerie Web" 
+                class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" 
+            />
+        </picture>
+    </a>
 
-    <picture>
-        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/3.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Galerie web" class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" />
-    </picture>
+    <a href="{{ route('devis') }}">
+        <picture>
+            <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/3.png') }}">
+            <img src="{{ asset('images/cards/filtres/mobile/3.png') }}" alt="Filtre personnalisé" 
+                class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" 
+            />
+        </picture>
+    </a>
 
-    <picture>
-        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/4.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/4.png') }}" alt="Vidéo haute définition" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
-    </picture>
+    <a href="{{ route('devis') }}">
+        <picture>
+            <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/4.png') }}">
+            <img src="{{ asset('images/cards/filtres/mobile/4.png') }}" alt="Vidéo haute définition" 
+                class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" 
+            />
+        </picture>
+    </a>
 
-    <picture>
-        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/5.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/5.png') }}" alt="Partage des vidéos" class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" />
-    </picture>
+    <a href="{{ route('devis') }}">
+        <picture>
+            <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/5.png') }}">
+            <img src="{{ asset('images/cards/filtres/mobile/5.png') }}" alt="Partage des vidéos" 
+                class="mx-auto md:ml-auto md:mr-0 border-4 border-color-end rounded-3xl" 
+            />
+        </picture>
+    </a>
 
-    <picture>
-        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/6.png') }}">
-        <img src="{{ asset('images/cards/filtres/mobile/6.png') }}" alt="Éclairage LED" class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" />
-    </picture>
+    <a href="{{ route('devis') }}">
+        <picture>
+            <source media="(min-width: 768px)" srcset="{{ asset('images/cards/filtres/tablet/6.png') }}">
+            <img src="{{ asset('images/cards/filtres/mobile/6.png') }}" alt="Éclairage LED" 
+                class="mx-auto md:mr-auto md:ml-0 border-4 border-color-end rounded-3xl" 
+            />
+        </picture>
+    </a>
 </section>
 
 <!-- Filtre personnalisé LG -->
@@ -772,30 +794,31 @@
         </div>
     
         <div class="flex space-x-4" id="carousel">
-            <div id="1" class="vignette cursor-pointer">
+            <a href="{{ route('devis') }}" id="1" class="vignette cursor-pointer">
                 <img src="{{ asset('images/cards/filtres/pc/1.png') }}" alt="Filtre Personnalisé" class="border-4 border-color-end rounded-3xl">
-            </div>
-    
-            <div id="2" class="vignette cursor-pointer">
+            </a>
+        
+            <a href="{{ route('devis') }}" id="2" class="vignette cursor-pointer">
                 <img src="{{ asset('images/cards/filtres/pc/2.png') }}" alt="Slowmotion" class="border-4 border-color-end rounded-3xl">
-            </div>
-    
-            <div id="3" class="vignette cursor-pointer">
+            </a>
+        
+            <a href="{{ route('devis') }}" id="3" class="vignette cursor-pointer">
                 <img src="{{ asset('images/cards/filtres/pc/3.png') }}" alt="Galerie Web" class="border-4 border-color-end rounded-3xl">
-            </div>
-    
-            <div id="4" class="vignette cursor-pointer">
+            </a>
+        
+            <a href="{{ route('devis') }}" id="4" class="vignette cursor-pointer">
                 <img src="{{ asset('images/cards/filtres/pc/4.png') }}" alt="Partage des vidéos" class="border-4 border-color-end rounded-3xl">
-            </div>
-    
-            <div id="5" class="vignette hidden cursor-pointer">
+            </a>
+        
+            <a href="{{ route('devis') }}" id="5" class="vignette hidden cursor-pointer">
                 <img src="{{ asset('images/cards/filtres/pc/5.png') }}" alt="Éclairage LED" class="border-4 border-color-end rounded-3xl">
-            </div>
-    
-            <div id="6" class="vignette hidden cursor-pointer">
+            </a>
+        
+            <a href="{{ route('devis') }}" id="6" class="vignette hidden cursor-pointer">
                 <img src="{{ asset('images/cards/filtres/pc/6.png') }}" alt="Vidéo Haute Définition" class="border-4 border-color-end rounded-3xl">
-            </div>
+            </a>
         </div>
+        
     
         <div class="fleche-droite cursor-pointer">
             <img src="{{ asset('images/cards/filtres/pc/fleche_droite.png') }}" alt="Flèche gauche">

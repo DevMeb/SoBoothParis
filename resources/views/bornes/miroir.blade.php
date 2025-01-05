@@ -150,7 +150,7 @@
     </picture>
 
     <div class="flex items-center justify-evenly w-full md:w-2/3">
-        <a href="{{ route('miroir') }}" class="button_base">En savoir +</a>
+        <a href="{{ route('devis') }}" class="button_base">En savoir +</a>
         <a href="{{ route('devis') }}" class="button_base">Faire un devis</a>
     </div>
 </section>

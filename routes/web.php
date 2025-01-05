@@ -53,6 +53,10 @@ Route::get('/faq', function () {
     return view('faq');
 })->name('faq');
 
+Route::get('/conditions-generales-location', function () {
+    return redirect(asset('files/conditions-generales-location.pdf'));
+})->name('cgl');
+
 Route::get('/mentions-legales', function () {
     return view('mentions_legales');
 })->name('mention_legale');
