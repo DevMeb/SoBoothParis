@@ -22,7 +22,7 @@ use App\Services\JwtService;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('accueil');
 })->name('accueil');
 
 Route::get('/photobooth-mariage', function () {
@@ -43,11 +43,27 @@ Route::get('/location-photobooth', function () {
 
 Route::get('/photobooth-miroir', function () {
     return view('bornes/miroir');
-})->name('mirroir');
+})->name('miroir');
 
 Route::get('/photobooth-360', function () {
     return view('bornes/360');
 })->name('360');
+
+Route::get('/faq', function () {
+    return view('faq');
+})->name('faq');
+
+Route::get('/conditions-generales-location', function () {
+    return redirect(asset('files/conditions-generales-location.pdf'));
+})->name('cgl');
+
+Route::get('/mentions-legales', function () {
+    return view('mentions_legales');
+})->name('mention_legale');
+
+Route::get('/politique-de-confidentialite', function () {
+    return view('politique_confidentialite');
+})->name('politique_confidentialite');
 
 
 Route::get('/devis', function () {

@@ -38,14 +38,14 @@
         de votre événement un chef-d’œuvre interactif !
     </p>
 
-    <button class="button_rainbow relative">
+    <a href="{{ route('devis') }}" class="button_rainbow relative">
         <picture>
             <source media="(min-width: 1440px)" srcset="{{ asset('images/icones/magiciens/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Baguette magique" class="absolute -top-1/2 -left-1/2"/>
         </picture>
         Faire un devis gratuitement
-    </button>
+    </a>
 </section>
 
 <!-- L'art de personnaliser votre photomaton -->
@@ -150,8 +150,8 @@
     </picture>
 
     <div class="flex items-center justify-evenly w-full md:w-2/3">
-        <button class="button_base">En savoir +</button>
-        <button class="button_base">Faire un devis</button>
+        <a href="{{ route('devis') }}" class="button_base">En savoir +</a>
+        <a href="{{ route('devis') }}" class="button_base">Faire un devis</a>
     </div>
 </section>
 
@@ -324,11 +324,8 @@
             </div>
         </div>
     </div>
-    
-    
-    
 
-    <button class="button_base mt-14">Je fais ma demande</button>
+    <a href="{{ route('devis') }}" class="button_base mt-14">Je fais ma demande</a>
 </section>
 
 <picture>
@@ -361,7 +358,28 @@
     </div>
 </section>
 
-<faq></faq>
+<faq :faqs="{{ json_encode([
+    [
+        "question" => "Qu'est-ce qui rend le photobooth miroir différent d'un photobooth classique ?",
+        "answer" => "Le photobooth miroir combine élégance et technologie avec une surface tactile interactive qui attire lʼattention de tous vos invités. Contrairement à un photobooth classique, il propose des animations ludiques, des émojis, et des messages personnalisés directement affichés à lʼécran, rendant chaque photo encore plus spéciale et interactive.",
+    ],
+    [
+        "question" => "Comment la borne miroir engage-t-il les invités lors d'un événement ?",
+        "answer" => "Le miroir invite vos convives à devenir les stars de lʼévénement grâce à des animations personnalisées et des messages humoristiques. Sa surface tactile et ses fonctionnalités intuitives rendent lʼexpérience ludique et mémorable, même pour les invités les plus timides.",
+    ],
+    [
+        "question" => "Quelle est la taille minimale de l'espace nécessaire pour le miroir booth ?",
+        "answer" => "Le miroir booth nécessite un espace de 3m x 3m pour garantir une installation confortable et permettre aux invités de profiter pleinement de lʼexpérience. Cet espace inclut la borne, les accessoires, et lʼarrière-plan.",
+    ],
+    [
+        "question" => "Comment le miroir magique peut-il être personnalisé pour un mariage ?",
+        "answer" => "Pour un mariage, le miroir magique peut être entièrement personnalisé : intégrez vos noms, la date, ou un message romantique directement sur les animations et les cadres photo. Ajoutez des thèmes élégants ou fun, et optez pour des accessoires premium pour refléter parfaitement lʼambiance de votre grand jour.",
+    ],
+    [
+        "question" => "Peut-on utiliser le miroir booth à l'extérieur ?",
+        "answer" => "Oui, le miroir booth peut être utilisé à lʼextérieur sous certaines conditions. Il est essentiel de prévoir un espace couvert ou abrité pour protéger lʼéquipement des intempéries, tout en garantissant un accès à une prise électrique à proximité.",
+    ],
+]) }}"></faq>
 
 <picture>
     <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/noir/pc.png') }}">
@@ -372,15 +390,13 @@
 <!-- Repartez avec des souvenirs -->
 <section class="section_base_padding_bottom pt-2 px-0 bg-color-black lg:flex-row lg:justify-evenly">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
-    <button class="button_rainbow max-w-full relative">
+    <a href="{{ route('devis') }}" class="button_rainbow max-w-full relative">
         <picture>
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Icone magicien" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
         </picture>
         Faire un devis gratuitement
-    </button>
-    
-        
+    </a>
 </section>
 @endsection

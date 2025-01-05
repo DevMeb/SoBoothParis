@@ -46,11 +46,14 @@
     <div class="flex flex-col gap-20 lg:flex-row mt-4 lg:mt-8">
         <div class="flex flex-col gap-y-6">
             <div class="relative">
-                <picture>
-                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/1.png') }}">
-                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}">
-                    <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
-                </picture>
+                <a href="{{ route('photobooth') }}">
+                    <picture>
+                        <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/1.png') }}">
+                        <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/1.png') }}">
+                        <img src="{{ asset('images/cards/bornes/blue/mobile/1.png') }}" alt="Photobooth" class="shadow_bottom">
+                    </picture>
+                </a>
+                
                 <div class="
                     absolute top-0 left-1/2 right-0 -translate-x-1/2 -translate-y-1/2
                     flex items-center justify-center
@@ -69,35 +72,39 @@
                 </div>
             </div>
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('photobooth') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
         
         <div class="flex flex-col gap-y-6">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/2.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}">
-                <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
-            </picture>            
+            <a href="{{ route('miroir') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/2.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/2.png') }}">
+                    <img src="{{ asset('images/cards/bornes/blue/mobile/2.png') }}" alt="Mirroir Magique" class="shadow_bottom">
+                </picture>
+            </a>                
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('miroir') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
 
         <div class="flex flex-col gap-y-6">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/3.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}">
-                <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
-            </picture>            
+            <a href="{{ route('360') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/cards/bornes/blue/pc/3.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/cards/bornes/blue/tablet/3.png') }}">
+                    <img src="{{ asset('images/cards/bornes/blue/mobile/3.png') }}" alt="360 Vidéo Booth" class="shadow_bottom">
+                </picture>
+            </a>           
             <div class="div_card_button">
-                <button class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
+                <a href="{{ route('360') }}" class="card_button shadow-[0px_10px_15px_0px_rgba(0,_0,_0,_0.8)]">
                     Voir la borne >
-                </button>
+                </a>
             </div>
         </div>
     </div>
@@ -190,7 +197,7 @@
         </div>
     </div>  
 
-    <button class="button_base mt-16">Estimer mon prix</button>
+    <a href="{{ route('devis') }}" class="button_base mt-16">Estimer mon prix</a>
 </section>
 
 <!-- L'art de personnaliser votre photomaton -->
@@ -331,22 +338,26 @@
 <section class="section_base">
     <div class="grid grid-cols-1 gap-12 lg:gap-xl md:grid-cols-2">
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/mariage/1.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/mariage/1.png') }}">
-                <img src="{{ asset('images/evenements/mobile/mariage/1.png') }}" alt="Photobooth mariage" />
-            </picture>
+            <a href="{{ route('photobooth') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/mariage/1.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/mariage/1.png') }}">
+                    <img src="{{ asset('images/evenements/mobile/mariage/1.png') }}" alt="Photobooth mariage" />
+                </picture>
+            </a>
             <h3 class="title_base text-white text-xl">Photobooth Mariage</h3>
-            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+            <a href="{{ route('photobooth') }}" class="button_base font-arimo text-xs font-normal text-black bg-white hover:text-white">En savoir +</a>
         </div>
         <div class="flex flex-col items-center bg-custom-blue rounded-md p-4 gap-y-2">
-            <picture>
-                <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/mariage/2.png') }}">
-                <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/mariage/2.png') }}">
-                <img src="{{ asset('images/evenements/mobile/mariage/2.png') }}" alt="360 Videobooth Mariage" />
-            </picture>
+            <a href="{{ route('360') }}">
+                <picture>
+                    <source media="(min-width: 1440px)" srcset="{{ asset('images/evenements/pc/mariage/2.png') }}">
+                    <source media="(min-width: 768px)" srcset="{{ asset('images/evenements/tablet/mariage/2.png') }}">
+                    <img src="{{ asset('images/evenements/mobile/mariage/2.png') }}" alt="360 Videobooth Mariage" />
+                </picture>
+            </a>
             <h3 class="title_base text-white text-xl">360 Videobooth Mariage</h3>
-            <button class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</button>
+            <a href="{{ route('360') }}" class="button_base font-arimo text-xs font-normal text-black bg-white">En savoir +</a>
         </div>
     </div>
     
@@ -469,7 +480,7 @@
         </div>
         
         <!-- Bouton placé en dehors du flex parent -->
-        <button class="button_base mt-8">Je fais ma demande</button>
+        <a href="{{ route('devis') }}" class="button_base mt-8">Je fais ma demande</a>
     </div>
 </section>
 
@@ -536,14 +547,14 @@ programme pour maximiser son impact tout au long de lʼévénement.",
 <!-- Repartez avec des souvenirs -->
 <section class="section_base_padding_bottom pt-2 px-0 bg-color-black lg:flex-row lg:justify-evenly">
     <h2 class="title_base text-white">Repartez avec des souvenirs. <br> C’est à vous de choisir <br> maintenant.</h2>
-    <button class="button_rainbow max-w-full relative">
+    <a href="{{ route('devis') }}" class="button_rainbow max-w-full relative">
         <picture>
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/pc.png') }}">
             <source media="(min-width: 768px)" srcset="{{ asset('images/icones/magiciens/last/tablet.png') }}">
             <img src="{{ asset('images/icones/magiciens/mobile.png') }}" alt="Icone magicien" class="absolute top-1/3 left-1/5 transform -translate-x-full -translate-y-full"/>
         </picture>
         Faire un devis gratuitement
-    </button>
+    </a>
     
         
 </section>

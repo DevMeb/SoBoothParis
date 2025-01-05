@@ -44,7 +44,7 @@
         </div>
       </div>
       <div class="mx-auto text-center pt-8">
-        <button class="button_base">Faire un devis</button>
+        <a href="/devis" class="button_base">Faire un devis</a>
       </div>
     </div>
   </template>
