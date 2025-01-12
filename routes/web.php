@@ -1,6 +1,6 @@
 <?php
 
-use App\Http\Controllers\Admin\ArticleController;
+use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\Admin\DevisParticulierController;
 use App\Http\Controllers\Admin\DevisProController;
 use App\Http\Controllers\Admin\LocalitéController;
@@ -82,7 +82,14 @@ Route::prefix('localité')->name('localité.')->group(function () {
         'slug' => $slugRegex,
         'localité' => $idRegex
     ]);
+});
 
+Route::prefix('blog')->name('blog.')->group(function () {
+
+    Route::get('/', [ArticleController::class, 'index'])->name('index');
+    Route::get('/5-astuces-experience-360-video-booth', function () {
+        return view('blog.article1');
+    })->name('article1');
 });
 
 Route::get('/login', [AuthController::class, 'login'])
@@ -96,6 +103,7 @@ Route::delete('/logout', [AuthController::class, 'logout'])
     ->name('logout');
 
 
+/** ADMIN ROUTES **/
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
 
     Route::get('/', function () {

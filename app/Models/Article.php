@@ -11,6 +11,7 @@ class Article extends Model
 
     public $fillable = [
         'title',
-        'content',    
+        'image_url',
+        'slug'    
     ];
 }
