@@ -1,6 +1,6 @@
 {
   "resources/css/app.css": {
-    "file": "assets/app-JgJpbND4.css",
+    "file": "assets/app-EWbvHBo5.css",
     "src": "resources/css/app.css",
     "isEntry": true
   },
@@ -85,7 +85,7 @@
     "src": "resources/fonts/SF_Pro_Display/SF_Pro_Display.woff2"
   },
   "resources/js/app.js": {
-    "file": "assets/app-bNl0tlrx.js",
+    "file": "assets/app-nozl6vPc.js",
     "src": "resources/js/app.js",
     "isEntry": true,
     "css": [

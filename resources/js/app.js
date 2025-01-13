@@ -43,6 +43,7 @@ import Faq from '@/Faq.vue'
 
 import Pagination from "./components/Pagination.vue";
 import FaqMain from "./components/FaqMain.vue"
+import Blog from "./components/Blog.vue";
 
 app.component("navbar", Navbar);
 app.component("footer-component", Footer);
@@ -59,6 +60,7 @@ app.component("faq", Faq);
 app.component("faq-main", FaqMain);
 app.component("select-image", SelectImage);
 app.component("pagination", Pagination);
+app.component("blog", Blog);
 
 app.use(pinia)
 app.mount("#app");

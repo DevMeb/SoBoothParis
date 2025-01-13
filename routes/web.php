@@ -1,12 +1,13 @@
 <?php
 
-use App\Http\Controllers\Admin\ArticleController;
+use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\Admin\DevisParticulierController;
 use App\Http\Controllers\Admin\DevisProController;
 use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\Admin\NewsletterController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
+use App\Models\Article;
 use Illuminate\Support\Facades\Route;
 use App\Services\JwtService;
 
@@ -22,7 +23,8 @@ use App\Services\JwtService;
 */
 
 Route::get('/', function () {
-    return view('accueil');
+    $articles = Article::latest()->take(3)->get()->map->toVueCompatible();
+    return view('accueil', compact('articles'));
 })->name('accueil');
 
 Route::get('/photobooth-mariage', function () {
@@ -82,7 +84,22 @@ Route::prefix('localité')->name('localité.')->group(function () {
         'slug' => $slugRegex,
         'localité' => $idRegex
     ]);
+});
 
+Route::prefix('blog')->name('blog.')->group(function () {
+
+    Route::get('/', [ArticleController::class, 'index'])->name('index');
+    Route::get('/5-astuces-experience-360-video-booth', function () {
+        return view('blog.article1');
+    })->name('article1');
+
+    Route::get('/animations-photobooth-anniversaire', function () {
+        return view('blog.article2');
+    })->name('article2');
+
+    Route::get('/animation-mariage-photobooth', function () {
+        return view('blog.article3');
+    })->name('article3');
 });
 
 Route::get('/login', [AuthController::class, 'login'])
@@ -96,6 +113,7 @@ Route::delete('/logout', [AuthController::class, 'logout'])
     ->name('logout');
 
 
+/** ADMIN ROUTES **/
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
 
     Route::get('/', function () {

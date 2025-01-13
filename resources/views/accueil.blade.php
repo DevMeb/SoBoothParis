@@ -1531,9 +1531,9 @@
             </div>
         </div>
     </div>
-    
-    
 </section>
+
+<blog :posts='@json($articles)'></blog>
 
 <picture>
     <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/noir/pc.png') }}">
