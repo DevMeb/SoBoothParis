@@ -1,10 +1,6 @@
 {
-  "public/images/logos/white/mobile/big.png": {
-    "file": "assets/big-qIJB6fT9.png",
-    "src": "public/images/logos/white/mobile/big.png"
-  },
   "resources/css/app.css": {
-    "file": "assets/app-NSe-tAPn.css",
+    "file": "assets/app-EWbvHBo5.css",
     "src": "resources/css/app.css",
     "isEntry": true
   },
@@ -89,14 +85,11 @@
     "src": "resources/fonts/SF_Pro_Display/SF_Pro_Display.woff2"
   },
   "resources/js/app.js": {
-    "file": "assets/app-guaNSQZD.js",
+    "file": "assets/app-nozl6vPc.js",
     "src": "resources/js/app.js",
     "isEntry": true,
     "css": [
       "assets/app-5XdS7r8Q.css"
-    ],
-    "assets": [
-      "assets/big-qIJB6fT9.png"
     ]
   }
 }
