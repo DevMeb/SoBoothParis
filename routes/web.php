@@ -7,6 +7,7 @@ use App\Http\Controllers\Admin\LocalitéController;
 use App\Http\Controllers\Admin\NewsletterController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\LocalitéController as ControllersLocalitéController;
+use App\Models\Article;
 use Illuminate\Support\Facades\Route;
 use App\Services\JwtService;
 
@@ -22,7 +23,8 @@ use App\Services\JwtService;
 */
 
 Route::get('/', function () {
-    return view('accueil');
+    $articles = Article::latest()->take(3)->get()->map->toVueCompatible();
+    return view('accueil', compact('articles'));
 })->name('accueil');
 
 Route::get('/photobooth-mariage', function () {
@@ -90,6 +92,14 @@ Route::prefix('blog')->name('blog.')->group(function () {
     Route::get('/5-astuces-experience-360-video-booth', function () {
         return view('blog.article1');
     })->name('article1');
+
+    Route::get('/animations-photobooth-anniversaire', function () {
+        return view('blog.article2');
+    })->name('article2');
+
+    Route::get('/animation-mariage-photobooth', function () {
+        return view('blog.article3');
+    })->name('article3');
 });
 
 Route::get('/login', [AuthController::class, 'login'])

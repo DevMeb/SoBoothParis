@@ -16,6 +16,9 @@
 
         <link rel="icon" type="image/x-icon" href="/logo_white_icon.ico">
         <title>@yield('title')</title>
+
+        <!-- Meta description personnalisable -->
+        <meta name="description" content="@yield('description', 'Description par défaut')">
     </head>
     <body>
         <div id="app" class="flex flex-col min-h-screen">

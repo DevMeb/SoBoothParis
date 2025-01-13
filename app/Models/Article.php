@@ -14,4 +14,16 @@ class Article extends Model
         'image_url',
         'slug'    
     ];
+
+    public function toVueCompatible()
+    {
+        return [
+            'id' => $this->id,
+            'title' => $this->title,
+            'slug' => route('blog.article' . $this->id),
+            'image_url' => asset($this->image_url),
+            'created_at' => $this->created_at->format('d/m/Y'),
+            'datetime' => $this->created_at->toIso8601String(),
+        ];
+    }
 }
