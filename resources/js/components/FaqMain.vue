@@ -15,7 +15,7 @@
                 </DisclosureButton>
               </dt>
               <DisclosurePanel as="dd" class="mt-2 pr-12">
-                <p class="text-base/7 text-gray-300">{{ faq.answer }}</p>
+                <p v-html="faq.answer" class="text-base/7 text-gray-300"></p>
               </DisclosurePanel>
             </Disclosure>
           </dl>
@@ -63,7 +63,7 @@
     },
     {
         question: "Quelles imprimantes utilisez-vous ?",
-        answer: "Nous utilisons des imprimantes de sublimation de colorant thermique, les mêmes que les entreprises de traitement de photos, les meilleures de l'industrie. Grâce à notre imprimante professionnelle, chaque photo ne prend que 9,6 secondes pour être imprimée. Cʼest la plus rapide et la plus fiable du marché de la location de borne photo, offrant une qualité dʼimage exceptionnelle qui perdure dans le temps.",
+        answer: "Nous utilisons des imprimantes de sublimation de colorant thermique, les mêmes que les entreprises de traitement de photos, les meilleures de l'industrie. Grâce à notre <strong>imprimante professionnelle</strong>, chaque photo ne prend que 9,6 secondes pour être imprimée. Cʼest la plus rapide et la plus fiable du marché de la <strong>location de borne photo</strong>, offrant une qualité dʼimage exceptionnelle qui perdure dans le temps.",
     },
     {
         question: "Quelles caméras vos cabines utilisent-elles ?",
@@ -75,7 +75,27 @@
     },
     {
         question: "Comment personnaliser mon filtre ?",
-        answer: "Créer votre filtre personnalisé est une étape importante dans la location de votre photobooth. So Booth Paris vous simplifie la vie, en vous proposant plusieurs solutions : Une plaquette de template – Nous avons créé pour vous une plaquette unique et 100% gratuite. Retrouvez plus de 150 thèmes de filtres réalisés par nos graphistes, et customisez-le avec le texte de votre choix ! La personnalisation du filtre commence à partir de la sélection de la police, la taille, la couleur jusquʼau choix du format. 12 formats photos sont disponibles pour créer un filtre unique à vos goûts. La création sur-mesure : Pour ceux qui veulent une création 100% originale, nos graphistes ont la solution ! Confiez-leur votre projet, ils se chargeront de vous concocter le modèle de vos rêves en fonction de vos besoins !",
+        answer: `Créer votre filtre personnalisé est une étape importante dans la location 
+                de votre photobooth. So Booth Paris vous simplifie la vie, en vous 
+                proposant plusieurs solutions : <br/><br/>
+
+                <ul class='list-disc !px-10'>
+                    <li>
+                        <strong class="underline">Une plaquette de template :</strong> Nous avons créé pour vous une plaquette 
+                        unique et 100% gratuite. Retrouvez plus de <strong>150 thèmes de filtres</strong> réalisés 
+                        par nos graphistes, et customisez-le avec le texte de votre choix !
+                        La personnalisation du filtre commence à partir de la <strong>sélection de la police</strong>, 
+                        de la <strong>taille</strong>, de la <strong>couleur</strong> jusquʼau <strong>choix du format</strong>. 
+                        <strong>12 formats photos</strong> sont disponibles pour créer un filtre unique à vos goûts.
+                    </li> <br/>
+                    <li>
+                        <strong class="underline">La création sur-mesure :</strong> Pour ceux qui veulent une création 100% 
+                        originale, nos graphistes ont la solution !
+                        Confiez-leur votre projet, ils 
+                        se chargeront de vous concocter le <strong>modèle de vos rêves</strong> en fonction de 
+                        vos besoins !
+                    </li>
+                </ul>`,
     },
     {
         question: "Les impressions sont-elles illimitées ?",

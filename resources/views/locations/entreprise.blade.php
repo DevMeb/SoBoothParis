@@ -387,26 +387,71 @@
 <faq :faqs="{{ json_encode([
     [
         "question" => "Peut-on ajouter le logo de notre entreprise sur les impressions photo ?",
-        "answer" => "Oui, avec notre photobooth entreprise, vous pouvez ajouter le logo de votre société sur chaque impression photo. Cela renforce votre image de marque tout en créant des souvenirs personnalisés pour vos participants. Vous pouvez également intégrer un slogan, un message promotionnel ou vos couleurs pour refléter parfaitement lʼidentité de votre entreprise. Cʼest une solution idéale pour des événements corporate comme des lancements de produit, des salons ou des soirées professionnelles.",
+        "answer" => "Oui, avec notre <strong>photobooth entreprise</strong>, vous pouvez ajouter le logo de votre société sur chaque impression photo. <br/><br/>
+
+                    Cela renforce votre <strong>image de marque</strong> tout en créant des souvenirs personnalisés pour vos participants. Vous pouvez également intégrer un slogan, un message promotionnel ou vos couleurs pour refléter parfaitement lʼidentité de votre entreprise. <br/><br/>
+
+                    Cʼest une solution idéale pour des événements corporate comme des <strong>lancements de produit</strong>, des <strong>salons</strong> ou des <strong>soirées professionnelles</strong>.",
     ],
     [
         "question" => "Le photobooth peut-il être utilisé pour collecter des données clients lors d'un événement ?",
-        "answer" => "Absolument ! Notre photobooth corporate peut inclure une fonctionnalité de collecte de données clients. Par exemple, vos invités peuvent entrer leurs coordonnées (email, téléphone) avant de recevoir leur photo numérique. Cette collecte respecte pleinement les réglementations RGPD, garantissant que toutes les données sont sécurisées et utilisées uniquement avec le consentement explicite des participants. Cʼest une manière efficace de combiner animation ludique et stratégie marketing, tout en enrichissant votre base de contacts de manière élégante et interactive.",
+        "answer" => "Absolument ! Notre <strong>photobooth corporate</strong> peut inclure une fonctionnalité de collecte de données clients. <br/><br/>
+
+                    Par exemple, vos invités peuvent entrer leurs coordonnées (email, téléphone) avant de recevoir leur photo numérique. <br/><br/>
+
+                    Cette collecte respecte pleinement les <strong>réglementations RGPD</strong>, garantissant que toutes les données sont sécurisées et utilisées uniquement avec le consentement explicite des participants. <br/><br/>
+
+                    Cʼest une manière efficace de combiner <strong>animation ludique</strong> et <strong>stratégie marketing</strong>, tout en enrichissant votre base de contacts de manière élégante et interactive.",
     ],
     [
         "question" => "Quels types d'événements d'entreprise sont les plus adaptés pour un photobooth ?",
-        "answer" => "Le photobooth pour entreprises sʼadapte à une grande variété dʼévénements corporate : Lancements de produit – Créez une expérience mémorable et partagée sur les réseaux sociaux. Salons professionnels – Attirez plus de visiteurs sur votre stand avec une animation engageante. Soirées dʼentreprise ou team building – Favorisez la cohésion et le fun avec des photos souvenirs. Conférences ou séminaires – Offrez une pause ludique et un souvenir à vos participants. Avec un photobooth entreprise, chaque événement devient plus interactif et mémorable.",
+        "answer" => "Le <strong>photobooth pour entreprises</strong> sʼadapte à une grande variété dʼévénements corporate : <br/><br/>
+
+                    <ul class='list-disc !px-10'>
+                        <li><strong>Lancements de produit :</strong> Créez une expérience mémorable et 
+                        partagée sur les réseaux sociaux.</li>
+                        <li><strong>Salons professionnels :</strong> Attirez plus de visiteurs sur votre stand 
+                        avec une animation engageante.</li>
+                        <li><strong>Soirées dʼentreprise ou team building :</strong> Favorisez la cohésion et 
+                        le fun avec des photos souvenirs.</li>
+                        <li><strong>Conférences ou séminaires :</strong> Offrez une pause ludique et un 
+                        souvenir à vos participants. Avec un <strong>photobooth entreprise</strong>, 
+                        chaque événement devient plus interactif et mémorable.</li>
+                    </ul>",
     ],
     [
         "question" => "Quels sont les avantages d'un photobooth lors d'un lancement de produit ?",
-        "answer" => "Un photobooth pour lancement de produit est bien plus quʼune simple animation : Renforcez votre branding – Chaque photo peut inclure votre logo ou un message clé. Boostez la viralité – Les invités repartent avec des souvenirs quʼils partagent sur leurs réseaux sociaux, augmentant ainsi votre visibilité. Engagez vos invités – Une expérience interactive attire leur attention et crée une connexion émotionnelle avec votre produit. Collectez des données utiles – En intégrant des formulaires, le photobooth devient un outil marketing puissant pour votre entreprise.",
+        "answer" => "Un <strong>photobooth pour lancement de produit</strong> est bien plus quʼune simple animation : <br/><br/>
+
+                    <ul class='list-disc !px-10'>
+                        <li><strong>Renforcez votre branding :</strong> Chaque photo peut inclure votre 
+                        logo ou un message clé.</li>
+                        <li><strong>Boostez la viralité :</strong> Les invités repartent avec des souvenirs 
+                        quʼils partagent sur leurs réseaux sociaux, augmentant ainsi 
+                        votre visibilité.</li>
+                        <li><strong>Engagez vos invités :</strong> Une expérience interactive attire leur 
+                        attention et crée une connexion émotionnelle avec votre produit.</li>
+                        <li><strong>Collectez des données utiles :</strong> En intégrant des formulaires, le 
+                        photobooth devient un outil marketing puissant pour votre 
+                        entreprise.</li>
+                    </ul>",
     ],
     [
         "question" => "Proposez-vous des options de personnalisation pour les entreprises souhaitant organiser des événements à thème ?",
-        "answer" => "Oui, notre photobooth entreprise est entièrement personnalisable pour sʼintégrer à vos événements à thème. Vous pouvez choisir : Des cadres photo adaptés à votre thème (corporate, rétro, futuriste). Des logos, couleurs et textes spécifiques à votre événement. Des accessoires amusants ou professionnels pour engager vos invités. Que ce soit pour un gala chic ou une soirée décontractée, nous adaptons le photobooth pour refléter votre vision et sublimer votre événement.",
+        "answer" => "Oui, notre <strong>photobooth entreprise</strong> est entièrement personnalisable pour sʼintégrer à vos événements à thème. <br/><br/>
+
+                    Vous pouvez choisir : 
+                    <ul class='list-disc !px-10'>
+                        <li>Des <strong>cadres photo adaptés</strong> à votre thème (corporate, rétro, 
+                        futuriste).</li>
+                        <li>Des <strong>logos, couleurs et textes</strong> spécifiques à votre événement.</li>
+                        <li>Des accessoires amusants ou professionnels pour engager vos 
+                        invités. Que ce soit pour un gala chic ou une soirée 
+                        décontractée, nous adaptons le photobooth pour refléter votre 
+                        vision et sublimer votre événement.</li>
+                    </ul>",
     ],
 ]) }}"></faq>
-
 
 <!-- Contactez-nous pour toute demande particulière -->
 <section class="section_base_padding_bottom pt-6 bg-color-dark border border-x-0 border-y-4 lg:border-y-8 border-color-blue-sky">

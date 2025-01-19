@@ -470,23 +470,36 @@
 <faq :faqs="{{ json_encode([
     [
         "question" => "Peut-on ajouter des effets spéciaux comme le ralenti sur les vidéos ?",
-        "answer" => "Oui, notre photobooth 360 inclut des effets spéciaux comme le ralenti, qui sublime chaque mouvement pour un rendu spectaculaire. Ces effets sont intégrés directement dans les vidéos pour une expérience unique.",
+        "answer" => "Oui, notre <strong>photobooth 360</strong> inclut des effets spéciaux comme le <strong>ralenti</strong>, 
+                    qui sublime chaque mouvement pour un rendu spectaculaire. Ces effets sont intégrés 
+                    directement dans les vidéos pour une expérience unique.",
     ],
     [
         "question" => "Quelle taille d'espace est nécessaire pour installer le 360 vidéobooth ?",
-        "answer" => "Pour installer un 360 vidéobooth, prévoyez un espace de 5m x 5m minimum. Cela garantit la sécurité des invités et permet à lʼéquipement de capturer chaque angle sans contrainte.",
+        "answer" => "Pour installer un <strong>360 vidéobooth</strong>, prévoyez un espace de <strong>5m x 5m minimum</strong>. 
+                    Cela garantit la sécurité des invités et permet à lʼéquipement de capturer chaque angle 
+                    sans contrainte.",
     ],
     [
         "question" => "Peut-on partager instantanément les vidéos via une station de partage ?",
-        "answer" => "Absolument ! Grâce à notre station de partage ultra-rapide, vos invités peuvent récupérer leurs vidéos en quelques secondes via AirDrop, QR code, SMS ou email. Cela évite les temps morts et fluidifie lʼexpérience.",
+        "answer" => "Absolument ! Grâce à notre <strong>station de partage ultra-rapide</strong>, vos invités peuvent récupérer 
+                    leurs vidéos en quelques secondes via <strong>AirDrop, QR code, SMS ou email</strong>. Cela évite 
+                    les temps morts et fluidifie lʼexpérience.",
     ],
     [
         "question" => "Est-il possible d'inclure des musiques personnalisées dans les vidéos capturées ?",
-        "answer" => "Oui, vous pouvez personnaliser vos vidéos 360 avec une musique sur-mesure. Choisissez un extrait de 30 secondes qui reflète parfaitement lʼambiance de votre événement. Cette touche musicale apporte une dimension émotionnelle unique, rendant chaque vidéo encore plus marquante et inoubliable.",
+        "answer" => "Oui, vous pouvez personnaliser vos vidéos 360 avec une <strong>musique sur-mesure</strong>. 
+                    Choisissez un extrait de 30 secondes qui reflète parfaitement lʼambiance de votre événement. 
+                    Cette touche musicale apporte une dimension émotionnelle unique, rendant chaque vidéo 
+                    encore plus marquante et inoubliable.",
     ],
     [
         "question" => "Offrez-vous des accessoires pour rendre les vidéos 360 encore plus amusantes ?",
-        "answer" => "Oui, nous proposons une large gamme dʼaccessoires exclusifs pour le 360 vidéobooth. Imaginez vos invités posant avec des lunettes stylées, des chapeaux déjantés, ou encore des objets iconiques comme le bouclier de Captain America ou le marteau de Thor. Ces accessoires amusants et originaux transforment chaque vidéo en un moment unique et mémorable !",
+        "answer" => "Oui, nous proposons une large gamme dʼ<strong>accessoires exclusifs</strong> pour le 
+                    <strong>360 vidéobooth</strong>. Imaginez vos invités posant avec des <strong>lunettes stylées</strong>, des 
+                    <strong>chapeaux déjantés</strong>, ou encore des objets iconiques comme le <strong>bouclier de Captain America</strong> 
+                    ou le <strong>marteau de Thor</strong>. Ces accessoires amusants et originaux transforment chaque vidéo en 
+                    un moment unique et mémorable !",
     ],
 ]) }}"></faq>
 

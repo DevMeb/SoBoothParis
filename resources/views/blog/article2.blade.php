@@ -61,7 +61,7 @@ originales pour photobooth. Créez des souvenirs funs et mémorables dès mainte
         <img 
             src="{{ asset('images/blog/article2/2.jpg') }}" 
             alt="Un 360 Vidéo Booth installé dans une salle spacieuse et bien éclairée. " 
-            class="w-3/5 rounded-lg mx-auto"
+            class="w-auto rounded-lg mx-auto"
         />
 
         <p class="p_base">
@@ -138,7 +138,7 @@ originales pour photobooth. Créez des souvenirs funs et mémorables dès mainte
         <img 
             src="{{ asset('images/blog/article2/3.jpg') }}" 
             alt="Un 360 Vidéo Booth installé dans une salle spacieuse et bien éclairée. " 
-            class="w-3/5 rounded-lg mx-auto"
+            class="w-auto rounded-lg mx-auto"
         />
 
         <p class="p_base">
@@ -187,58 +187,49 @@ originales pour photobooth. Créez des souvenirs funs et mémorables dès mainte
             personnalisée.
         </p>
 
-        <h2 class="font-bold p_base mt-8">FAQ</h2>
-        <h3 class="p_base font-bold">
-            1. Combien de temps faut-il pour installer un photobooth pour un 
-            anniversaire ? 
-        </h3>
-        <p class="p_base">
-            L'installation d'un <strong>photobooth anniversaire</strong> dépend du modèle que vous choisissez et des 
-            éléments personnalisés, comme le mur de fond ou les accessoires. En général, il faut 
-            prévoir environ <strong>30 à 45 minutes</strong> pour une installation standard, et jusqu'à <strong>1 heure</strong> si des 
-            éléments plus complexes sont ajoutés (comme des filtres personnalisés ou des éléments 
-            interactifs). Pour garantir une expérience fluide, il est préférable de commencer l'installation 
-            au moins une heure avant le début de l'événement. 
-        </p>
-
-        <h3 class="p_base font-bold">
-            2. Est-ce que le photobooth peut s'adapter à un espace extérieur ?
-        </h3>
-
-        <p class="p_base">
-            Oui, un photobooth anniversaire peut tout à fait être installé à l'extérieur, mais il y a 
-            quelques éléments à prendre en compte. Il est essentiel de vérifier la météo et de prévoir 
-            une protection contre la pluie si l'événement se déroule à l'extérieur. De plus, si vous 
-            optez pour un mur de fond personnalisé ou des éléments électriques comme une borne 
-            photo, assurez-vous qu'il y ait une source d'alimentation à proximité. Nous recommandons 
-            d'opter pour un espace ombragé pour éviter les reflets du soleil sur les photos.
-        </p>
-
-        <h3 class="p_base font-bold">
-            3. Quel type de format photo est disponible pour mon photobooth ?
-        </h3>
-
-        <p class="p_base">
-            Pour personnaliser l'expérience photo booth de votre anniversaire, nous proposons 
-            plusieurs formats de tirages adaptés à vos préférences :
-        </p>
-
-        <ul class="p_base list-disc">
-            <li>
-                <strong>Bandelette</strong> 
-            </li>
-            <li class="mt-8">
-                <strong>Paysage</strong> 
-            </li>
-            <li class="mt-8">
-                <strong>Portrait</strong> 
-            </li>
-            <li class="mt-8">
-                <strong>Versions multiples avec 2, 3 ou 4 photos</strong> 
-            </li>
-        </ul>
-
-        <p class="p_base">Vous pouvez choisir le format qui correspond le mieux à votre style et à l’ambiance de votre événement.</p>
+        <faq :faqs="{{ json_encode([
+            [
+                "question" => "Combien de temps faut-il pour installer un photobooth pour un anniversaire ?",
+                "answer" => "L'installation d'un <strong>photobooth anniversaire</strong> dépend du modèle que vous choisissez et des 
+                            éléments personnalisés, comme le mur de fond ou les accessoires. <br/><br/>
+        
+                            En général, il faut prévoir environ <strong>30 à 45 minutes</strong> pour une installation standard, 
+                            et jusqu'à <strong>1 heure</strong> si des éléments plus complexes sont ajoutés (comme des filtres personnalisés 
+                            ou des éléments interactifs). <br/><br/>
+        
+                            Pour garantir une expérience fluide, il est préférable de commencer l'installation au moins 
+                            une heure avant le début de l'événement.",
+            ],
+            [
+                "question" => "Est-ce que le photobooth peut s'adapter à un espace extérieur ?",
+                "answer" => "Oui, un <strong>photobooth anniversaire</strong> peut tout à fait être installé à l'extérieur, mais il y a 
+                            quelques éléments à prendre en compte. <br/><br/>
+        
+                            Il est essentiel de vérifier la météo et de prévoir une <strong>protection contre la pluie</strong> si l'événement 
+                            se déroule à l'extérieur. <br/><br/>
+        
+                            De plus, si vous optez pour un <strong>mur de fond personnalisé</strong> ou des éléments électriques comme 
+                            <strong>une borne photo</strong>, assurez-vous qu'il y ait une source d'alimentation à proximité. <br/><br/>
+        
+                            Nous recommandons d'opter pour un espace ombragé pour éviter les reflets du soleil sur les photos.",
+            ],
+            [
+                "question" => "Quel type de format photo est disponible pour mon photobooth ?",
+                "answer" => "Pour personnaliser l'expérience photobooth de votre anniversaire, nous proposons 
+                            plusieurs formats de tirages adaptés à vos préférences : <br/><br/>
+        
+                            <ul class='list-disc !px-10'>
+                                <li><strong>Bandelette</strong></li>
+                                <li><strong>Paysage</strong></li>
+                                <li><strong>Portrait</strong></li>
+                                <li><strong>Versions multiples avec 2, 3 ou 4 photos</strong></li>
+                            </ul>  
+        
+                            <br/>
+                            Vous pouvez choisir le format qui correspond le mieux à votre style et à l’ambiance de votre événement.",
+            ],
+        ]) }}"></faq>
+        
     </div>
 </div>
 @endsection

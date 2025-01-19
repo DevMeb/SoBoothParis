@@ -498,25 +498,54 @@
 <faq :faqs="{{ json_encode([
     [
         "question" => "Quelle est la durée idéale pour un photobooth lors d'un anniversaire ?",
-        "answer" => "La durée idéale pour un photobooth anniversaire dépend du nombre dʼinvités et du déroulement de votre fête. En général, 2 à 4 heures suffisent pour que tous vos convives puissent profiter de lʼanimation. Que ce soit pendant le cocktail, le gâteau ou entre les moments forts, le photobooth sʼadapte à votre planning pour capturer chaque instant inoubliable.",
+        "answer" => "La durée idéale pour un <strong>photobooth anniversaire</strong> dépend du 
+                    nombre dʼinvités et du déroulement de votre fête. <br/><br/>
+
+                    En général, <strong>2 à 4 heures</strong> suffisent pour que tous vos convives puissent profiter de 
+                    lʼanimation. Que ce soit pendant le cocktail, le gâteau ou entre les 
+                    moments forts, le <strong>photobooth</strong> sʼadapte à votre planning pour 
+                    capturer chaque instant inoubliable.",
     ],
     [
         "question" => "Peut-on inclure un livre d'or photo pour que les invités laissent des messages ?",
-        "answer" => "Oui, nous proposons un livre d'or photo pour votre photobooth anniversaire. Chaque impression peut être doublée : une pour vos invités et une à coller dans le livre dʼor. Vos proches peuvent y ajouter des messages personnalisés, laissant derrière eux des souvenirs touchants et uniques à chérir après la fête.",
+        "answer" => "Oui, nous proposons un <strong>livre d'or photo</strong> pour votre <strong>photobooth anniversaire</strong>. <br/><br/>
+
+                    Chaque impression peut être doublée : une pour vos invités et une à coller dans le livre dʼor. <br/><br/>
+
+                    Vos proches peuvent y ajouter des messages personnalisés, laissant derrière eux des souvenirs 
+                    touchants et uniques à chérir après la fête.",
     ],
     [
         "question" => "Quelles sont les meilleures options pour un photobooth lors d'un anniversaire d'enfant ?",
-        "answer" => "Pour un photobooth anniversaire enfant, nous recommandons des options amusantes et adaptées aux plus jeunes : Accessoires rigolos et colorés – Chapeaux, lunettes, pancartes drôles. Décorations personnalisées – Thèmes de licornes, super-héros ou animaux. Impressions instantanées – Les enfants adorent repartir avec leur propre photo. Ces éléments transforment le photobooth anniversaire en une animation mémorable et fun, parfaite pour captiver lʼattention des petits invités.",
+        "answer" => "Pour un <strong>photobooth anniversaire enfant</strong>, nous recommandons des options amusantes et adaptées aux plus jeunes : <br/><br/>
+
+                    <ul class='list-disc !px-10'>
+                        <li><strong>Accessoires rigolos et colorés :</strong> Chapeaux, lunettes, pancartes 
+                        drôles.</li>
+                        <li><strong>Décorations personnalisées :</strong> Thèmes de licornes, super-héros 
+                        ou animaux.</li>
+                        <li><strong>Impressions instantanées :</strong> Les enfants adorent repartir avec 
+                        leur propre photo. Ces éléments transforment le <strong>photobooth 
+                        anniversaire</strong> en une animation mémorable et fun, parfaite pour 
+                        captiver lʼattention des petits invités.</li>
+                    </ul>",
     ],
     [
         "question" => "Proposez-vous des options de personnalisation pour les impressions (cadre, logo, texte) ?",
-        "answer" => "Bien sûr ! Avec notre photobooth anniversaire, vous pouvez personnaliser vos impressions pour refléter lʼambiance de votre fête. Choisissez un cadre photo unique, ajoutez un logo ou un texte spécial, comme un message de remerciement ou la date de lʼévénement. Ces touches rendent chaque photo unique et mémorable pour vos invités.",
+        "answer" => "Bien sûr ! Avec notre <strong>photobooth anniversaire</strong>, vous pouvez personnaliser vos impressions pour refléter lʼambiance de votre fête. <br/><br/>
+
+                    Choisissez un <strong>cadre photo unique</strong>, ajoutez un logo ou un texte spécial, comme un message de remerciement ou la date de lʼévénement. <br/><br/>
+
+                    Ces touches rendent chaque photo unique et mémorable pour vos invités.",
     ],
     [
         "question" => "Quels sont les délais pour obtenir les photos numériques après lʼanniversaire ?",
-        "answer" => "Les photos numériques prises lors de votre photobooth anniversaire seront disponibles dans un délai de 7 jours maximum. Vous recevrez un lien sécurisé pour télécharger toutes les photos, prêtes à être partagées avec vos invités pour prolonger les souvenirs de cette journée spéciale.",
+        "answer" => "Les photos numériques prises lors de votre <strong>photobooth anniversaire</strong> seront disponibles dans un <strong>délai de 7 jours maximum</strong>. <br/><br/>
+
+                    Vous recevrez un lien sécurisé pour télécharger toutes les photos, prêtes à être partagées avec vos invités pour prolonger les souvenirs de cette journée spéciale.",
     ],
 ]) }}"></faq>
+
 
 
 <picture>

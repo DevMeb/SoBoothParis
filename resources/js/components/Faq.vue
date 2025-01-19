@@ -25,7 +25,7 @@
                 </DisclosureButton>
               </dt>
               <DisclosurePanel as="dd" class="mt-2 pr-12">
-                <p class="text-lg leading-7 text-[#00283d] font-semibold text-justify">{{ faq.answer }}</p>
+                <p v-html="faq.answer" class="text-lg leading-7 text-[#00283d] font-semibold text-justify"></p>
               </DisclosurePanel>
             </Disclosure>
           </dl>

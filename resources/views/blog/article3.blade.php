@@ -42,13 +42,13 @@ Réservez maintenant !")
         <h2 class="title_base text-left">1. Pourquoi Choisir un Photobooth avec Tirage Instantané pour 
             votre Mariage ?</h2>
         <p class="p_base">
-            Un <a href="{{ route('blog.article2') }}" class="text-color-blue-sky">photobooth mariage</a> avec tirage instantané représente bien plus qu’une simple 
+            Un <a href="{{ route('mariage') }}" class="text-color-blue-sky">photobooth mariage</a> avec tirage instantané représente bien plus qu’une simple 
             animation. C'est une véritable expérience qui crée des souvenirs mémorables et qui permet 
             à vos invités de repartir avec un souvenir tangible de votre mariage. Cette forme 
             d'animation mariage originale attire non seulement les jeunes mais aussi les générations 
             plus âgées, car elle s’adapte à tous les types d'invités. 
         </p>
-        <h3 class="p_base"><strong>Pourquoi cela fonctionne si bien ? </strong></h3>
+        <h3 class="p_base text-2xl"><strong>Pourquoi cela fonctionne si bien ? </strong></h3>
         <p class="p_base">
             Le photobooth avec tirage instantané combine divertissement et praticité. En effet, vos 
             invités peuvent poser, s'amuser, et obtenir une photo imprimée immédiatement après la 
@@ -92,7 +92,7 @@ Réservez maintenant !")
         </ul>
 
         <h2 class="title_base text-left">2. Les Avantages de l'Animation Photobooth pour vos Invités</h2>
-            <h3 class="p_base"><strong>Un Souvenir Immédiat pour Chaque Invité</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Un Souvenir Immédiat pour Chaque Invité</strong></h3>
 
             <img 
                 src="{{ asset('images/blog/article3/2.jpg') }}" 
@@ -116,7 +116,7 @@ Réservez maintenant !")
                 sans aide extérieure, favorisant l'inclusion de tous les types d'invités dans l’animation.
             </p>
 
-            <h3 class="p_base"><strong>Animation Interactive et Fun</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Animation Interactive et Fun</strong></h3>
             <p class="p_base">
                 L'un des plus grands avantages du <strong>photobooth mariage</strong> est son côté interactif. 
                 Contrairement à d'autres animations plus passives, comme la musique ou les discours, un 
@@ -134,7 +134,7 @@ Réservez maintenant !")
             </p>
 
             <h2 class="title_base text-left">3. Comment Fonctionne un Photobooth avec Tirage Instantané ?</h2>
-            <h3 class="p_base"><strong>Le Processus Simple mais Impactant</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Le Processus Simple mais Impactant</strong></h3>
             <p class="p_base">
                 Le fonctionnement d’un <strong>photobooth mariage</strong> avec tirage instantané est simple, mais 
                 chaque étape est pensée pour optimiser l'expérience. Une fois que vos invités choisissent 
@@ -149,7 +149,7 @@ Réservez maintenant !")
                 mariage</strong> permettent même de personnaliser l’aspect de la photo imprimée, comme l'ajout de 
                 la date du mariage ou un message personnalisé, ce qui en fait un souvenir précieux. 
             </p>
-            <h3 class="p_base"><strong>Options Supplémentaires : Personnalisation et Décors</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Options Supplémentaires : Personnalisation et Décors</strong></h3>
             <p class="p_base">
                 Outre la fonctionnalité de tirage instantané, certains services de <strong>location cabine photo 
                 mariage</strong> permettent de personnaliser les photos selon un thème. Par exemple, vous pouvez 
@@ -171,7 +171,7 @@ Réservez maintenant !")
                 Lorsque vous décidez d'opter pour un photobooth mariage, plusieurs critères doivent être 
                 pris en compte afin de trouver la solution la mieux adaptée à vos besoins.
             </p>
-            <h3 class="p_base"><strong>Options de Personnalisation : Décors, Accessoires, et Thèmes</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Options de Personnalisation : Décors, Accessoires, et Thèmes</strong></h3>
             <p class="p_base">
                 Le choix des accessoires et des décors est crucial pour que le photobooth mariage 
                 s’intègre parfaitement à l’ambiance de votre événement. Si vous avez choisi un thème 
@@ -186,7 +186,7 @@ Réservez maintenant !")
                 faire des photos en groupe avec des filtres en temps réel, ou même d’imprimer des gifs 
                 animés pour plus de fun.
             </p>
-            <h3 class="p_base"><strong>Tirage Instantané : Formats et Qualité des Photos</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Tirage Instantané : Formats et Qualité des Photos</strong></h3>
 
             <img 
                 src="{{ asset('images/blog/article3/3.jpg') }}" 
@@ -210,14 +210,14 @@ Réservez maintenant !")
             </p>
 
             <h2 class="title_base text-left">5. Réservez Votre Photobooth avec Tirage Instantané </h2>
-            <h3 class="p_base"><strong>Comment Réserver et Obtenir un Devis</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Comment Réserver et Obtenir un Devis</strong></h3>
             <p class="p_base">
-                Réserver un photobooth avec tirage instantané pour votre mariage est assez simple. La 
+                <a href="{{ route('devis') }}" class="text-color-blue-sky">Réserver un photobooth</a> avec tirage instantané pour votre mariage est assez simple. La 
                 plupart des services proposent un système de réservation en ligne via leur site web. Vous 
                 pouvez obtenir un devis personnalisé en fonction de vos besoins spécifiques, comme la 
                 durée de la location, les options choisies, et la distance de votre lieu de réception. 
             </p>
-            <h3 class="p_base"><strong>Nos Conseils pour Maximiser l'Impact de l'Animation</strong></h3>
+            <h3 class="p_base text-2xl"><strong>Nos Conseils pour Maximiser l'Impact de l'Animation</strong></h3>
             <p class="p_base">
                 Pour maximiser l'impact de votre animation photo mariage, veillez à ce que le photobooth 
                 soit installé dans un endroit stratégique de votre lieu de mariage. Il doit être visible et 
@@ -226,67 +226,60 @@ Réservez maintenant !")
                 costumes afin que vos invités puissent facilement les trouver et en profiter. 
             </p>
 
-            <h2 class="font-bold p_base mt-8">FAQ</h2>
-            <h3 class="p_base font-bold">
-                1. Quels sont les avantages d'opter pour une location de photobooth 
-                avec tirage instantané par rapport à un photographe traditionnel ? 
-            </h3>
-            <p class="p_base">
-                Le photobooth avec tirage instantané offre une expérience interactive et ludique pour vos 
-                invités, ce qui diffère d’un photographe traditionnel souvent plus formel. Les invités peuvent 
-                se prendre en photo à leur propre rythme, avec des accessoires amusants, et repartir 
-                immédiatement avec un souvenir tangible. Contrairement aux photos traditionnelles, ces 
-                instantanés capturent des moments spontanés et légers qui créent des souvenirs uniques. 
-                En plus, il est bien plus abordable et accessible tout au long de la soirée sans interrompre 
-                l'événement. 
-            </p>
-
-            <h3 class="p_base font-bold">
-                2. Combien de photos peuvent être imprimées lors de la location d'un 
-                photobooth pour mariage ?
-            </h3>
-
-            <p class="p_base">
-                Avec l'option d'impression illimitée, chaque invité peut repartir avec autant de photos qu'il le 
-                souhaite, sans restriction. Cela permet de capturer un maximum de souvenirs et de garantir 
-                que personne ne manque l'opportunité d'avoir un souvenir tangible de l'événement. Ce 
-                service est particulièrement bénéfique pour plusieurs raisons :
-            </p>
-
-            <ul class="p_base list-disc">
-                <li>
-                    <strong>Plus de souvenirs pour vos invités :</strong> Chaque invité peut imprimer plusieurs photos 
-                        pour les offrir à des amis ou les garder en souvenir, rendant l'expérience plus 
-                        personnelle et mémorable.
-                </li>
-                <li class="mt-8">
-                    <strong>Éviter les disputes sur les photos :</strong> Plus de photos imprimées signifie moins de 
-                    conflits entre invités sur qui doit obtenir une copie, offrant à chacun la possibilité de 
-                    repartir avec plusieurs souvenirs.
-                </li>
-                <li class="mt-8">
-                    <strong>Un souvenir instantané pour tous :</strong> Pour ceux qui aiment prendre des photos en 
-                    groupe, l'impression illimitée permet à tous les participants d’obtenir leur propre 
-                    tirage sans avoir à se soucier des limites. Ainsi, vous obtenez une collection 
-                    complète d'instantanés du mariage, renforçant la convivialité et le partage des 
-                    moments clés.
-                </li>
-            </ul>
-
-            <h3 class="p_base font-bold">
-                3. Peut-on personnaliser les impressions de photos pour les invités avec 
-                un photobooth mariage ?
-            </h3>
-
-            <p class="p_base">
-                Oui, de nombreux prestataires offrent la possibilité de personnaliser les impressions de 
-                photos dans un <strong>photobooth mariage</strong>. Vous pouvez inclure des éléments personnalisés tels 
-                que vos prénoms, la date du mariage, des logos, des messages ou même des éléments 
-                graphiques en rapport avec le thème de votre mariage. En plus de ces options classiques, 
-                nous proposons également une <strong>plaquette avec plus de 500 filtres différents</strong> pour 
-                personnaliser les photos de vos invités. Ces filtres ajoutent un effet unique à chaque cliché, 
-                qu’il s’agisse de filtres vintage, colorés, ou ludiques.
-            </p>
+            <faq :faqs="{{ json_encode([
+                [
+                    "question" => "Quels sont les avantages d'opter pour une location de photobooth avec tirage instantané par rapport à un photographe traditionnel ?",
+                    "answer" => "Le photobooth avec tirage instantané offre une expérience interactive et ludique pour vos 
+                                invités, ce qui diffère d’un photographe traditionnel souvent plus formel. Les invités peuvent 
+                                se prendre en photo à leur propre rythme, avec des accessoires amusants, et repartir 
+                                immédiatement avec un souvenir tangible. <br/><br/>
+                                
+                                Contrairement aux photos traditionnelles, ces instantanés capturent des moments spontanés 
+                                et légers qui créent des souvenirs uniques. En plus, il est bien plus abordable et accessible 
+                                tout au long de la soirée sans interrompre l'événement.",
+                ],
+                [
+                    "question" => "Est-ce que le photobooth peut s'adapter à un espace extérieur ?",
+                    "answer" => "Avec l'option d'impression illimitée, chaque invité peut repartir avec autant de photos qu'il le 
+                                souhaite, sans restriction. Cela permet de capturer un maximum de souvenirs et de garantir 
+                                que personne ne manque l'opportunité d'avoir un souvenir tangible de l'événement. <br/><br/>
+                                
+                                Ce service est particulièrement bénéfique pour plusieurs raisons : <br/><br/>
+            
+                                <ul class='list-disc !px-10'>
+                                    <li>
+                                        <strong>Plus de souvenirs pour vos invités :</strong> Chaque invité peut imprimer plusieurs photos 
+                                        pour les offrir à des amis ou les garder en souvenir, rendant l'expérience plus 
+                                        personnelle et mémorable.
+                                    </li>
+                                    <li>
+                                        <strong>Éviter les disputes sur les photos :</strong> Plus de photos imprimées signifie moins de 
+                                        conflits entre invités sur qui doit obtenir une copie, offrant à chacun la possibilité de 
+                                        repartir avec plusieurs souvenirs.
+                                    </li>
+                                    <li>
+                                        <strong>Un souvenir instantané pour tous :</strong> Pour ceux qui aiment prendre des photos en 
+                                        groupe, l'impression illimitée permet à tous les participants d’obtenir leur propre 
+                                        tirage sans avoir à se soucier des limites. Ainsi, vous obtenez une collection 
+                                        complète d'instantanés du mariage, renforçant la convivialité et le partage des 
+                                        moments clés.
+                                    </li>
+                                </ul>",
+                ],
+                [
+                    "question" => "Peut-on personnaliser les impressions de photos pour les invités avec un photobooth mariage ?",
+                    "answer" => "Oui, de nombreux prestataires offrent la possibilité de personnaliser les impressions de 
+                                photos dans un <strong>photobooth mariage</strong>. Vous pouvez inclure des éléments personnalisés tels 
+                                que vos prénoms, la date du mariage, des logos, des messages ou même des éléments 
+                                graphiques en rapport avec le thème de votre mariage. <br/><br/>
+            
+                                En plus de ces options classiques, nous proposons également une 
+                                <strong>plaquette avec plus de 500 filtres différents</strong> pour personnaliser les photos de vos invités. 
+                                Ces filtres ajoutent un effet unique à chaque cliché, qu’il s’agisse de filtres vintage, colorés, 
+                                ou ludiques.",
+                ],
+            ]) }}"></faq>
+            
     </div>
     
 </div>
