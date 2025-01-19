@@ -487,56 +487,75 @@
 <faq :faqs="{{ json_encode([
     [
         "question" => "Proposez-vous des accessoires élégants adaptés pour un mariage ?",
-        "answer" => "Absolument ! Nous proposons des accessoires premium 
-spécialement conçus pour les mariages, alliant élégance et 
-humour. Imaginez vos invités posant avec des pancartes stylées 
-comme Mr. Right, Mrs. Right, ou encore Wedding Crasher et 
-Itʼs a Lit. Nous ajoutons aussi des éléments symboliques comme 
-des bagues ou des pancartes New Couple.",
+        "answer" => "Absolument ! Nous proposons des <strong>accessoires premium 
+                    spécialement conçus pour les mariages</strong>, alliant élégance et 
+                    humour. <br/><br/>
+
+                    Imaginez vos invités posant avec des pancartes stylées 
+                    comme <strong>Mr. Right, Mrs. Right</strong>, ou encore <strong>Wedding Crasher</strong> et 
+                    <strong>Itʼs a Lit</strong>. <br/><br/>
+
+                    Nous ajoutons aussi des éléments symboliques comme 
+                    des bagues ou des pancartes <strong>New Couple</strong>.",
     ],
     [
-        "question" => "Quelle formule recommandez-vous pour un mariage de grande 
-envergure ?",
+        "question" => "Quelle formule recommandez-vous pour un mariage de grande envergure ?",
         "answer" => "Pour un mariage de grande envergure, nous recommandons notre 
-formule Prestige. Elle inclut un service complet, avec des 
-animations interactives, des accessoires premium, et une durée 
-adaptée pour que tous vos invités puissent en profiter.",
+                    <strong>formule Prestige</strong>. <br/><br/>
+
+                    Elle inclut un service complet, avec des 
+                    animations interactives, des accessoires premium, et une durée 
+                    adaptée pour que tous vos invités puissent en profiter.",
     ],
     [
         "question" => "Est-il possible d'intégrer un livre d'or audio avec le photobooth ?",
-        "answer" => "Oui, il est tout à fait possible dʼintégrer un livre d'or audio avec le 
-photobooth. Vos invités pourront laisser des messages vocaux 
-directement via une option dédiée, enregistrant leurs vœux, 
-anecdotes ou félicitations. Ces messages, souvent plus personnels et spontanés quʼun texte écrit, deviennent un souvenir émouvant à 
-réécouter après lʼévénement. Une manière originale de compléter 
-les souvenirs visuels par une touche sonore inoubliable !",
+        "answer" => "Oui, il est tout à fait possible dʼintégrer un <strong>livre d'or audio</strong> avec le 
+                    photobooth. <br/><br/>
+
+                    Vos invités pourront laisser des messages vocaux 
+                    directement via une option dédiée, enregistrant leurs vœux, 
+                    anecdotes ou félicitations. <br/><br/>
+
+                    Ces messages, souvent plus personnels et spontanés quʼun texte écrit, deviennent un souvenir émouvant à 
+                    réécouter après lʼévénement. <br/><br/>
+
+                    Une manière originale de compléter 
+                    les souvenirs visuels par une touche sonore inoubliable !",
     ],
     [
-        "question" => "Combien de temps à l'avance dois-je réserver pour garantir la 
-disponibilité ?",
-        "answer" => " Nous vous conseillons de réserver votre photobooth mariage au 
-moins 9 à 12 mois à lʼavance, surtout si votre date tombe pendant la 
-haute saison des mariages. Cela vous garantit la disponibilité de la 
-formule souhaitée et des options comme les accessoires premium 
-ou le livre dʼor. Pour des réservations de dernière minute, 
-contactez-nous rapidement : nous ferons tout pour répondre à votre 
-demande si la date est encore libre !",
+        "question" => "Combien de temps à l'avance dois-je réserver pour garantir la disponibilité ?",
+        "answer" => "Nous vous conseillons de réserver votre <strong>photobooth mariage</strong> au 
+                    moins <strong>9 à 12 mois à lʼavance</strong>, surtout si votre date tombe pendant la 
+                    haute saison des mariages. <br/><br/>
+
+                    Cela vous garantit la disponibilité de la 
+                    formule souhaitée et des options comme les accessoires premium 
+                    ou le livre dʼor. <br/><br/>
+
+                    Pour des réservations de dernière minute, 
+                    contactez-nous rapidement : nous ferons tout pour répondre à votre 
+                    demande si la date est encore libre !",
     ],
     [
-        "question" => " Comment le photobooth peut-il être intégré au planning de la soirée 
-(cérémonie, cocktail, dîner) ?",
-        "answer" => "Le photobooth sʼintègre parfaitement à chaque moment clé de 
-votre soirée :
- Pendant le cocktail  Une animation idéale pour divertir vos 
-invités pendant que vous prenez vos photos officielles.
- Au cours du dîner  Il permet des pauses fun entre les plats, 
-sans perturber le déroulement.
- Après lʼouverture du bal Une activité parfaite pour maintenir 
-lʼénergie et captiver vos convives.
- Nous pouvons adapter les horaires de mise en service selon votre 
-programme pour maximiser son impact tout au long de lʼévénement.",
+        "question" => "Comment le photobooth peut-il être intégré au planning de la soirée (cérémonie, cocktail, dîner) ?",
+        "answer" => "Le <strong>photobooth</strong> sʼintègre parfaitement à chaque moment clé de 
+                    votre soirée : <br/><br/>
+
+                    <ul class='list-disc !px-10'>
+                        <li><strong>Pendant le cocktail :</strong> Une animation idéale pour divertir vos 
+                        invités pendant que vous prenez vos photos officielles.</li>
+                        <li><strong>Au cours du dîner :</strong> Il permet des pauses fun entre les plats, 
+                        sans perturber le déroulement.</li>
+                        <li><strong>Après lʼouverture du bal :</strong> Une activité parfaite pour maintenir 
+                        lʼénergie et captiver vos convives.</li>
+                    </ul>  
+                    <br/>
+
+                    Nous pouvons adapter les horaires de mise en service selon votre 
+                    programme pour maximiser son impact tout au long de lʼévénement.",
     ],
 ]) }}"></faq>
+
 
 <picture>
     <source media="(min-width: 1440px)" srcset="{{ asset('images/vagues/noir/pc.png') }}">

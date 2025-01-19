@@ -1,12 +1,12 @@
 <template>
-    <div class="bg-white py-24 sm:py-32">
+    <div class="bg-white py-14">
       <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <!-- En-tête -->
         <div class="mx-auto max-w-2xl text-center">
           <h2 class="text-balance text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl">
-            Blog So Booth Paris.
+            Blog
           </h2>
-          <p class="mt-2 text-lg text-gray-600">
+          <p class="mt-10 p_base">
             Découvrez nos conseils, astuces et inspirations pour réussir votre événement grâce à nos solutions Photobooth,
             Miroir Magique et 360 Vidéo Booth.
             Pour plus d'infos, visitez nos pages dédiées.

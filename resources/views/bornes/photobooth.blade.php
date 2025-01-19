@@ -668,25 +668,55 @@
 <faq :faqs="{{ json_encode([
     [
         "question" => "Quelle est la différence entre un photobooth classique et un vidéobooth 360 ?",
-        "answer" => "Un photobooth classique capture des photos fixes de haute qualité avec des options d'impression instantanée, des accessoires et des cadres personnalisés. En revanche, le vidéobooth 360 crée des vidéos captivantes avec des effets slow-motion et une perspective à 360°, offrant une expérience immersive et spectaculaire. Le choix dépend du type dʼexpérience que vous souhaitez offrir à vos invités : des photos mémorables ou un show vidéo interactif.",
+        "answer" => "Un <strong>photobooth classique</strong> capture des photos fixes de haute qualité avec des options 
+                    d'impression instantanée, des accessoires et des cadres personnalisés. <br/><br/>
+
+                    En revanche, le <strong>vidéobooth 360</strong> crée des vidéos captivantes avec des effets slow-motion 
+                    et une perspective à 360°, offrant une expérience immersive et spectaculaire. <br/><br/>
+
+                    Le choix dépend du type dʼexpérience que vous souhaitez offrir à vos invités : des photos 
+                    mémorables ou un show vidéo interactif.",
     ],
     [
         "question" => "Peut-on choisir parmi différents formats d'impression (carré, portrait, paysage) ?",
-        "answer" => "Oui, nos photobooths proposent plusieurs formats dʼimpression : carré, portrait ou paysage. Cela vous permet de personnaliser vos photos en fonction du style de votre événement ou des préférences de vos invités. Que ce soit pour un souvenir élégant ou une photo fun, nous adaptons le format à vos besoins.",
+        "answer" => "Oui, nos <strong>photobooths</strong> proposent plusieurs formats dʼimpression : carré, portrait ou paysage. <br/><br/>
+
+                    Cela vous permet de personnaliser vos photos en fonction du style de votre événement ou des 
+                    préférences de vos invités. <br/><br/>
+
+                    Que ce soit pour un souvenir élégant ou une photo fun, nous adaptons le format à vos besoins.",
     ],
     [
         "question" => "Proposez-vous des packs d'accessoires pour différents types d'événements ?",
-        "answer" => "Absolument ! Nous offrons des packs d'accessoires variés adaptés à tous les types dʼévénements. Que ce soit des accessoires élégants pour un mariage, amusants pour un anniversaire, ou professionnels pour une soirée dʼentreprise, chaque pack est conçu pour sublimer lʼambiance et rendre vos photos encore plus uniques et mémorables.",
+        "answer" => "Absolument ! Nous offrons des <strong>packs d'accessoires variés</strong> adaptés à tous les types dʼévénements. <br/><br/>
+
+                    Que ce soit des accessoires élégants pour un mariage, amusants pour un anniversaire, ou 
+                    professionnels pour une soirée dʼentreprise, chaque pack est conçu pour sublimer lʼambiance et 
+                    rendre vos photos encore plus uniques et mémorables.",
     ],
     [
         "question" => "Comment assurez-vous la qualité des photos prises par vos photobooths ?",
-        "answer" => "Nous utilisons des appareils photo professionnels et des imprimantes de qualité supérieure pour garantir des clichés nets et des impressions parfaites. De plus, chaque photobooth est équipé dʼun flash optimisé pour offrir une lumière douce et flatteuse. Enfin, notre logiciel ajuste automatiquement les paramètres pour un rendu impeccable à chaque prise.",
+        "answer" => "Nous utilisons des <strong>appareils photo professionnels</strong> et des <strong>imprimantes de qualité 
+                    supérieure</strong> pour garantir des clichés nets et des impressions parfaites. <br/><br/>
+
+                    De plus, chaque <strong>photobooth</strong> est équipé dʼun flash optimisé pour offrir une lumière douce et 
+                    flatteuse. <br/><br/>
+
+                    Enfin, notre logiciel ajuste automatiquement les paramètres pour un rendu impeccable à chaque prise.",
     ],
     [
         "question" => "Quels sont les avantages d'un photobooth par rapport à un photographe traditionnel ?",
-        "answer" => "Le photobooth offre une animation interactive qui engage vos invités, leur permettant de poser à leur guise avec des accessoires et des décors amusants. Contrairement à un photographe traditionnel, il permet une personnalisation des photos (cadres, logos, thèmes) et une impression instantanée. De plus, il est souvent moins intrusif et donne à vos convives une liberté totale pour créer leurs propres souvenirs, tout en étant une solution économique et pratique.",
+        "answer" => "Le <strong>photobooth</strong> offre une <strong>animation interactive</strong> qui engage vos invités, leur permettant 
+                    de poser à leur guise avec des accessoires et des décors amusants. <br/><br/>
+
+                    Contrairement à un photographe traditionnel, il permet une <strong>personnalisation des photos</strong> 
+                    (cadres, logos, thèmes) et une impression instantanée. <br/><br/>
+
+                    De plus, il est souvent moins intrusif et donne à vos convives une liberté totale pour créer leurs 
+                    propres souvenirs, tout en étant une solution <strong>économique et pratique</strong>.",
     ],
 ]) }}"></faq>
+
 
 
 <picture>

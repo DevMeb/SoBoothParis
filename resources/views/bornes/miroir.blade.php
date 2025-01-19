@@ -361,23 +361,40 @@
 <faq :faqs="{{ json_encode([
     [
         "question" => "Qu'est-ce qui rend le photobooth miroir différent d'un photobooth classique ?",
-        "answer" => "Le photobooth miroir combine élégance et technologie avec une surface tactile interactive qui attire lʼattention de tous vos invités. Contrairement à un photobooth classique, il propose des animations ludiques, des émojis, et des messages personnalisés directement affichés à lʼécran, rendant chaque photo encore plus spéciale et interactive.",
+        "answer" => "Le <strong>photobooth miroir</strong> combine élégance et technologie avec une <strong>surface tactile interactive</strong> 
+                    qui attire lʼattention de tous vos invités. <br/><br/>
+
+                    Contrairement à un photobooth classique, il propose des <strong>animations ludiques</strong>, des <strong>émojis</strong>, et des 
+                    <strong>messages personnalisés</strong> directement affichés à lʼécran, rendant chaque photo encore plus spéciale et interactive.",
     ],
     [
         "question" => "Comment la borne miroir engage-t-il les invités lors d'un événement ?",
-        "answer" => "Le miroir invite vos convives à devenir les stars de lʼévénement grâce à des animations personnalisées et des messages humoristiques. Sa surface tactile et ses fonctionnalités intuitives rendent lʼexpérience ludique et mémorable, même pour les invités les plus timides.",
+        "answer" => "Le <strong>miroir</strong> invite vos convives à devenir les stars de lʼévénement grâce à des <strong>animations personnalisées</strong> 
+                    et des <strong>messages humoristiques</strong>. <br/><br/>
+
+                    Sa <strong>surface tactile</strong> et ses fonctionnalités intuitives rendent lʼexpérience ludique et mémorable, même pour les 
+                    invités les plus timides.",
     ],
     [
         "question" => "Quelle est la taille minimale de l'espace nécessaire pour le miroir booth ?",
-        "answer" => "Le miroir booth nécessite un espace de 3m x 3m pour garantir une installation confortable et permettre aux invités de profiter pleinement de lʼexpérience. Cet espace inclut la borne, les accessoires, et lʼarrière-plan.",
+        "answer" => "Le <strong>miroir booth</strong> nécessite un espace de <strong>3m x 3m</strong> pour garantir une installation confortable 
+                    et permettre aux invités de profiter pleinement de lʼexpérience. <br/><br/>
+
+                    Cet espace inclut la borne, les accessoires, et lʼarrière-plan.",
     ],
     [
         "question" => "Comment le miroir magique peut-il être personnalisé pour un mariage ?",
-        "answer" => "Pour un mariage, le miroir magique peut être entièrement personnalisé : intégrez vos noms, la date, ou un message romantique directement sur les animations et les cadres photo. Ajoutez des thèmes élégants ou fun, et optez pour des accessoires premium pour refléter parfaitement lʼambiance de votre grand jour.",
+        "answer" => "Pour un mariage, le <strong>miroir magique</strong> peut être entièrement personnalisé :  intégrez vos noms, la date, ou un message 
+                    romantique directement sur les animations et les cadres photo. 
+                    Ajoutez des thèmes élégants ou fun, et optez pour des accessoires 
+                    premium pour refléter parfaitement lʼambiance de votre grand jour.",
     ],
     [
         "question" => "Peut-on utiliser le miroir booth à l'extérieur ?",
-        "answer" => "Oui, le miroir booth peut être utilisé à lʼextérieur sous certaines conditions. Il est essentiel de prévoir un espace couvert ou abrité pour protéger lʼéquipement des intempéries, tout en garantissant un accès à une prise électrique à proximité.",
+        "answer" => "Oui, le <strong>miroir booth</strong> peut être utilisé à lʼextérieur sous certaines conditions. <br/><br/>
+
+                    Il est essentiel de prévoir un <strong>espace couvert ou abrité</strong> pour protéger lʼéquipement des intempéries, tout en 
+                    garantissant un accès à une prise électrique à proximité.",
     ],
 ]) }}"></faq>
 
