@@ -3,30 +3,29 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.prod
+      target: php_app        # ⬅️ utilise le stage PHP du Dockerfile
     container_name: soboothparis_app
     restart: always
-    volumes:
-      - .:/var/www/html:ro
-      - ./storage:/var/www/html/storage
-      - ./bootstrap/cache:/var/www/html/bootstrap/cache
     environment:
-      APP_KEY: ${APP_KEY}
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: ${APP_KEY}           # à définir dans ton .env serveur
       DB_CONNECTION: mysql
-      DB_HOST: soboothparis_db # Nom du service MySQL
-      DB_PORT: 3306            # Port par défaut
-      DB_DATABASE: ${DB_DATABASE}
-      DB_USERNAME: ${DB_USERNAME}
-      DB_PASSWORD: ${DB_PASSWORD}
+      DB_HOST: soboothparis_db
+      DB_PORT: 3306
+      DB_DATABASE: ${MYSQL_DATABASE}
+      DB_USERNAME: ${MYSQL_USER}
+      DB_PASSWORD: ${MYSQL_PASSWORD}
     networks:
       - sites_network
 
   soboothparis_nginx:
-    image: nginx:alpine
+    build:
+      context: .
+      dockerfile: Dockerfile.prod
+      target: nginx_app       # ⬅️ utilise le stage NGINX du Dockerfile
     container_name: soboothparis_nginx
     restart: always
-    volumes:
-      - .:/var/www/html:ro
-      - ./nginx/default.prod.conf:/etc/nginx/conf.d/default.conf
     depends_on:
       - soboothparis_app
     networks:

@@ -151,7 +151,15 @@ const navigation = {
         <slot name="social-icons"></slot>
       </div>
       <p class="mt-4 p_white font-raleway text-xs md:text-sm lg:text-base text-center">
-        Copyrights © {{ new Date().getFullYear() }} So Booth Paris. Tous droits réservés. Made with love by DevMeb.
+        Copyrights © {{ new Date().getFullYear() }} So Booth Paris. Tous droits réservés. Made with ❤️ by 
+        <a 
+          href="https://devmeb.com" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="underline hover:text-white transition"
+        >
+          DevMeb
+        </a>.
       </p>
     </div>
   </div>
