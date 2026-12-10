@@ -1,0 +1,40 @@
+# Contexte de construction des images (Dockerfile.prod et Dockerfile).
+#
+# ATTENTION : le fichier .env n'est volontairement PAS exclu (décision du 10/12/2026,
+# option A). L'application lit encore MAIL_*, JWT_SECRET et EMAIL_DESTINATAIRE dans le
+# .env intégré à l'image. Sortir le .env de l'image fait partie du chantier suivant.
+
+# Dépôt et outils
+.git
+.github
+.editorconfig
+.gitattributes
+Makefile
+README.md
+*.md
+docker-compose*.yaml
+docker-compose*.yml
+
+# Dépendances : réinstallées dans l'image (composer install, npm install)
+vendor
+node_modules
+
+# Assets : recompilés par l'étape Vite
+public/build
+public/hot
+
+# Fichiers d'environnement autres que .env
+.env.*
+!.env.example
+
+# Fichiers générés localement
+bootstrap/cache/*.php
+storage/logs/*
+!storage/logs/.gitignore
+database/*.sqlite
+.phpunit.result.cache
+.phpunit.cache
+
+# Tests : non exécutés dans l'image de production
+tests
+phpunit.xml

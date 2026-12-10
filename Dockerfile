@@ -1,4 +1,11 @@
-FROM php:8.2-fpm
+# Tag exact obligatoire : PHP >= 8.4.27 (failles PHP2Shell CVE-2026-109618/109619)
+FROM php:8.4.27-fpm
+
+# Garde : la construction échoue si l'image fournit un PHP sous le seuil
+RUN php -r 'exit(version_compare(PHP_VERSION, "8.4.27", ">=") ? 0 : 1);'
+
+# Réglages PHP de développement (erreurs affichées)
+RUN cp "$PHP_INI_DIR/php.ini-development" "$PHP_INI_DIR/php.ini"
 
 # Argument pour l'utilisateur
 ARG UID=1000
@@ -21,7 +28,7 @@ RUN apt-get update && apt-get install -y \
     && apt-get clean && rm -rf /var/lib/apt/lists/*
 
 # Installer Composer
-COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+COPY --from=composer:2.11.3 /usr/bin/composer /usr/bin/composer
 
 # Créer un utilisateur non-root correspondant à l'hôte
 RUN groupadd -g $GID sail && \
