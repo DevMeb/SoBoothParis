@@ -56,14 +56,15 @@ class DevisParticulierApiTest extends TestCase
         Mail::assertSent(RecapitulatifEmailParticulier::class, fn ($mail) => $mail->hasTo('admin@example.test'));
     }
 
-    public function test_l_envoi_pour_un_devis_inconnu_echoue(): void
+    public function test_l_envoi_pour_un_devis_inconnu_repond_404(): void
     {
         Mail::fake();
 
-        // Comportement existant figé : l'exception est attrapée par le contrôleur (500, pas 404).
+        // Ancien comportement (500 avec le message d'exception) corrigé : 404 explicite.
         $this->postJson('/api/devis-particulier/send-email/999', [], $this->entetesJwt())
-            ->assertStatus(500)
-            ->assertJsonPath('success', false);
+            ->assertNotFound()
+            ->assertJsonPath('success', false)
+            ->assertJsonMissingPath('error');
 
         Mail::assertNothingSent();
     }

@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Requests\DevisParticulierRequest;
 use App\Services\DevisParticulierService;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 
 class DevisParticulierController extends Controller
@@ -40,19 +41,21 @@ class DevisParticulierController extends Controller
             ], 201); // 201 pour Created
 
         } catch (\Illuminate\Database\QueryException $e) {
-            // Gérer les erreurs liées à la base de données
+            // Gérer les erreurs liées à la base de données (détail journalisé, jamais renvoyé)
+            Log::error("Échec de l'enregistrement du devis", ['exception' => $e]);
+
             return response()->json([
                 'success' => false,
-                'message' => 'Une erreur est survenue lors de l\'enregistrement du devis.',
-                'error' => $e->getMessage()
+                'message' => 'Une erreur est survenue lors de l\'enregistrement du devis.'
             ], 500); // 500 pour erreur interne du serveur
 
         } catch (\Exception $e) {
-            // Gérer toutes les autres exceptions
+            // Gérer toutes les autres exceptions (détail journalisé, jamais renvoyé)
+            Log::error("Échec de l'enregistrement du devis", ['exception' => $e]);
+
             return response()->json([
                 'success' => false,
-                'message' => 'Une erreur inattendue est survenue.',
-                'error' => $e->getMessage()
+                'message' => 'Une erreur inattendue est survenue.'
             ], 500);
         }
     }
