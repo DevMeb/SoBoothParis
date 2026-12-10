@@ -51,10 +51,27 @@ COPY --from=vite_builder /app/public/build ./public/build
 RUN composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist
 
 # Permissions nécessaires pour Laravel
+# Le .env (intégré à l'image, option A) arrive avec les droits de l'hôte et root comme
+# propriétaire : en 600 sur le serveur, PHP-FPM (www-data) ne pouvait pas le lire et
+# toutes les pages répondaient 500. Il est donné à www-data, en lecture seule pour lui.
 RUN chown -R www-data:www-data storage bootstrap/cache \
-    && chmod -R 775 storage bootstrap/cache
+    && chmod -R 775 storage bootstrap/cache \
+    && chown www-data:www-data .env \
+    && chmod 400 .env
 
 USER www-data
+
+# Garde (exécutée en www-data, l'utilisateur de PHP-FPM) : la construction échoue si le
+# .env est illisible, ou si JWT_SECRET est absent ou trop court (32 caractères minimum
+# pour php-jwt 7). La valeur du secret n'est jamais affichée, seulement sa longueur.
+RUN test -r .env || { echo "ERREUR : $(id -un) ne peut pas lire /var/www/html/.env" >&2; exit 1; }; \
+    php -r ' \
+        require "vendor/autoload.php"; \
+        $v = Dotenv\Dotenv::parse(file_get_contents(".env")); \
+        if (!array_key_exists("JWT_SECRET", $v)) { fwrite(STDERR, "ERREUR : JWT_SECRET absent du .env\n"); exit(1); } \
+        $n = strlen((string) $v["JWT_SECRET"]); \
+        if ($n < 32) { fwrite(STDERR, "ERREUR : JWT_SECRET fait $n caractères, 32 minimum (php-jwt 7)\n"); exit(1); } \
+        echo "OK : .env lisible par www-data, JWT_SECRET de $n caractères\n";'
 
 CMD ["php-fpm"]
 
