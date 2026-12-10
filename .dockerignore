@@ -31,6 +31,15 @@ public/hot
 bootstrap/cache/*.php
 storage/logs/*
 !storage/logs/.gitignore
+storage/framework/sessions/*
+!storage/framework/sessions/.gitignore
+storage/framework/views/*
+!storage/framework/views/.gitignore
+storage/framework/cache/data/*
+!storage/framework/cache/data/.gitignore
+storage/app/public/*
+!storage/app/public/.gitignore
+public/storage
 database/*.sqlite
 .phpunit.result.cache
 .phpunit.cache

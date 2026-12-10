@@ -22,8 +22,8 @@
         <env name="BCRYPT_ROUNDS" value="4"/>
         <env name="CACHE_DRIVER" value="array"/>
         <env name="APP_KEY" value="base64:dGVzdHMtc29ib290aHBhcmlzLWNsZS1maXhlLTMyb2M="/>
-        <env name="DB_CONNECTION" value="sqlite"/>
-        <env name="DB_DATABASE" value=":memory:"/>
+        <env name="DB_CONNECTION" value="sqlite" force="true"/>
+        <env name="DB_DATABASE" value=":memory:" force="true"/>
         <env name="EMAIL_DESTINATAIRE" value="admin@example.test"/>
         <env name="JWT_SECRET" value="secret-de-test-soboothparis-au-moins-32-octets"/>
         <env name="MAIL_MAILER" value="array"/>

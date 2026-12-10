@@ -53,9 +53,16 @@ class PagesPubliquesTest extends TestCase
             ->assertSee('Page non trouvée', false);
     }
 
-    public function test_la_page_devis_fournit_un_jeton_au_formulaire(): void
+    public function test_le_jeton_de_la_page_devis_ouvre_l_api(): void
     {
-        $this->get('/devis')->assertOk()->assertSee('eyJ', false);
+        // Parcours réel du front : le jeton rendu dans la page est accepté par l'API.
+        $html = $this->get('/devis')->assertOk()->getContent();
+        $this->assertSame(1, preg_match('/eyJ[\w-]+\.[\w-]+\.[\w-]+/', $html, $jeton));
+
+        $this->postJson('/api/newsletter/subscribe', ['email' => 'jeton@example.test'], [
+            'Authorization' => 'Bearer '.$jeton[0],
+            'Accept' => 'application/json',
+        ])->assertOk();
     }
 
     public function test_une_localite_existante_s_affiche(): void

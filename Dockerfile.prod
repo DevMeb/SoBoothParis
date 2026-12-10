@@ -20,7 +20,8 @@ FROM php:8.4.27-fpm AS php_app
 RUN php -r 'exit(version_compare(PHP_VERSION, "8.4.27", ">=") ? 0 : 1);'
 
 # Réglages PHP de production (display_errors = Off : aucun message PHP dans les pages)
-RUN cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
+RUN cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
+    && echo "expose_php = Off" > "$PHP_INI_DIR/conf.d/zz-securite.ini"
 
 # Dépendances système nécessaires à PHP
 RUN apt-get update && apt-get install -y \
