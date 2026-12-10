@@ -81,7 +81,7 @@ class LocalitéController extends Controller
     /**
      * Prépare les données pour l'enregistrement ou la mise à jour.
      */
-    private function prepareLocalitéData(LocalitéFormRequest $request, Localité $localité = null): array
+    private function prepareLocalitéData(LocalitéFormRequest $request, ?Localité $localité = null): array
     {
         return array_merge(
             $request->validated(),
@@ -95,7 +95,7 @@ class LocalitéController extends Controller
     /**
      * Gère le téléversement ou la sélection d'une image pour une localité.
      */
-    private function handleImagePath(LocalitéFormRequest $request, Localité $localité = null): ?string
+    private function handleImagePath(LocalitéFormRequest $request, ?Localité $localité = null): ?string
     {
         if ($request->hasFile('image')) {
             $newImagePath = $request->file('image')->store('localité', 'public');

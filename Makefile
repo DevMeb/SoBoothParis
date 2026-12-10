@@ -1,5 +1,5 @@
 # Variables
-DOCKER_COMPOSE = docker-compose
+DOCKER_COMPOSE = docker compose -f docker-compose.dev.yaml
 SERVICE_LARAVEL = app
 SERVICE_NODE = node
 
